@@ -25,15 +25,6 @@
 * **Two-Wheelers:** 55.48%
 * **Cars:** 44.52%
 
-## Dashboard Screenshots
-
-*(Upload screenshots of each dashboard page here)*
-* Executive Summary
-* Volume Analysis
-* Delay & LOS (Level of Service)
-* Signal Timing Analysis
-* Business Case
-
 ## Business Recommendations
 
 * **Signal timing optimization:** Adjust green splits at high-delay junctions.
