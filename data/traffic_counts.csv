@@ -1,0 +1,4001 @@
+record_id,date,hour,approach,vehicle_type,count,pcu_count
+1,2026-01-01,0,Vasant Kunj,Two-wheeler,47,23.5
+2,2026-01-01,1,Greater Kailash,Two-wheeler,11,5.5
+3,2026-01-01,2,Janakpuri,Two-wheeler,73,36.5
+4,2026-01-01,3,Punjabi Bagh,Car,59,59.0
+5,2026-01-01,4,Rohini,Car,101,101.0
+6,2026-01-01,5,Janakpuri,Car,26,26.0
+7,2026-01-01,6,Noida Sector 18,Two-wheeler,43,21.5
+8,2026-01-01,7,Rohini,Two-wheeler,88,44.0
+9,2026-01-01,8,IGI Airport,Car,55,55.0
+10,2026-01-01,9,Vasant Kunj,Two-wheeler,66,33.0
+11,2026-01-01,10,Chandni Chowk,Two-wheeler,56,28.0
+12,2026-01-01,11,Mayur Vihar,Two-wheeler,15,7.5
+13,2026-01-01,12,Rohini,Car,133,133.0
+14,2026-01-01,13,Okhla,Two-wheeler,109,54.5
+15,2026-01-01,14,Greater Kailash,Two-wheeler,66,33.0
+16,2026-01-01,15,Model Town,Car,92,92.0
+17,2026-01-01,16,Dwarka,Two-wheeler,115,57.5
+18,2026-01-01,17,Noida Sector 18,Two-wheeler,110,55.0
+19,2026-01-01,18,Saket,Two-wheeler,55,27.5
+20,2026-01-01,19,Hauz Khas,Car,26,26.0
+21,2026-01-01,20,Nehru Place,Car,104,104.0
+22,2026-01-01,21,AIIMS,Two-wheeler,16,8.0
+23,2026-01-01,22,Saket,Two-wheeler,106,53.0
+24,2026-01-01,23,Model Town,Car,52,52.0
+25,2026-01-02,0,Greater Kailash,Car,142,142.0
+26,2026-01-02,1,Pitampura,Two-wheeler,85,42.5
+27,2026-01-02,2,Connaught Place,Two-wheeler,49,24.5
+28,2026-01-02,3,Greater Kailash,Two-wheeler,16,8.0
+29,2026-01-02,4,Hauz Khas,Car,81,81.0
+30,2026-01-02,5,Rajouri Garden,Two-wheeler,52,26.0
+31,2026-01-02,6,Greater Kailash,Two-wheeler,74,37.0
+32,2026-01-02,7,Rajouri Garden,Car,80,80.0
+33,2026-01-02,8,Kalkaji,Two-wheeler,47,23.5
+34,2026-01-02,9,Connaught Place,Car,63,63.0
+35,2026-01-02,10,Connaught Place,Two-wheeler,17,8.5
+36,2026-01-02,11,Rajouri Garden,Car,13,13.0
+37,2026-01-02,12,Preet Vihar,Car,86,86.0
+38,2026-01-02,13,Punjabi Bagh,Two-wheeler,40,20.0
+39,2026-01-02,14,Okhla,Two-wheeler,86,43.0
+40,2026-01-02,15,Okhla,Two-wheeler,97,48.5
+41,2026-01-02,16,Vasant Kunj,Car,81,81.0
+42,2026-01-02,17,Preet Vihar,Car,48,48.0
+43,2026-01-02,18,Vasant Kunj,Car,107,107.0
+44,2026-01-02,19,Preet Vihar,Two-wheeler,83,41.5
+45,2026-01-02,20,Model Town,Car,104,104.0
+46,2026-01-02,21,Dwarka,Car,88,88.0
+47,2026-01-02,22,Pitampura,Car,86,86.0
+48,2026-01-02,23,Saket,Two-wheeler,79,39.5
+49,2026-01-03,0,Rajouri Garden,Car,80,80.0
+50,2026-01-03,1,Model Town,Two-wheeler,30,15.0
+51,2026-01-03,2,Model Town,Two-wheeler,106,53.0
+52,2026-01-03,3,Preet Vihar,Car,123,123.0
+53,2026-01-03,4,Mayur Vihar,Car,39,39.0
+54,2026-01-03,5,Rajouri Garden,Car,73,73.0
+55,2026-01-03,6,IGI Airport,Car,83,83.0
+56,2026-01-03,7,Karol Bagh,Car,75,75.0
+57,2026-01-03,8,Lajpat Nagar,Car,94,94.0
+58,2026-01-03,9,Greater Kailash,Two-wheeler,11,5.5
+59,2026-01-03,10,Greater Kailash,Two-wheeler,58,29.0
+60,2026-01-03,11,IGI Airport,Car,66,66.0
+61,2026-01-03,12,Pitampura,Car,47,47.0
+62,2026-01-03,13,Greater Kailash,Two-wheeler,48,24.0
+63,2026-01-03,14,Lajpat Nagar,Two-wheeler,75,37.5
+64,2026-01-03,15,Kalkaji,Car,27,27.0
+65,2026-01-03,16,Saket,Car,87,87.0
+66,2026-01-03,17,Karol Bagh,Two-wheeler,23,11.5
+67,2026-01-03,18,Connaught Place,Two-wheeler,13,6.5
+68,2026-01-03,19,Preet Vihar,Two-wheeler,48,24.0
+69,2026-01-03,20,Mayur Vihar,Car,86,86.0
+70,2026-01-03,21,Shahdara,Car,121,121.0
+71,2026-01-03,22,Shahdara,Car,80,80.0
+72,2026-01-03,23,Vasant Kunj,Car,56,56.0
+73,2026-01-04,0,Hauz Khas,Two-wheeler,46,23.0
+74,2026-01-04,1,Chandni Chowk,Two-wheeler,96,48.0
+75,2026-01-04,2,Dwarka,Car,87,87.0
+76,2026-01-04,3,Preet Vihar,Two-wheeler,48,24.0
+77,2026-01-04,4,Janakpuri,Two-wheeler,33,16.5
+78,2026-01-04,5,Shahdara,Car,127,127.0
+79,2026-01-04,6,Kalkaji,Two-wheeler,8,4.0
+80,2026-01-04,7,Greater Kailash,Two-wheeler,47,23.5
+81,2026-01-04,8,Model Town,Car,104,104.0
+82,2026-01-04,9,IGI Airport,Two-wheeler,52,26.0
+83,2026-01-04,10,Greater Kailash,Two-wheeler,96,48.0
+84,2026-01-04,11,Connaught Place,Two-wheeler,71,35.5
+85,2026-01-04,12,Noida Sector 18,Two-wheeler,64,32.0
+86,2026-01-04,13,Okhla,Two-wheeler,32,16.0
+87,2026-01-04,14,Punjabi Bagh,Two-wheeler,30,15.0
+88,2026-01-04,15,Nehru Place,Car,65,65.0
+89,2026-01-04,16,Punjabi Bagh,Car,102,102.0
+90,2026-01-04,17,Karol Bagh,Two-wheeler,69,34.5
+91,2026-01-04,18,Kalkaji,Car,93,93.0
+92,2026-01-04,19,Kalkaji,Two-wheeler,79,39.5
+93,2026-01-04,20,Model Town,Car,110,110.0
+94,2026-01-04,21,Okhla,Car,118,118.0
+95,2026-01-04,22,Lajpat Nagar,Two-wheeler,90,45.0
+96,2026-01-04,23,Model Town,Two-wheeler,40,20.0
+97,2026-01-05,0,Hauz Khas,Two-wheeler,26,13.0
+98,2026-01-05,1,Kalkaji,Two-wheeler,27,13.5
+99,2026-01-05,2,Vasant Kunj,Car,137,137.0
+100,2026-01-05,3,AIIMS,Car,54,54.0
+101,2026-01-05,4,AIIMS,Two-wheeler,126,63.0
+102,2026-01-05,5,Kalkaji,Two-wheeler,48,24.0
+103,2026-01-05,6,Punjabi Bagh,Car,59,59.0
+104,2026-01-05,7,Saket,Two-wheeler,14,7.0
+105,2026-01-05,8,Okhla,Two-wheeler,36,18.0
+106,2026-01-05,9,Model Town,Two-wheeler,97,48.5
+107,2026-01-05,10,IGI Airport,Car,83,83.0
+108,2026-01-05,11,Janakpuri,Car,90,90.0
+109,2026-01-05,12,Saket,Car,106,106.0
+110,2026-01-05,13,Preet Vihar,Two-wheeler,18,9.0
+111,2026-01-05,14,Dwarka,Two-wheeler,68,34.0
+112,2026-01-05,15,Punjabi Bagh,Car,59,59.0
+113,2026-01-05,16,IGI Airport,Two-wheeler,105,52.5
+114,2026-01-05,17,Dwarka,Two-wheeler,48,24.0
+115,2026-01-05,18,Chandni Chowk,Car,37,37.0
+116,2026-01-05,19,Karol Bagh,Two-wheeler,20,10.0
+117,2026-01-05,20,Okhla,Two-wheeler,36,18.0
+118,2026-01-05,21,Saket,Car,145,145.0
+119,2026-01-05,22,Lajpat Nagar,Two-wheeler,45,22.5
+120,2026-01-05,23,Rohini,Car,152,152.0
+121,2026-01-06,0,Kalkaji,Car,71,71.0
+122,2026-01-06,1,Preet Vihar,Car,37,37.0
+123,2026-01-06,2,Okhla,Car,62,62.0
+124,2026-01-06,3,Karol Bagh,Car,75,75.0
+125,2026-01-06,4,Vasant Kunj,Car,66,66.0
+126,2026-01-06,5,Greater Kailash,Car,142,142.0
+127,2026-01-06,6,Shahdara,Car,127,127.0
+128,2026-01-06,7,Rohini,Two-wheeler,45,22.5
+129,2026-01-06,8,Saket,Two-wheeler,87,43.5
+130,2026-01-06,9,Chandni Chowk,Two-wheeler,20,10.0
+131,2026-01-06,10,Lajpat Nagar,Car,94,94.0
+132,2026-01-06,11,Chandni Chowk,Two-wheeler,31,15.5
+133,2026-01-06,12,Lajpat Nagar,Car,48,48.0
+134,2026-01-06,13,Connaught Place,Two-wheeler,46,23.0
+135,2026-01-06,14,Model Town,Car,104,104.0
+136,2026-01-06,15,Connaught Place,Two-wheeler,71,35.5
+137,2026-01-06,16,Karol Bagh,Two-wheeler,33,16.5
+138,2026-01-06,17,AIIMS,Two-wheeler,13,6.5
+139,2026-01-06,18,Janakpuri,Two-wheeler,22,11.0
+140,2026-01-06,19,Shahdara,Two-wheeler,75,37.5
+141,2026-01-06,20,Kalkaji,Two-wheeler,62,31.0
+142,2026-01-06,21,Preet Vihar,Two-wheeler,86,43.0
+143,2026-01-06,22,Connaught Place,Two-wheeler,46,23.0
+144,2026-01-06,23,Lajpat Nagar,Car,84,84.0
+145,2026-01-07,0,AIIMS,Two-wheeler,11,5.5
+146,2026-01-07,1,Rajouri Garden,Two-wheeler,53,26.5
+147,2026-01-07,2,Lajpat Nagar,Two-wheeler,84,42.0
+148,2026-01-07,3,Vasant Kunj,Car,87,87.0
+149,2026-01-07,4,Greater Kailash,Two-wheeler,16,8.0
+150,2026-01-07,5,Saket,Car,87,87.0
+151,2026-01-07,6,Rohini,Car,130,130.0
+152,2026-01-07,7,Noida Sector 18,Two-wheeler,80,40.0
+153,2026-01-07,8,Dwarka,Two-wheeler,68,34.0
+154,2026-01-07,9,Dwarka,Car,127,127.0
+155,2026-01-07,10,Rohini,Two-wheeler,126,63.0
+156,2026-01-07,11,Preet Vihar,Two-wheeler,39,19.5
+157,2026-01-07,12,Preet Vihar,Car,105,105.0
+158,2026-01-07,13,Connaught Place,Two-wheeler,48,24.0
+159,2026-01-07,14,Nehru Place,Two-wheeler,49,24.5
+160,2026-01-07,15,Janakpuri,Two-wheeler,100,50.0
+161,2026-01-07,16,Nehru Place,Two-wheeler,74,37.0
+162,2026-01-07,17,Dwarka,Two-wheeler,96,48.0
+163,2026-01-07,18,Dwarka,Car,100,100.0
+164,2026-01-07,19,Pitampura,Two-wheeler,41,20.5
+165,2026-01-07,20,Nehru Place,Car,75,75.0
+166,2026-01-07,21,Model Town,Car,106,106.0
+167,2026-01-07,22,Vasant Kunj,Two-wheeler,37,18.5
+168,2026-01-07,23,IGI Airport,Two-wheeler,34,17.0
+169,2026-01-08,0,Pitampura,Car,100,100.0
+170,2026-01-08,1,Hauz Khas,Car,92,92.0
+171,2026-01-08,2,Lajpat Nagar,Two-wheeler,13,6.5
+172,2026-01-08,3,AIIMS,Two-wheeler,24,12.0
+173,2026-01-08,4,Shahdara,Car,127,127.0
+174,2026-01-08,5,Hauz Khas,Two-wheeler,74,37.0
+175,2026-01-08,6,Shahdara,Two-wheeler,71,35.5
+176,2026-01-08,7,Civil Lines,Two-wheeler,23,11.5
+177,2026-01-08,8,Okhla,Two-wheeler,20,10.0
+178,2026-01-08,9,Kalkaji,Car,62,62.0
+179,2026-01-08,10,Preet Vihar,Two-wheeler,83,41.5
+180,2026-01-08,11,Connaught Place,Two-wheeler,63,31.5
+181,2026-01-08,12,Lajpat Nagar,Two-wheeler,36,18.0
+182,2026-01-08,13,Karol Bagh,Two-wheeler,53,26.5
+183,2026-01-08,14,Okhla,Car,118,118.0
+184,2026-01-08,15,Saket,Two-wheeler,24,12.0
+185,2026-01-08,16,Shahdara,Car,121,121.0
+186,2026-01-08,17,Model Town,Car,52,52.0
+187,2026-01-08,18,Connaught Place,Two-wheeler,47,23.5
+188,2026-01-08,19,Chandni Chowk,Two-wheeler,17,8.5
+189,2026-01-08,20,Greater Kailash,Two-wheeler,60,30.0
+190,2026-01-08,21,Kalkaji,Two-wheeler,93,46.5
+191,2026-01-08,22,Mayur Vihar,Two-wheeler,48,24.0
+192,2026-01-08,23,Civil Lines,Two-wheeler,25,12.5
+193,2026-01-09,0,Connaught Place,Car,36,36.0
+194,2026-01-09,1,Shahdara,Two-wheeler,92,46.0
+195,2026-01-09,2,Nehru Place,Two-wheeler,49,24.5
+196,2026-01-09,3,Nehru Place,Two-wheeler,50,25.0
+197,2026-01-09,4,Karol Bagh,Two-wheeler,35,17.5
+198,2026-01-09,5,Vasant Kunj,Two-wheeler,41,20.5
+199,2026-01-09,6,Nehru Place,Two-wheeler,14,7.0
+200,2026-01-09,7,Noida Sector 18,Car,110,110.0
+201,2026-01-09,8,Nehru Place,Two-wheeler,74,37.0
+202,2026-01-09,9,Pitampura,Two-wheeler,90,45.0
+203,2026-01-09,10,Rajouri Garden,Two-wheeler,84,42.0
+204,2026-01-09,11,AIIMS,Two-wheeler,24,12.0
+205,2026-01-09,12,Punjabi Bagh,Two-wheeler,74,37.0
+206,2026-01-09,13,Civil Lines,Two-wheeler,74,37.0
+207,2026-01-09,14,Greater Kailash,Car,96,96.0
+208,2026-01-09,15,Nehru Place,Two-wheeler,8,4.0
+209,2026-01-09,16,Shahdara,Two-wheeler,79,39.5
+210,2026-01-09,17,Karol Bagh,Two-wheeler,80,40.0
+211,2026-01-09,18,Shahdara,Two-wheeler,81,40.5
+212,2026-01-09,19,AIIMS,Car,62,62.0
+213,2026-01-09,20,Pitampura,Two-wheeler,100,50.0
+214,2026-01-09,21,AIIMS,Two-wheeler,63,31.5
+215,2026-01-09,22,Rohini,Two-wheeler,130,65.0
+216,2026-01-09,23,Mayur Vihar,Two-wheeler,49,24.5
+217,2026-01-10,0,Dwarka,Two-wheeler,33,16.5
+218,2026-01-10,1,AIIMS,Car,11,11.0
+219,2026-01-10,2,Model Town,Two-wheeler,69,34.5
+220,2026-01-10,3,Vasant Kunj,Two-wheeler,41,20.5
+221,2026-01-10,4,Vasant Kunj,Car,34,34.0
+222,2026-01-10,5,Lajpat Nagar,Two-wheeler,13,6.5
+223,2026-01-10,6,Chandni Chowk,Two-wheeler,83,41.5
+224,2026-01-10,7,Model Town,Two-wheeler,48,24.0
+225,2026-01-10,8,Rajouri Garden,Two-wheeler,62,31.0
+226,2026-01-10,9,Nehru Place,Car,55,55.0
+227,2026-01-10,10,Kalkaji,Two-wheeler,27,13.5
+228,2026-01-10,11,Mayur Vihar,Car,50,50.0
+229,2026-01-10,12,Saket,Car,29,29.0
+230,2026-01-10,13,Model Town,Two-wheeler,40,20.0
+231,2026-01-10,14,IGI Airport,Car,111,111.0
+232,2026-01-10,15,Chandni Chowk,Car,58,58.0
+233,2026-01-10,16,Preet Vihar,Two-wheeler,39,19.5
+234,2026-01-10,17,AIIMS,Two-wheeler,62,31.0
+235,2026-01-10,18,Connaught Place,Two-wheeler,63,31.5
+236,2026-01-10,19,Rajouri Garden,Two-wheeler,80,40.0
+237,2026-01-10,20,Chandni Chowk,Two-wheeler,37,18.5
+238,2026-01-10,21,Civil Lines,Car,50,50.0
+239,2026-01-10,22,Noida Sector 18,Two-wheeler,108,54.0
+240,2026-01-10,23,Nehru Place,Two-wheeler,14,7.0
+241,2026-01-11,0,AIIMS,Two-wheeler,63,31.5
+242,2026-01-11,1,Rohini,Two-wheeler,165,82.5
+243,2026-01-11,2,Saket,Two-wheeler,60,30.0
+244,2026-01-11,3,Karol Bagh,Two-wheeler,20,10.0
+245,2026-01-11,4,Hauz Khas,Two-wheeler,92,46.0
+246,2026-01-11,5,Karol Bagh,Car,51,51.0
+247,2026-01-11,6,Preet Vihar,Two-wheeler,60,30.0
+248,2026-01-11,7,Okhla,Car,102,102.0
+249,2026-01-11,8,AIIMS,Two-wheeler,70,35.0
+250,2026-01-11,9,Greater Kailash,Two-wheeler,17,8.5
+251,2026-01-11,10,Karol Bagh,Car,50,50.0
+252,2026-01-11,11,Noida Sector 18,Car,111,111.0
+253,2026-01-11,12,Nehru Place,Two-wheeler,10,5.0
+254,2026-01-11,13,Rohini,Car,130,130.0
+255,2026-01-11,14,Greater Kailash,Two-wheeler,48,24.0
+256,2026-01-11,15,Greater Kailash,Two-wheeler,16,8.0
+257,2026-01-11,16,Preet Vihar,Car,77,77.0
+258,2026-01-11,17,Pitampura,Car,75,75.0
+259,2026-01-11,18,Janakpuri,Car,74,74.0
+260,2026-01-11,19,Civil Lines,Car,25,25.0
+261,2026-01-11,20,Greater Kailash,Two-wheeler,95,47.5
+262,2026-01-11,21,AIIMS,Two-wheeler,24,12.0
+263,2026-01-11,22,Noida Sector 18,Two-wheeler,120,60.0
+264,2026-01-11,23,Hauz Khas,Two-wheeler,63,31.5
+265,2026-01-12,0,Hauz Khas,Car,57,57.0
+266,2026-01-12,1,Rohini,Two-wheeler,137,68.5
+267,2026-01-12,2,Civil Lines,Car,100,100.0
+268,2026-01-12,3,Hauz Khas,Car,79,79.0
+269,2026-01-12,4,Dwarka,Two-wheeler,100,50.0
+270,2026-01-12,5,Janakpuri,Two-wheeler,101,50.5
+271,2026-01-12,6,Preet Vihar,Car,100,100.0
+272,2026-01-12,7,Rohini,Car,58,58.0
+273,2026-01-12,8,Preet Vihar,Car,62,62.0
+274,2026-01-12,9,Saket,Car,66,66.0
+275,2026-01-12,10,Shahdara,Car,127,127.0
+276,2026-01-12,11,Dwarka,Car,100,100.0
+277,2026-01-12,12,Karol Bagh,Car,30,30.0
+278,2026-01-12,13,Saket,Two-wheeler,106,53.0
+279,2026-01-12,14,Dwarka,Two-wheeler,100,50.0
+280,2026-01-12,15,Chandni Chowk,Car,48,48.0
+281,2026-01-12,16,Nehru Place,Car,89,89.0
+282,2026-01-12,17,Noida Sector 18,Two-wheeler,108,54.0
+283,2026-01-12,18,Noida Sector 18,Car,104,104.0
+284,2026-01-12,19,Preet Vihar,Car,105,105.0
+285,2026-01-12,20,Connaught Place,Two-wheeler,13,6.5
+286,2026-01-12,21,Civil Lines,Car,74,74.0
+287,2026-01-12,22,Karol Bagh,Two-wheeler,80,40.0
+288,2026-01-12,23,Lajpat Nagar,Two-wheeler,36,18.0
+289,2026-01-13,0,Punjabi Bagh,Two-wheeler,46,23.0
+290,2026-01-13,1,Greater Kailash,Car,47,47.0
+291,2026-01-13,2,Nehru Place,Car,27,27.0
+292,2026-01-13,3,IGI Airport,Two-wheeler,37,18.5
+293,2026-01-13,4,Rohini,Two-wheeler,91,45.5
+294,2026-01-13,5,Karol Bagh,Two-wheeler,71,35.5
+295,2026-01-13,6,Noida Sector 18,Two-wheeler,43,21.5
+296,2026-01-13,7,Hauz Khas,Two-wheeler,92,46.0
+297,2026-01-13,8,Nehru Place,Two-wheeler,13,6.5
+298,2026-01-13,9,Chandni Chowk,Two-wheeler,13,6.5
+299,2026-01-13,10,Janakpuri,Two-wheeler,22,11.0
+300,2026-01-13,11,Rajouri Garden,Car,82,82.0
+301,2026-01-13,12,Kalkaji,Two-wheeler,71,35.5
+302,2026-01-13,13,Greater Kailash,Car,100,100.0
+303,2026-01-13,14,Hauz Khas,Two-wheeler,66,33.0
+304,2026-01-13,15,Rajouri Garden,Two-wheeler,66,33.0
+305,2026-01-13,16,Preet Vihar,Car,105,105.0
+306,2026-01-13,17,Hauz Khas,Two-wheeler,36,18.0
+307,2026-01-13,18,Chandni Chowk,Two-wheeler,71,35.5
+308,2026-01-13,19,Greater Kailash,Two-wheeler,16,8.0
+309,2026-01-13,20,Pitampura,Two-wheeler,56,28.0
+310,2026-01-13,21,Connaught Place,Car,62,62.0
+311,2026-01-13,22,Civil Lines,Two-wheeler,46,23.0
+312,2026-01-13,23,Vasant Kunj,Two-wheeler,41,20.5
+313,2026-01-14,0,Greater Kailash,Two-wheeler,10,5.0
+314,2026-01-14,1,Karol Bagh,Two-wheeler,53,26.5
+315,2026-01-14,2,Mayur Vihar,Car,50,50.0
+316,2026-01-14,3,Janakpuri,Car,73,73.0
+317,2026-01-14,4,Pitampura,Two-wheeler,41,20.5
+318,2026-01-14,5,Saket,Car,106,106.0
+319,2026-01-14,6,Hauz Khas,Two-wheeler,74,37.0
+320,2026-01-14,7,Pitampura,Two-wheeler,85,42.5
+321,2026-01-14,8,Karol Bagh,Two-wheeler,33,16.5
+322,2026-01-14,9,Connaught Place,Two-wheeler,42,21.0
+323,2026-01-14,10,AIIMS,Two-wheeler,11,5.5
+324,2026-01-14,11,Chandni Chowk,Car,71,71.0
+325,2026-01-14,12,Punjabi Bagh,Two-wheeler,30,15.0
+326,2026-01-14,13,Rohini,Two-wheeler,121,60.5
+327,2026-01-14,14,Kalkaji,Car,152,152.0
+328,2026-01-14,15,Saket,Two-wheeler,18,9.0
+329,2026-01-14,16,AIIMS,Two-wheeler,57,28.5
+330,2026-01-14,17,Hauz Khas,Car,58,58.0
+331,2026-01-14,18,Noida Sector 18,Two-wheeler,37,18.5
+332,2026-01-14,19,Shahdara,Two-wheeler,31,15.5
+333,2026-01-14,20,Preet Vihar,Two-wheeler,18,9.0
+334,2026-01-14,21,Model Town,Two-wheeler,104,52.0
+335,2026-01-14,22,Nehru Place,Car,147,147.0
+336,2026-01-14,23,Kalkaji,Two-wheeler,75,37.5
+337,2026-01-15,0,Punjabi Bagh,Two-wheeler,74,37.0
+338,2026-01-15,1,Pitampura,Car,56,56.0
+339,2026-01-15,2,Dwarka,Two-wheeler,48,24.0
+340,2026-01-15,3,Lajpat Nagar,Two-wheeler,45,22.5
+341,2026-01-15,4,Karol Bagh,Two-wheeler,53,26.5
+342,2026-01-15,5,Nehru Place,Two-wheeler,14,7.0
+343,2026-01-15,6,Punjabi Bagh,Two-wheeler,46,23.0
+344,2026-01-15,7,Shahdara,Car,70,70.0
+345,2026-01-15,8,Preet Vihar,Two-wheeler,58,29.0
+346,2026-01-15,9,Mayur Vihar,Car,86,86.0
+347,2026-01-15,10,Dwarka,Car,127,127.0
+348,2026-01-15,11,Lajpat Nagar,Two-wheeler,70,35.0
+349,2026-01-15,12,AIIMS,Two-wheeler,48,24.0
+350,2026-01-15,13,Civil Lines,Two-wheeler,92,46.0
+351,2026-01-15,14,Nehru Place,Two-wheeler,23,11.5
+352,2026-01-15,15,Mayur Vihar,Two-wheeler,39,19.5
+353,2026-01-15,16,IGI Airport,Car,49,49.0
+354,2026-01-15,17,Karol Bagh,Car,65,65.0
+355,2026-01-15,18,Model Town,Two-wheeler,30,15.0
+356,2026-01-15,19,Connaught Place,Car,58,58.0
+357,2026-01-15,20,Mayur Vihar,Car,29,29.0
+358,2026-01-15,21,Rajouri Garden,Two-wheeler,66,33.0
+359,2026-01-15,22,Punjabi Bagh,Two-wheeler,94,47.0
+360,2026-01-15,23,Okhla,Two-wheeler,36,18.0
+361,2026-01-16,0,Saket,Two-wheeler,24,12.0
+362,2026-01-16,1,Punjabi Bagh,Car,33,33.0
+363,2026-01-16,2,Saket,Two-wheeler,79,39.5
+364,2026-01-16,3,Greater Kailash,Two-wheeler,10,5.0
+365,2026-01-16,4,Connaught Place,Two-wheeler,17,8.5
+366,2026-01-16,5,Preet Vihar,Car,80,80.0
+367,2026-01-16,6,Kalkaji,Two-wheeler,41,20.5
+368,2026-01-16,7,Punjabi Bagh,Two-wheeler,13,6.5
+369,2026-01-16,8,Rohini,Car,160,160.0
+370,2026-01-16,9,Dwarka,Car,127,127.0
+371,2026-01-16,10,Preet Vihar,Two-wheeler,50,25.0
+372,2026-01-16,11,Janakpuri,Two-wheeler,73,36.5
+373,2026-01-16,12,Hauz Khas,Car,63,63.0
+374,2026-01-16,13,Okhla,Two-wheeler,36,18.0
+375,2026-01-16,14,Greater Kailash,Two-wheeler,47,23.5
+376,2026-01-16,15,Connaught Place,Two-wheeler,47,23.5
+377,2026-01-16,16,Preet Vihar,Two-wheeler,43,21.5
+378,2026-01-16,17,Karol Bagh,Car,41,41.0
+379,2026-01-16,18,Greater Kailash,Two-wheeler,100,50.0
+380,2026-01-16,19,Preet Vihar,Car,123,123.0
+381,2026-01-16,20,Pitampura,Two-wheeler,20,10.0
+382,2026-01-16,21,AIIMS,Two-wheeler,63,31.5
+383,2026-01-16,22,Kalkaji,Two-wheeler,23,11.5
+384,2026-01-16,23,AIIMS,Two-wheeler,48,24.0
+385,2026-01-17,0,Chandni Chowk,Two-wheeler,17,8.5
+386,2026-01-17,1,Karol Bagh,Two-wheeler,50,25.0
+387,2026-01-17,2,Kalkaji,Two-wheeler,71,35.5
+388,2026-01-17,3,Pitampura,Two-wheeler,84,42.0
+389,2026-01-17,4,Vasant Kunj,Car,75,75.0
+390,2026-01-17,5,Greater Kailash,Car,62,62.0
+391,2026-01-17,6,IGI Airport,Car,75,75.0
+392,2026-01-17,7,Noida Sector 18,Two-wheeler,80,40.0
+393,2026-01-17,8,Dwarka,Two-wheeler,137,68.5
+394,2026-01-17,9,Shahdara,Two-wheeler,31,15.5
+395,2026-01-17,10,Dwarka,Car,137,137.0
+396,2026-01-17,11,Lajpat Nagar,Two-wheeler,27,13.5
+397,2026-01-17,12,Chandni Chowk,Two-wheeler,37,18.5
+398,2026-01-17,13,Rajouri Garden,Two-wheeler,82,41.0
+399,2026-01-17,14,Preet Vihar,Car,77,77.0
+400,2026-01-17,15,Civil Lines,Car,91,91.0
+401,2026-01-17,16,Connaught Place,Car,86,86.0
+402,2026-01-17,17,Preet Vihar,Car,58,58.0
+403,2026-01-17,18,Preet Vihar,Two-wheeler,55,27.5
+404,2026-01-17,19,Hauz Khas,Two-wheeler,58,29.0
+405,2026-01-17,20,Dwarka,Car,123,123.0
+406,2026-01-17,21,Noida Sector 18,Two-wheeler,35,17.5
+407,2026-01-17,22,Chandni Chowk,Two-wheeler,48,24.0
+408,2026-01-17,23,Shahdara,Two-wheeler,60,30.0
+409,2026-01-18,0,Model Town,Car,51,51.0
+410,2026-01-18,1,Dwarka,Car,59,59.0
+411,2026-01-18,2,Okhla,Car,118,118.0
+412,2026-01-18,3,Civil Lines,Two-wheeler,95,47.5
+413,2026-01-18,4,AIIMS,Two-wheeler,58,29.0
+414,2026-01-18,5,Vasant Kunj,Car,66,66.0
+415,2026-01-18,6,Punjabi Bagh,Two-wheeler,86,43.0
+416,2026-01-18,7,Hauz Khas,Two-wheeler,92,46.0
+417,2026-01-18,8,Preet Vihar,Car,58,58.0
+418,2026-01-18,9,Rajouri Garden,Two-wheeler,22,11.0
+419,2026-01-18,10,Kalkaji,Car,152,152.0
+420,2026-01-18,11,IGI Airport,Car,99,99.0
+421,2026-01-18,12,Nehru Place,Car,104,104.0
+422,2026-01-18,13,Rajouri Garden,Car,108,108.0
+423,2026-01-18,14,Civil Lines,Car,79,79.0
+424,2026-01-18,15,Mayur Vihar,Car,50,50.0
+425,2026-01-18,16,Connaught Place,Two-wheeler,62,31.0
+426,2026-01-18,17,Okhla,Car,109,109.0
+427,2026-01-18,18,Rohini,Two-wheeler,121,60.5
+428,2026-01-18,19,Pitampura,Car,94,94.0
+429,2026-01-18,20,Rajouri Garden,Car,53,53.0
+430,2026-01-18,21,Civil Lines,Two-wheeler,39,19.5
+431,2026-01-18,22,Noida Sector 18,Two-wheeler,63,31.5
+432,2026-01-18,23,IGI Airport,Car,105,105.0
+433,2026-01-19,0,Noida Sector 18,Car,79,79.0
+434,2026-01-19,1,Kalkaji,Two-wheeler,26,13.0
+435,2026-01-19,2,Chandni Chowk,Car,96,96.0
+436,2026-01-19,3,Punjabi Bagh,Two-wheeler,50,25.0
+437,2026-01-19,4,Kalkaji,Car,110,110.0
+438,2026-01-19,5,IGI Airport,Car,54,54.0
+439,2026-01-19,6,AIIMS,Two-wheeler,83,41.5
+440,2026-01-19,7,Saket,Two-wheeler,32,16.0
+441,2026-01-19,8,Shahdara,Two-wheeler,77,38.5
+442,2026-01-19,9,Rajouri Garden,Two-wheeler,22,11.0
+443,2026-01-19,10,AIIMS,Car,83,83.0
+444,2026-01-19,11,Vasant Kunj,Two-wheeler,50,25.0
+445,2026-01-19,12,Rohini,Car,126,126.0
+446,2026-01-19,13,Dwarka,Two-wheeler,79,39.5
+447,2026-01-19,14,Model Town,Car,104,104.0
+448,2026-01-19,15,Chandni Chowk,Car,30,30.0
+449,2026-01-19,16,Noida Sector 18,Two-wheeler,80,40.0
+450,2026-01-19,17,Noida Sector 18,Two-wheeler,111,55.5
+451,2026-01-19,18,AIIMS,Two-wheeler,48,24.0
+452,2026-01-19,19,Nehru Place,Two-wheeler,27,13.5
+453,2026-01-19,20,Vasant Kunj,Car,69,69.0
+454,2026-01-19,21,Hauz Khas,Car,92,92.0
+455,2026-01-19,22,Model Town,Car,40,40.0
+456,2026-01-19,23,Connaught Place,Car,60,60.0
+457,2026-01-20,0,Okhla,Two-wheeler,35,17.5
+458,2026-01-20,1,Greater Kailash,Two-wheeler,100,50.0
+459,2026-01-20,2,Noida Sector 18,Car,64,64.0
+460,2026-01-20,3,Saket,Two-wheeler,60,30.0
+461,2026-01-20,4,Pitampura,Two-wheeler,20,10.0
+462,2026-01-20,5,Rajouri Garden,Two-wheeler,33,16.5
+463,2026-01-20,6,Preet Vihar,Two-wheeler,37,18.5
+464,2026-01-20,7,Karol Bagh,Two-wheeler,69,34.5
+465,2026-01-20,8,Nehru Place,Two-wheeler,75,37.5
+466,2026-01-20,9,Karol Bagh,Two-wheeler,71,35.5
+467,2026-01-20,10,Model Town,Two-wheeler,52,26.0
+468,2026-01-20,11,Pitampura,Two-wheeler,51,25.5
+469,2026-01-20,12,Noida Sector 18,Car,111,111.0
+470,2026-01-20,13,Preet Vihar,Car,80,80.0
+471,2026-01-20,14,IGI Airport,Car,83,83.0
+472,2026-01-20,15,Model Town,Car,51,51.0
+473,2026-01-20,16,Rohini,Two-wheeler,147,73.5
+474,2026-01-20,17,Civil Lines,Two-wheeler,25,12.5
+475,2026-01-20,18,Noida Sector 18,Two-wheeler,43,21.5
+476,2026-01-20,19,Shahdara,Car,60,60.0
+477,2026-01-20,20,Civil Lines,Two-wheeler,23,11.5
+478,2026-01-20,21,Hauz Khas,Two-wheeler,81,40.5
+479,2026-01-20,22,Kalkaji,Two-wheeler,110,55.0
+480,2026-01-20,23,Kalkaji,Two-wheeler,20,10.0
+481,2026-01-21,0,Shahdara,Two-wheeler,50,25.0
+482,2026-01-21,1,Greater Kailash,Car,95,95.0
+483,2026-01-21,2,Karol Bagh,Car,65,65.0
+484,2026-01-21,3,Punjabi Bagh,Car,84,84.0
+485,2026-01-21,4,Greater Kailash,Car,48,48.0
+486,2026-01-21,5,Noida Sector 18,Two-wheeler,87,43.5
+487,2026-01-21,6,Janakpuri,Two-wheeler,101,50.5
+488,2026-01-21,7,Okhla,Car,160,160.0
+489,2026-01-21,8,Karol Bagh,Two-wheeler,71,35.5
+490,2026-01-21,9,Mayur Vihar,Two-wheeler,29,14.5
+491,2026-01-21,10,Mayur Vihar,Car,55,55.0
+492,2026-01-21,11,Nehru Place,Car,74,74.0
+493,2026-01-21,12,Rohini,Two-wheeler,91,45.5
+494,2026-01-21,13,Lajpat Nagar,Two-wheeler,63,31.5
+495,2026-01-21,14,Civil Lines,Two-wheeler,27,13.5
+496,2026-01-21,15,Civil Lines,Two-wheeler,31,15.5
+497,2026-01-21,16,Chandni Chowk,Two-wheeler,71,35.5
+498,2026-01-21,17,Saket,Car,145,145.0
+499,2026-01-21,18,Janakpuri,Car,73,73.0
+500,2026-01-21,19,Vasant Kunj,Two-wheeler,84,42.0
+501,2026-01-21,20,Chandni Chowk,Two-wheeler,17,8.5
+502,2026-01-21,21,Mayur Vihar,Car,122,122.0
+503,2026-01-21,22,AIIMS,Two-wheeler,16,8.0
+504,2026-01-21,23,Dwarka,Car,87,87.0
+505,2026-01-22,0,Nehru Place,Two-wheeler,71,35.5
+506,2026-01-22,1,Kalkaji,Car,104,104.0
+507,2026-01-22,2,Connaught Place,Two-wheeler,39,19.5
+508,2026-01-22,3,AIIMS,Two-wheeler,36,18.0
+509,2026-01-22,4,Rohini,Two-wheeler,45,22.5
+510,2026-01-22,5,AIIMS,Car,63,63.0
+511,2026-01-22,6,Janakpuri,Two-wheeler,93,46.5
+512,2026-01-22,7,Vasant Kunj,Two-wheeler,68,34.0
+513,2026-01-22,8,Janakpuri,Car,103,103.0
+514,2026-01-22,9,Rohini,Two-wheeler,126,63.0
+515,2026-01-22,10,Greater Kailash,Two-wheeler,84,42.0
+516,2026-01-22,11,Dwarka,Car,48,48.0
+517,2026-01-22,12,Vasant Kunj,Two-wheeler,47,23.5
+518,2026-01-22,13,Noida Sector 18,Car,63,63.0
+519,2026-01-22,14,Mayur Vihar,Car,86,86.0
+520,2026-01-22,15,Karol Bagh,Two-wheeler,50,25.0
+521,2026-01-22,16,Model Town,Car,110,110.0
+522,2026-01-22,17,Kalkaji,Two-wheeler,41,20.5
+523,2026-01-22,18,Preet Vihar,Car,123,123.0
+524,2026-01-22,19,Pitampura,Two-wheeler,85,42.5
+525,2026-01-22,20,Mayur Vihar,Two-wheeler,33,16.5
+526,2026-01-22,21,IGI Airport,Two-wheeler,37,18.5
+527,2026-01-22,22,Punjabi Bagh,Two-wheeler,46,23.0
+528,2026-01-22,23,Noida Sector 18,Two-wheeler,64,32.0
+529,2026-01-23,0,Janakpuri,Car,74,74.0
+530,2026-01-23,1,Saket,Car,55,55.0
+531,2026-01-23,2,Hauz Khas,Two-wheeler,14,7.0
+532,2026-01-23,3,Dwarka,Car,88,88.0
+533,2026-01-23,4,Chandni Chowk,Two-wheeler,53,26.5
+534,2026-01-23,5,Janakpuri,Car,79,79.0
+535,2026-01-23,6,Rohini,Two-wheeler,45,22.5
+536,2026-01-23,7,Rohini,Two-wheeler,152,76.0
+537,2026-01-23,8,Lajpat Nagar,Two-wheeler,14,7.0
+538,2026-01-23,9,Punjabi Bagh,Two-wheeler,46,23.0
+539,2026-01-23,10,Civil Lines,Car,74,74.0
+540,2026-01-23,11,Pitampura,Car,90,90.0
+541,2026-01-23,12,Janakpuri,Two-wheeler,51,25.5
+542,2026-01-23,13,Vasant Kunj,Car,87,87.0
+543,2026-01-23,14,Greater Kailash,Two-wheeler,48,24.0
+544,2026-01-23,15,Chandni Chowk,Two-wheeler,40,20.0
+545,2026-01-23,16,Nehru Place,Two-wheeler,104,52.0
+546,2026-01-23,17,Dwarka,Car,105,105.0
+547,2026-01-23,18,Connaught Place,Car,46,46.0
+548,2026-01-23,19,Nehru Place,Car,84,84.0
+549,2026-01-23,20,Nehru Place,Two-wheeler,58,29.0
+550,2026-01-23,21,Nehru Place,Two-wheeler,13,6.5
+551,2026-01-23,22,Pitampura,Two-wheeler,20,10.0
+552,2026-01-23,23,Hauz Khas,Car,63,63.0
+553,2026-01-24,0,Janakpuri,Two-wheeler,68,34.0
+554,2026-01-24,1,Saket,Two-wheeler,27,13.5
+555,2026-01-24,2,Rohini,Car,73,73.0
+556,2026-01-24,3,Mayur Vihar,Two-wheeler,50,25.0
+557,2026-01-24,4,Vasant Kunj,Two-wheeler,27,13.5
+558,2026-01-24,5,Dwarka,Car,78,78.0
+559,2026-01-24,6,Lajpat Nagar,Two-wheeler,51,25.5
+560,2026-01-24,7,Rajouri Garden,Two-wheeler,13,6.5
+561,2026-01-24,8,Saket,Two-wheeler,106,53.0
+562,2026-01-24,9,Civil Lines,Two-wheeler,39,19.5
+563,2026-01-24,10,Lajpat Nagar,Two-wheeler,90,45.0
+564,2026-01-24,11,Civil Lines,Car,95,95.0
+565,2026-01-24,12,Karol Bagh,Car,78,78.0
+566,2026-01-24,13,Saket,Car,145,145.0
+567,2026-01-24,14,Civil Lines,Car,79,79.0
+568,2026-01-24,15,Rajouri Garden,Two-wheeler,33,16.5
+569,2026-01-24,16,Punjabi Bagh,Car,89,89.0
+570,2026-01-24,17,Lajpat Nagar,Two-wheeler,20,10.0
+571,2026-01-24,18,Karol Bagh,Two-wheeler,80,40.0
+572,2026-01-24,19,Saket,Two-wheeler,18,9.0
+573,2026-01-24,20,Nehru Place,Car,147,147.0
+574,2026-01-24,21,Preet Vihar,Two-wheeler,39,19.5
+575,2026-01-24,22,Okhla,Two-wheeler,48,24.0
+576,2026-01-24,23,Punjabi Bagh,Two-wheeler,50,25.0
+577,2026-01-25,0,Punjabi Bagh,Two-wheeler,64,32.0
+578,2026-01-25,1,Kalkaji,Two-wheeler,47,23.5
+579,2026-01-25,2,Hauz Khas,Two-wheeler,131,65.5
+580,2026-01-25,3,Model Town,Two-wheeler,25,12.5
+581,2026-01-25,4,Hauz Khas,Car,63,63.0
+582,2026-01-25,5,Preet Vihar,Car,50,50.0
+583,2026-01-25,6,Model Town,Two-wheeler,52,26.0
+584,2026-01-25,7,Nehru Place,Car,147,147.0
+585,2026-01-25,8,Dwarka,Two-wheeler,33,16.5
+586,2026-01-25,9,Greater Kailash,Two-wheeler,84,42.0
+587,2026-01-25,10,Janakpuri,Two-wheeler,73,36.5
+588,2026-01-25,11,Chandni Chowk,Two-wheeler,69,34.5
+589,2026-01-25,12,Rohini,Car,131,131.0
+590,2026-01-25,13,Mayur Vihar,Car,33,33.0
+591,2026-01-25,14,IGI Airport,Two-wheeler,49,24.5
+592,2026-01-25,15,Mayur Vihar,Two-wheeler,94,47.0
+593,2026-01-25,16,Punjabi Bagh,Two-wheeler,110,55.0
+594,2026-01-25,17,Noida Sector 18,Car,64,64.0
+595,2026-01-25,18,Civil Lines,Two-wheeler,95,47.5
+596,2026-01-25,19,AIIMS,Two-wheeler,37,18.5
+597,2026-01-25,20,AIIMS,Two-wheeler,48,24.0
+598,2026-01-25,21,Rohini,Car,131,131.0
+599,2026-01-25,22,Karol Bagh,Two-wheeler,17,8.5
+600,2026-01-25,23,Connaught Place,Two-wheeler,39,19.5
+601,2026-01-26,0,Chandni Chowk,Two-wheeler,58,29.0
+602,2026-01-26,1,Shahdara,Two-wheeler,81,40.5
+603,2026-01-26,2,Nehru Place,Car,49,49.0
+604,2026-01-26,3,Shahdara,Car,63,63.0
+605,2026-01-26,4,Shahdara,Car,107,107.0
+606,2026-01-26,5,Okhla,Two-wheeler,86,43.0
+607,2026-01-26,6,Civil Lines,Two-wheeler,62,31.0
+608,2026-01-26,7,Chandni Chowk,Two-wheeler,45,22.5
+609,2026-01-26,8,Saket,Car,106,106.0
+610,2026-01-26,9,Vasant Kunj,Two-wheeler,24,12.0
+611,2026-01-26,10,Lajpat Nagar,Two-wheeler,68,34.0
+612,2026-01-26,11,Nehru Place,Car,104,104.0
+613,2026-01-26,12,Hauz Khas,Car,68,68.0
+614,2026-01-26,13,Greater Kailash,Car,100,100.0
+615,2026-01-26,14,Greater Kailash,Two-wheeler,13,6.5
+616,2026-01-26,15,Vasant Kunj,Two-wheeler,84,42.0
+617,2026-01-26,16,Model Town,Car,73,73.0
+618,2026-01-26,17,Hauz Khas,Two-wheeler,68,34.0
+619,2026-01-26,18,Rajouri Garden,Two-wheeler,53,26.5
+620,2026-01-26,19,Connaught Place,Two-wheeler,46,23.0
+621,2026-01-26,20,Pitampura,Two-wheeler,104,52.0
+622,2026-01-26,21,Vasant Kunj,Two-wheeler,85,42.5
+623,2026-01-26,22,Civil Lines,Car,95,95.0
+624,2026-01-26,23,Vasant Kunj,Two-wheeler,48,24.0
+625,2026-01-27,0,Nehru Place,Two-wheeler,49,24.5
+626,2026-01-27,1,Shahdara,Car,77,77.0
+627,2026-01-27,2,Okhla,Car,20,20.0
+628,2026-01-27,3,Civil Lines,Two-wheeler,79,39.5
+629,2026-01-27,4,Preet Vihar,Two-wheeler,37,18.5
+630,2026-01-27,5,Mayur Vihar,Two-wheeler,15,7.5
+631,2026-01-27,6,IGI Airport,Car,100,100.0
+632,2026-01-27,7,Lajpat Nagar,Two-wheeler,27,13.5
+633,2026-01-27,8,Punjabi Bagh,Two-wheeler,84,42.0
+634,2026-01-27,9,Janakpuri,Car,53,53.0
+635,2026-01-27,10,Punjabi Bagh,Two-wheeler,13,6.5
+636,2026-01-27,11,Karol Bagh,Two-wheeler,80,40.0
+637,2026-01-27,12,Shahdara,Car,127,127.0
+638,2026-01-27,13,Model Town,Two-wheeler,30,15.0
+639,2026-01-27,14,Shahdara,Two-wheeler,33,16.5
+640,2026-01-27,15,Vasant Kunj,Two-wheeler,48,24.0
+641,2026-01-27,16,Greater Kailash,Two-wheeler,84,42.0
+642,2026-01-27,17,Saket,Two-wheeler,88,44.0
+643,2026-01-27,18,IGI Airport,Two-wheeler,33,16.5
+644,2026-01-27,19,Vasant Kunj,Car,103,103.0
+645,2026-01-27,20,Noida Sector 18,Two-wheeler,37,18.5
+646,2026-01-27,21,Shahdara,Two-wheeler,127,63.5
+647,2026-01-27,22,Janakpuri,Two-wheeler,79,39.5
+648,2026-01-27,23,Nehru Place,Car,65,65.0
+649,2026-01-28,0,AIIMS,Two-wheeler,63,31.5
+650,2026-01-28,1,Nehru Place,Car,104,104.0
+651,2026-01-28,2,Noida Sector 18,Two-wheeler,165,82.5
+652,2026-01-28,3,Mayur Vihar,Two-wheeler,39,19.5
+653,2026-01-28,4,Kalkaji,Car,110,110.0
+654,2026-01-28,5,Hauz Khas,Two-wheeler,58,29.0
+655,2026-01-28,6,Pitampura,Car,103,103.0
+656,2026-01-28,7,Preet Vihar,Car,130,130.0
+657,2026-01-28,8,Saket,Car,79,79.0
+658,2026-01-28,9,Pitampura,Two-wheeler,104,52.0
+659,2026-01-28,10,Rajouri Garden,Car,70,70.0
+660,2026-01-28,11,Saket,Two-wheeler,66,33.0
+661,2026-01-28,12,Kalkaji,Two-wheeler,10,5.0
+662,2026-01-28,13,Rajouri Garden,Car,108,108.0
+663,2026-01-28,14,Okhla,Two-wheeler,69,34.5
+664,2026-01-28,15,Rohini,Car,130,130.0
+665,2026-01-28,16,Punjabi Bagh,Car,64,64.0
+666,2026-01-28,17,Pitampura,Two-wheeler,110,55.0
+667,2026-01-28,18,Noida Sector 18,Two-wheeler,43,21.5
+668,2026-01-28,19,Rohini,Two-wheeler,45,22.5
+669,2026-01-28,20,Saket,Car,55,55.0
+670,2026-01-28,21,Rajouri Garden,Two-wheeler,88,44.0
+671,2026-01-28,22,IGI Airport,Two-wheeler,33,16.5
+672,2026-01-28,23,Okhla,Car,48,48.0
+673,2026-01-29,0,Saket,Two-wheeler,14,7.0
+674,2026-01-29,1,Chandni Chowk,Car,17,17.0
+675,2026-01-29,2,AIIMS,Two-wheeler,81,40.5
+676,2026-01-29,3,Okhla,Two-wheeler,69,34.5
+677,2026-01-29,4,Connaught Place,Two-wheeler,46,23.0
+678,2026-01-29,5,AIIMS,Two-wheeler,67,33.5
+679,2026-01-29,6,Kalkaji,Two-wheeler,10,5.0
+680,2026-01-29,7,Rajouri Garden,Two-wheeler,47,23.5
+681,2026-01-29,8,Janakpuri,Two-wheeler,101,50.5
+682,2026-01-29,9,Rohini,Two-wheeler,91,45.5
+683,2026-01-29,10,Shahdara,Two-wheeler,80,40.0
+684,2026-01-29,11,Kalkaji,Two-wheeler,41,20.5
+685,2026-01-29,12,Shahdara,Car,60,60.0
+686,2026-01-29,13,Karol Bagh,Two-wheeler,30,15.0
+687,2026-01-29,14,Chandni Chowk,Car,45,45.0
+688,2026-01-29,15,Rajouri Garden,Two-wheeler,88,44.0
+689,2026-01-29,16,Okhla,Car,56,56.0
+690,2026-01-29,17,Punjabi Bagh,Two-wheeler,20,10.0
+691,2026-01-29,18,Chandni Chowk,Two-wheeler,20,10.0
+692,2026-01-29,19,IGI Airport,Two-wheeler,33,16.5
+693,2026-01-29,20,Preet Vihar,Two-wheeler,55,27.5
+694,2026-01-29,21,Chandni Chowk,Car,71,71.0
+695,2026-01-29,22,Connaught Place,Two-wheeler,69,34.5
+696,2026-01-29,23,Mayur Vihar,Two-wheeler,66,33.0
+697,2026-01-30,0,Nehru Place,Car,37,37.0
+698,2026-01-30,1,Saket,Two-wheeler,71,35.5
+699,2026-01-30,2,Nehru Place,Two-wheeler,23,11.5
+700,2026-01-30,3,Nehru Place,Two-wheeler,71,35.5
+701,2026-01-30,4,Greater Kailash,Two-wheeler,16,8.0
+702,2026-01-30,5,Rohini,Car,145,145.0
+703,2026-01-30,6,Mayur Vihar,Two-wheeler,122,61.0
+704,2026-01-30,7,Lajpat Nagar,Two-wheeler,37,18.5
+705,2026-01-30,8,Greater Kailash,Two-wheeler,84,42.0
+706,2026-01-30,9,Shahdara,Car,31,31.0
+707,2026-01-30,10,Greater Kailash,Two-wheeler,16,8.0
+708,2026-01-30,11,Connaught Place,Two-wheeler,48,24.0
+709,2026-01-30,12,Kalkaji,Two-wheeler,10,5.0
+710,2026-01-30,13,Mayur Vihar,Car,39,39.0
+711,2026-01-30,14,Greater Kailash,Car,74,74.0
+712,2026-01-30,15,Nehru Place,Two-wheeler,74,37.0
+713,2026-01-30,16,Connaught Place,Two-wheeler,42,21.0
+714,2026-01-30,17,Connaught Place,Car,42,42.0
+715,2026-01-30,18,Preet Vihar,Two-wheeler,37,18.5
+716,2026-01-30,19,IGI Airport,Two-wheeler,75,37.5
+717,2026-01-30,20,Connaught Place,Car,60,60.0
+718,2026-01-30,21,Okhla,Car,103,103.0
+719,2026-01-30,22,Connaught Place,Car,47,47.0
+720,2026-01-30,23,Vasant Kunj,Two-wheeler,47,23.5
+721,2026-01-31,0,Noida Sector 18,Two-wheeler,63,31.5
+722,2026-01-31,1,Preet Vihar,Car,123,123.0
+723,2026-01-31,2,Noida Sector 18,Two-wheeler,63,31.5
+724,2026-01-31,3,Pitampura,Two-wheeler,30,15.0
+725,2026-01-31,4,Connaught Place,Two-wheeler,17,8.5
+726,2026-01-31,5,Saket,Car,55,55.0
+727,2026-01-31,6,Vasant Kunj,Car,81,81.0
+728,2026-01-31,7,Noida Sector 18,Two-wheeler,43,21.5
+729,2026-01-31,8,Vasant Kunj,Two-wheeler,68,34.0
+730,2026-01-31,9,Janakpuri,Car,102,102.0
+731,2026-01-31,10,IGI Airport,Two-wheeler,64,32.0
+732,2026-01-31,11,Vasant Kunj,Two-wheeler,34,17.0
+733,2026-01-31,12,Preet Vihar,Two-wheeler,18,9.0
+734,2026-01-31,13,Rohini,Car,133,133.0
+735,2026-01-31,14,Noida Sector 18,Two-wheeler,108,54.0
+736,2026-01-31,15,AIIMS,Two-wheeler,70,35.0
+737,2026-01-31,16,Shahdara,Car,70,70.0
+738,2026-01-31,17,Greater Kailash,Two-wheeler,74,37.0
+739,2026-01-31,18,Civil Lines,Car,74,74.0
+740,2026-01-31,19,Punjabi Bagh,Car,89,89.0
+741,2026-01-31,20,Janakpuri,Two-wheeler,72,36.0
+742,2026-01-31,21,Model Town,Two-wheeler,51,25.5
+743,2026-01-31,22,AIIMS,Two-wheeler,67,33.5
+744,2026-01-31,23,Shahdara,Car,113,113.0
+745,2026-02-01,0,Rohini,Two-wheeler,137,68.5
+746,2026-02-01,1,Punjabi Bagh,Two-wheeler,86,43.0
+747,2026-02-01,2,Vasant Kunj,Two-wheeler,85,42.5
+748,2026-02-01,3,Noida Sector 18,Two-wheeler,137,68.5
+749,2026-02-01,4,Model Town,Two-wheeler,52,26.0
+750,2026-02-01,5,Nehru Place,Car,104,104.0
+751,2026-02-01,6,Civil Lines,Car,74,74.0
+752,2026-02-01,7,Pitampura,Car,103,103.0
+753,2026-02-01,8,Model Town,Car,104,104.0
+754,2026-02-01,9,AIIMS,Car,126,126.0
+755,2026-02-01,10,AIIMS,Two-wheeler,54,27.0
+756,2026-02-01,11,Rohini,Car,91,91.0
+757,2026-02-01,12,Greater Kailash,Two-wheeler,20,10.0
+758,2026-02-01,13,IGI Airport,Car,83,83.0
+759,2026-02-01,14,Model Town,Two-wheeler,40,20.0
+760,2026-02-01,15,IGI Airport,Two-wheeler,49,24.5
+761,2026-02-01,16,Mayur Vihar,Car,66,66.0
+762,2026-02-01,17,Model Town,Car,97,97.0
+763,2026-02-01,18,Rohini,Car,126,126.0
+764,2026-02-01,19,AIIMS,Two-wheeler,68,34.0
+765,2026-02-01,20,IGI Airport,Two-wheeler,69,34.5
+766,2026-02-01,21,Kalkaji,Car,93,93.0
+767,2026-02-01,22,Hauz Khas,Two-wheeler,59,29.5
+768,2026-02-01,23,Mayur Vihar,Two-wheeler,85,42.5
+769,2026-02-02,0,Greater Kailash,Car,78,78.0
+770,2026-02-02,1,AIIMS,Car,81,81.0
+771,2026-02-02,2,Karol Bagh,Car,55,55.0
+772,2026-02-02,3,AIIMS,Two-wheeler,83,41.5
+773,2026-02-02,4,Preet Vihar,Two-wheeler,64,32.0
+774,2026-02-02,5,Mayur Vihar,Two-wheeler,37,18.5
+775,2026-02-02,6,Janakpuri,Two-wheeler,33,16.5
+776,2026-02-02,7,Vasant Kunj,Two-wheeler,66,33.0
+777,2026-02-02,8,Saket,Two-wheeler,23,11.5
+778,2026-02-02,9,Hauz Khas,Car,74,74.0
+779,2026-02-02,10,IGI Airport,Two-wheeler,52,26.0
+780,2026-02-02,11,Chandni Chowk,Two-wheeler,81,40.5
+781,2026-02-02,12,Noida Sector 18,Two-wheeler,63,31.5
+782,2026-02-02,13,Mayur Vihar,Car,39,39.0
+783,2026-02-02,14,Greater Kailash,Two-wheeler,74,37.0
+784,2026-02-02,15,Shahdara,Car,77,77.0
+785,2026-02-02,16,Okhla,Two-wheeler,86,43.0
+786,2026-02-02,17,Noida Sector 18,Car,120,120.0
+787,2026-02-02,18,Kalkaji,Two-wheeler,23,11.5
+788,2026-02-02,19,Saket,Two-wheeler,14,7.0
+789,2026-02-02,20,Vasant Kunj,Car,50,50.0
+790,2026-02-02,21,Civil Lines,Two-wheeler,74,37.0
+791,2026-02-02,22,Nehru Place,Car,71,71.0
+792,2026-02-02,23,Kalkaji,Two-wheeler,93,46.5
+793,2026-02-03,0,Preet Vihar,Two-wheeler,95,47.5
+794,2026-02-03,1,AIIMS,Two-wheeler,67,33.5
+795,2026-02-03,2,Noida Sector 18,Car,111,111.0
+796,2026-02-03,3,Hauz Khas,Two-wheeler,14,7.0
+797,2026-02-03,4,Mayur Vihar,Two-wheeler,33,16.5
+798,2026-02-03,5,Pitampura,Car,110,110.0
+799,2026-02-03,6,Noida Sector 18,Two-wheeler,79,39.5
+800,2026-02-03,7,Okhla,Two-wheeler,69,34.5
+801,2026-02-03,8,AIIMS,Two-wheeler,49,24.5
+802,2026-02-03,9,Rajouri Garden,Two-wheeler,48,24.0
+803,2026-02-03,10,Shahdara,Car,107,107.0
+804,2026-02-03,11,Okhla,Two-wheeler,27,13.5
+805,2026-02-03,12,Rajouri Garden,Car,80,80.0
+806,2026-02-03,13,Dwarka,Car,105,105.0
+807,2026-02-03,14,Shahdara,Two-wheeler,42,21.0
+808,2026-02-03,15,Connaught Place,Two-wheeler,48,24.0
+809,2026-02-03,16,Civil Lines,Car,86,86.0
+810,2026-02-03,17,Kalkaji,Two-wheeler,47,23.5
+811,2026-02-03,18,Shahdara,Two-wheeler,33,16.5
+812,2026-02-03,19,Rohini,Car,130,130.0
+813,2026-02-03,20,Model Town,Car,96,96.0
+814,2026-02-03,21,Preet Vihar,Two-wheeler,62,31.0
+815,2026-02-03,22,Noida Sector 18,Car,87,87.0
+816,2026-02-03,23,Connaught Place,Car,63,63.0
+817,2026-02-04,0,Preet Vihar,Car,86,86.0
+818,2026-02-04,1,Nehru Place,Two-wheeler,10,5.0
+819,2026-02-04,2,Dwarka,Two-wheeler,78,39.0
+820,2026-02-04,3,Dwarka,Two-wheeler,59,29.5
+821,2026-02-04,4,Preet Vihar,Two-wheeler,18,9.0
+822,2026-02-04,5,Mayur Vihar,Two-wheeler,49,24.5
+823,2026-02-04,6,Lajpat Nagar,Two-wheeler,21,10.5
+824,2026-02-04,7,Noida Sector 18,Two-wheeler,87,43.5
+825,2026-02-04,8,Chandni Chowk,Car,56,56.0
+826,2026-02-04,9,Mayur Vihar,Two-wheeler,48,24.0
+827,2026-02-04,10,Preet Vihar,Two-wheeler,50,25.0
+828,2026-02-04,11,Shahdara,Car,80,80.0
+829,2026-02-04,12,Saket,Car,55,55.0
+830,2026-02-04,13,Karol Bagh,Two-wheeler,17,8.5
+831,2026-02-04,14,Rohini,Car,58,58.0
+832,2026-02-04,15,Karol Bagh,Two-wheeler,50,25.0
+833,2026-02-04,16,Model Town,Two-wheeler,104,52.0
+834,2026-02-04,17,Preet Vihar,Two-wheeler,48,24.0
+835,2026-02-04,18,Rohini,Car,110,110.0
+836,2026-02-04,19,Mayur Vihar,Car,66,66.0
+837,2026-02-04,20,Kalkaji,Two-wheeler,10,5.0
+838,2026-02-04,21,Mayur Vihar,Two-wheeler,100,50.0
+839,2026-02-04,22,Rajouri Garden,Two-wheeler,53,26.5
+840,2026-02-04,23,Okhla,Two-wheeler,10,5.0
+841,2026-02-05,0,Shahdara,Car,63,63.0
+842,2026-02-05,1,Connaught Place,Two-wheeler,17,8.5
+843,2026-02-05,2,Janakpuri,Car,73,73.0
+844,2026-02-05,3,Vasant Kunj,Two-wheeler,34,17.0
+845,2026-02-05,4,Janakpuri,Two-wheeler,22,11.0
+846,2026-02-05,5,Saket,Two-wheeler,32,16.0
+847,2026-02-05,6,Lajpat Nagar,Car,133,133.0
+848,2026-02-05,7,Chandni Chowk,Two-wheeler,72,36.0
+849,2026-02-05,8,Noida Sector 18,Two-wheeler,64,32.0
+850,2026-02-05,9,Kalkaji,Car,75,75.0
+851,2026-02-05,10,Punjabi Bagh,Two-wheeler,30,15.0
+852,2026-02-05,11,Mayur Vihar,Two-wheeler,75,37.5
+853,2026-02-05,12,Pitampura,Car,86,86.0
+854,2026-02-05,13,Mayur Vihar,Car,50,50.0
+855,2026-02-05,14,Connaught Place,Two-wheeler,48,24.0
+856,2026-02-05,15,Greater Kailash,Two-wheeler,58,29.0
+857,2026-02-05,16,Chandni Chowk,Two-wheeler,13,6.5
+858,2026-02-05,17,IGI Airport,Two-wheeler,92,46.0
+859,2026-02-05,18,Dwarka,Two-wheeler,33,16.5
+860,2026-02-05,19,Model Town,Two-wheeler,40,20.0
+861,2026-02-05,20,Preet Vihar,Two-wheeler,30,15.0
+862,2026-02-05,21,Janakpuri,Car,53,53.0
+863,2026-02-05,22,Preet Vihar,Car,83,83.0
+864,2026-02-05,23,Rohini,Two-wheeler,126,63.0
+865,2026-02-06,0,Model Town,Two-wheeler,96,48.0
+866,2026-02-06,1,Vasant Kunj,Two-wheeler,27,13.5
+867,2026-02-06,2,Vasant Kunj,Car,75,75.0
+868,2026-02-06,3,Saket,Car,92,92.0
+869,2026-02-06,4,Noida Sector 18,Car,57,57.0
+870,2026-02-06,5,Hauz Khas,Two-wheeler,14,7.0
+871,2026-02-06,6,Lajpat Nagar,Two-wheeler,68,34.0
+872,2026-02-06,7,IGI Airport,Car,54,54.0
+873,2026-02-06,8,Punjabi Bagh,Two-wheeler,75,37.5
+874,2026-02-06,9,Karol Bagh,Car,51,51.0
+875,2026-02-06,10,Saket,Two-wheeler,71,35.5
+876,2026-02-06,11,Kalkaji,Car,105,105.0
+877,2026-02-06,12,Civil Lines,Two-wheeler,91,45.5
+878,2026-02-06,13,Noida Sector 18,Car,64,64.0
+879,2026-02-06,14,Janakpuri,Car,74,74.0
+880,2026-02-06,15,Saket,Car,106,106.0
+881,2026-02-06,16,Rohini,Car,145,145.0
+882,2026-02-06,17,Rohini,Car,152,152.0
+883,2026-02-06,18,Preet Vihar,Two-wheeler,58,29.0
+884,2026-02-06,19,Chandni Chowk,Two-wheeler,17,8.5
+885,2026-02-06,20,IGI Airport,Car,92,92.0
+886,2026-02-06,21,Shahdara,Two-wheeler,92,46.0
+887,2026-02-06,22,Civil Lines,Two-wheeler,74,37.0
+888,2026-02-06,23,Civil Lines,Two-wheeler,17,8.5
+889,2026-02-07,0,IGI Airport,Car,55,55.0
+890,2026-02-07,1,Janakpuri,Car,93,93.0
+891,2026-02-07,2,Rohini,Two-wheeler,126,63.0
+892,2026-02-07,3,Noida Sector 18,Two-wheeler,64,32.0
+893,2026-02-07,4,Civil Lines,Two-wheeler,47,23.5
+894,2026-02-07,5,Kalkaji,Two-wheeler,8,4.0
+895,2026-02-07,6,Rajouri Garden,Two-wheeler,13,6.5
+896,2026-02-07,7,Pitampura,Car,118,118.0
+897,2026-02-07,8,Lajpat Nagar,Two-wheeler,84,42.0
+898,2026-02-07,9,Model Town,Two-wheeler,99,49.5
+899,2026-02-07,10,Kalkaji,Two-wheeler,105,52.5
+900,2026-02-07,11,Civil Lines,Car,74,74.0
+901,2026-02-07,12,Civil Lines,Car,82,82.0
+902,2026-02-07,13,Greater Kailash,Two-wheeler,16,8.0
+903,2026-02-07,14,Kalkaji,Car,79,79.0
+904,2026-02-07,15,Model Town,Two-wheeler,48,24.0
+905,2026-02-07,16,Preet Vihar,Car,105,105.0
+906,2026-02-07,17,Chandni Chowk,Car,101,101.0
+907,2026-02-07,18,Okhla,Two-wheeler,35,17.5
+908,2026-02-07,19,Punjabi Bagh,Car,68,68.0
+909,2026-02-07,20,Preet Vihar,Two-wheeler,64,32.0
+910,2026-02-07,21,Mayur Vihar,Two-wheeler,50,25.0
+911,2026-02-07,22,Preet Vihar,Car,130,130.0
+912,2026-02-07,23,Mayur Vihar,Two-wheeler,86,43.0
+913,2026-02-08,0,Karol Bagh,Two-wheeler,57,28.5
+914,2026-02-08,1,Mayur Vihar,Two-wheeler,39,19.5
+915,2026-02-08,2,Janakpuri,Two-wheeler,22,11.0
+916,2026-02-08,3,IGI Airport,Car,66,66.0
+917,2026-02-08,4,Kalkaji,Car,93,93.0
+918,2026-02-08,5,Rajouri Garden,Two-wheeler,88,44.0
+919,2026-02-08,6,Hauz Khas,Two-wheeler,63,31.5
+920,2026-02-08,7,Dwarka,Two-wheeler,127,63.5
+921,2026-02-08,8,Lajpat Nagar,Two-wheeler,70,35.0
+922,2026-02-08,9,Kalkaji,Two-wheeler,23,11.5
+923,2026-02-08,10,Karol Bagh,Car,75,75.0
+924,2026-02-08,11,Rajouri Garden,Two-wheeler,97,48.5
+925,2026-02-08,12,AIIMS,Two-wheeler,58,29.0
+926,2026-02-08,13,Model Town,Two-wheeler,69,34.5
+927,2026-02-08,14,Connaught Place,Two-wheeler,36,18.0
+928,2026-02-08,15,Punjabi Bagh,Two-wheeler,68,34.0
+929,2026-02-08,16,Shahdara,Two-wheeler,18,9.0
+930,2026-02-08,17,Rohini,Car,130,130.0
+931,2026-02-08,18,Mayur Vihar,Two-wheeler,15,7.5
+932,2026-02-08,19,Karol Bagh,Car,78,78.0
+933,2026-02-08,20,AIIMS,Two-wheeler,23,11.5
+934,2026-02-08,21,Kalkaji,Two-wheeler,41,20.5
+935,2026-02-08,22,Preet Vihar,Car,83,83.0
+936,2026-02-08,23,Okhla,Two-wheeler,36,18.0
+937,2026-02-09,0,Noida Sector 18,Car,120,120.0
+938,2026-02-09,1,Saket,Two-wheeler,55,27.5
+939,2026-02-09,2,Okhla,Two-wheeler,97,48.5
+940,2026-02-09,3,Connaught Place,Two-wheeler,48,24.0
+941,2026-02-09,4,Model Town,Two-wheeler,97,48.5
+942,2026-02-09,5,Shahdara,Two-wheeler,50,25.0
+943,2026-02-09,6,Lajpat Nagar,Two-wheeler,48,24.0
+944,2026-02-09,7,Connaught Place,Two-wheeler,63,31.5
+945,2026-02-09,8,Civil Lines,Two-wheeler,92,46.0
+946,2026-02-09,9,Nehru Place,Two-wheeler,71,35.5
+947,2026-02-09,10,Okhla,Car,35,35.0
+948,2026-02-09,11,Civil Lines,Car,39,39.0
+949,2026-02-09,12,Mayur Vihar,Car,39,39.0
+950,2026-02-09,13,Model Town,Car,75,75.0
+951,2026-02-09,14,Chandni Chowk,Two-wheeler,69,34.5
+952,2026-02-09,15,Model Town,Two-wheeler,92,46.0
+953,2026-02-09,16,Karol Bagh,Two-wheeler,23,11.5
+954,2026-02-09,17,Greater Kailash,Two-wheeler,41,20.5
+955,2026-02-09,18,Chandni Chowk,Car,58,58.0
+956,2026-02-09,19,Shahdara,Two-wheeler,80,40.0
+957,2026-02-09,20,Pitampura,Two-wheeler,94,47.0
+958,2026-02-09,21,Civil Lines,Two-wheeler,74,37.0
+959,2026-02-09,22,Rajouri Garden,Two-wheeler,32,16.0
+960,2026-02-09,23,Shahdara,Two-wheeler,63,31.5
+961,2026-02-10,0,Civil Lines,Two-wheeler,63,31.5
+962,2026-02-10,1,Preet Vihar,Two-wheeler,62,31.0
+963,2026-02-10,2,Vasant Kunj,Two-wheeler,137,68.5
+964,2026-02-10,3,Okhla,Two-wheeler,97,48.5
+965,2026-02-10,4,Model Town,Two-wheeler,40,20.0
+966,2026-02-10,5,Rohini,Car,88,88.0
+967,2026-02-10,6,Kalkaji,Car,20,20.0
+968,2026-02-10,7,Vasant Kunj,Car,73,73.0
+969,2026-02-10,8,Preet Vihar,Two-wheeler,58,29.0
+970,2026-02-10,9,Vasant Kunj,Car,95,95.0
+971,2026-02-10,10,Vasant Kunj,Two-wheeler,73,36.5
+972,2026-02-10,11,Rajouri Garden,Two-wheeler,84,42.0
+973,2026-02-10,12,Vasant Kunj,Two-wheeler,103,51.5
+974,2026-02-10,13,Civil Lines,Two-wheeler,27,13.5
+975,2026-02-10,14,Rohini,Two-wheeler,147,73.5
+976,2026-02-10,15,Hauz Khas,Two-wheeler,74,37.0
+977,2026-02-10,16,Rohini,Two-wheeler,131,65.5
+978,2026-02-10,17,Saket,Two-wheeler,27,13.5
+979,2026-02-10,18,Mayur Vihar,Two-wheeler,94,47.0
+980,2026-02-10,19,Kalkaji,Two-wheeler,48,24.0
+981,2026-02-10,20,Connaught Place,Two-wheeler,42,21.0
+982,2026-02-10,21,Saket,Two-wheeler,14,7.0
+983,2026-02-10,22,Okhla,Two-wheeler,62,31.0
+984,2026-02-10,23,Greater Kailash,Car,62,62.0
+985,2026-02-11,0,Karol Bagh,Two-wheeler,20,10.0
+986,2026-02-11,1,Lajpat Nagar,Two-wheeler,37,18.5
+987,2026-02-11,2,Vasant Kunj,Two-wheeler,69,34.5
+988,2026-02-11,3,Punjabi Bagh,Two-wheeler,77,38.5
+989,2026-02-11,4,IGI Airport,Car,113,113.0
+990,2026-02-11,5,Lajpat Nagar,Two-wheeler,21,10.5
+991,2026-02-11,6,Dwarka,Car,68,68.0
+992,2026-02-11,7,Rajouri Garden,Car,86,86.0
+993,2026-02-11,8,Mayur Vihar,Car,100,100.0
+994,2026-02-11,9,IGI Airport,Car,71,71.0
+995,2026-02-11,10,Nehru Place,Car,74,74.0
+996,2026-02-11,11,Hauz Khas,Car,131,131.0
+997,2026-02-11,12,Dwarka,Two-wheeler,87,43.5
+998,2026-02-11,13,Hauz Khas,Two-wheeler,27,13.5
+999,2026-02-11,14,Preet Vihar,Car,95,95.0
+1000,2026-02-11,15,Nehru Place,Two-wheeler,14,7.0
+1001,2026-02-11,16,IGI Airport,Two-wheeler,52,26.0
+1002,2026-02-11,17,AIIMS,Two-wheeler,85,42.5
+1003,2026-02-11,18,Civil Lines,Two-wheeler,87,43.5
+1004,2026-02-11,19,Chandni Chowk,Car,58,58.0
+1005,2026-02-11,20,Vasant Kunj,Two-wheeler,69,34.5
+1006,2026-02-11,21,Punjabi Bagh,Two-wheeler,58,29.0
+1007,2026-02-11,22,Kalkaji,Two-wheeler,104,52.0
+1008,2026-02-11,23,Kalkaji,Two-wheeler,75,37.5
+1009,2026-02-12,0,Shahdara,Two-wheeler,50,25.0
+1010,2026-02-12,1,Chandni Chowk,Two-wheeler,30,15.0
+1011,2026-02-12,2,Shahdara,Two-wheeler,33,16.5
+1012,2026-02-12,3,Chandni Chowk,Two-wheeler,81,40.5
+1013,2026-02-12,4,Dwarka,Car,104,104.0
+1014,2026-02-12,5,Civil Lines,Car,92,92.0
+1015,2026-02-12,6,Dwarka,Two-wheeler,96,48.0
+1016,2026-02-12,7,Shahdara,Two-wheeler,31,15.5
+1017,2026-02-12,8,Connaught Place,Car,47,47.0
+1018,2026-02-12,9,Karol Bagh,Two-wheeler,51,25.5
+1019,2026-02-12,10,Janakpuri,Car,33,33.0
+1020,2026-02-12,11,IGI Airport,Two-wheeler,99,49.5
+1021,2026-02-12,12,Vasant Kunj,Car,50,50.0
+1022,2026-02-12,13,Shahdara,Two-wheeler,52,26.0
+1023,2026-02-12,14,Vasant Kunj,Car,110,110.0
+1024,2026-02-12,15,IGI Airport,Two-wheeler,113,56.5
+1025,2026-02-12,16,IGI Airport,Two-wheeler,69,34.5
+1026,2026-02-12,17,Noida Sector 18,Car,108,108.0
+1027,2026-02-12,18,Hauz Khas,Two-wheeler,68,34.0
+1028,2026-02-12,19,Kalkaji,Two-wheeler,79,39.5
+1029,2026-02-12,20,Saket,Two-wheeler,24,12.0
+1030,2026-02-12,21,Civil Lines,Two-wheeler,82,41.0
+1031,2026-02-12,22,Okhla,Two-wheeler,20,10.0
+1032,2026-02-12,23,Shahdara,Two-wheeler,92,46.0
+1033,2026-02-13,0,Hauz Khas,Two-wheeler,131,65.5
+1034,2026-02-13,1,Lajpat Nagar,Two-wheeler,20,10.0
+1035,2026-02-13,2,Hauz Khas,Two-wheeler,17,8.5
+1036,2026-02-13,3,Chandni Chowk,Two-wheeler,65,32.5
+1037,2026-02-13,4,Chandni Chowk,Two-wheeler,31,15.5
+1038,2026-02-13,5,Rajouri Garden,Car,62,62.0
+1039,2026-02-13,6,Civil Lines,Two-wheeler,53,26.5
+1040,2026-02-13,7,Rajouri Garden,Two-wheeler,13,6.5
+1041,2026-02-13,8,Karol Bagh,Car,78,78.0
+1042,2026-02-13,9,AIIMS,Two-wheeler,36,18.0
+1043,2026-02-13,10,Lajpat Nagar,Two-wheeler,70,35.0
+1044,2026-02-13,11,Okhla,Car,109,109.0
+1045,2026-02-13,12,Vasant Kunj,Two-wheeler,75,37.5
+1046,2026-02-13,13,Rohini,Car,139,139.0
+1047,2026-02-13,14,Connaught Place,Two-wheeler,46,23.0
+1048,2026-02-13,15,Punjabi Bagh,Car,74,74.0
+1049,2026-02-13,16,Okhla,Two-wheeler,115,57.5
+1050,2026-02-13,17,Noida Sector 18,Two-wheeler,64,32.0
+1051,2026-02-13,18,Vasant Kunj,Two-wheeler,27,13.5
+1052,2026-02-13,19,Punjabi Bagh,Two-wheeler,20,10.0
+1053,2026-02-13,20,Chandni Chowk,Two-wheeler,83,41.5
+1054,2026-02-13,21,Rajouri Garden,Two-wheeler,86,43.0
+1055,2026-02-13,22,Hauz Khas,Two-wheeler,92,46.0
+1056,2026-02-13,23,Punjabi Bagh,Car,80,80.0
+1057,2026-02-14,0,Vasant Kunj,Car,84,84.0
+1058,2026-02-14,1,Kalkaji,Car,105,105.0
+1059,2026-02-14,2,Chandni Chowk,Two-wheeler,31,15.5
+1060,2026-02-14,3,Mayur Vihar,Two-wheeler,37,18.5
+1061,2026-02-14,4,Hauz Khas,Two-wheeler,49,24.5
+1062,2026-02-14,5,Dwarka,Two-wheeler,88,44.0
+1063,2026-02-14,6,Rajouri Garden,Car,78,78.0
+1064,2026-02-14,7,Rohini,Two-wheeler,45,22.5
+1065,2026-02-14,8,Model Town,Two-wheeler,52,26.0
+1066,2026-02-14,9,Punjabi Bagh,Car,102,102.0
+1067,2026-02-14,10,Janakpuri,Two-wheeler,78,39.0
+1068,2026-02-14,11,Shahdara,Car,102,102.0
+1069,2026-02-14,12,Lajpat Nagar,Two-wheeler,43,21.5
+1070,2026-02-14,13,Connaught Place,Two-wheeler,69,34.5
+1071,2026-02-14,14,Saket,Two-wheeler,24,12.0
+1072,2026-02-14,15,Model Town,Two-wheeler,40,20.0
+1073,2026-02-14,16,Preet Vihar,Two-wheeler,48,24.0
+1074,2026-02-14,17,Pitampura,Car,85,85.0
+1075,2026-02-14,18,Kalkaji,Two-wheeler,79,39.5
+1076,2026-02-14,19,Noida Sector 18,Two-wheeler,43,21.5
+1077,2026-02-14,20,Greater Kailash,Car,74,74.0
+1078,2026-02-14,21,Rohini,Car,133,133.0
+1079,2026-02-14,22,Chandni Chowk,Two-wheeler,65,32.5
+1080,2026-02-14,23,Connaught Place,Car,102,102.0
+1081,2026-02-15,0,Kalkaji,Two-wheeler,75,37.5
+1082,2026-02-15,1,Model Town,Two-wheeler,84,42.0
+1083,2026-02-15,2,Shahdara,Car,81,81.0
+1084,2026-02-15,3,Civil Lines,Two-wheeler,74,37.0
+1085,2026-02-15,4,Connaught Place,Car,58,58.0
+1086,2026-02-15,5,AIIMS,Two-wheeler,67,33.5
+1087,2026-02-15,6,Punjabi Bagh,Two-wheeler,46,23.0
+1088,2026-02-15,7,Karol Bagh,Two-wheeler,30,15.0
+1089,2026-02-15,8,Kalkaji,Car,48,48.0
+1090,2026-02-15,9,Vasant Kunj,Two-wheeler,87,43.5
+1091,2026-02-15,10,Dwarka,Two-wheeler,68,34.0
+1092,2026-02-15,11,Janakpuri,Car,63,63.0
+1093,2026-02-15,12,Okhla,Two-wheeler,13,6.5
+1094,2026-02-15,13,Rajouri Garden,Two-wheeler,80,40.0
+1095,2026-02-15,14,AIIMS,Two-wheeler,37,18.5
+1096,2026-02-15,15,Noida Sector 18,Two-wheeler,37,18.5
+1097,2026-02-15,16,Nehru Place,Two-wheeler,74,37.0
+1098,2026-02-15,17,Kalkaji,Car,110,110.0
+1099,2026-02-15,18,Kalkaji,Car,82,82.0
+1100,2026-02-15,19,Chandni Chowk,Two-wheeler,96,48.0
+1101,2026-02-15,20,AIIMS,Two-wheeler,62,31.0
+1102,2026-02-15,21,Karol Bagh,Two-wheeler,33,16.5
+1103,2026-02-15,22,Karol Bagh,Two-wheeler,78,39.0
+1104,2026-02-15,23,Connaught Place,Two-wheeler,56,28.0
+1105,2026-02-16,0,AIIMS,Two-wheeler,23,11.5
+1106,2026-02-16,1,Dwarka,Two-wheeler,122,61.0
+1107,2026-02-16,2,Rohini,Two-wheeler,88,44.0
+1108,2026-02-16,3,Punjabi Bagh,Two-wheeler,50,25.0
+1109,2026-02-16,4,Dwarka,Car,122,122.0
+1110,2026-02-16,5,Nehru Place,Two-wheeler,27,13.5
+1111,2026-02-16,6,Vasant Kunj,Two-wheeler,37,18.5
+1112,2026-02-16,7,Connaught Place,Car,60,60.0
+1113,2026-02-16,8,Preet Vihar,Two-wheeler,80,40.0
+1114,2026-02-16,9,Punjabi Bagh,Two-wheeler,33,16.5
+1115,2026-02-16,10,Mayur Vihar,Two-wheeler,48,24.0
+1116,2026-02-16,11,Connaught Place,Two-wheeler,46,23.0
+1117,2026-02-16,12,Okhla,Two-wheeler,20,10.0
+1118,2026-02-16,13,Okhla,Two-wheeler,13,6.5
+1119,2026-02-16,14,AIIMS,Two-wheeler,48,24.0
+1120,2026-02-16,15,Pitampura,Car,78,78.0
+1121,2026-02-16,16,Punjabi Bagh,Car,84,84.0
+1122,2026-02-16,17,Kalkaji,Car,88,88.0
+1123,2026-02-16,18,Connaught Place,Car,49,49.0
+1124,2026-02-16,19,Vasant Kunj,Two-wheeler,66,33.0
+1125,2026-02-16,20,Vasant Kunj,Car,110,110.0
+1126,2026-02-16,21,Saket,Two-wheeler,23,11.5
+1127,2026-02-16,22,Connaught Place,Car,56,56.0
+1128,2026-02-16,23,Chandni Chowk,Car,56,56.0
+1129,2026-02-17,0,IGI Airport,Two-wheeler,33,16.5
+1130,2026-02-17,1,Okhla,Two-wheeler,86,43.0
+1131,2026-02-17,2,Vasant Kunj,Two-wheeler,37,18.5
+1132,2026-02-17,3,Punjabi Bagh,Two-wheeler,80,40.0
+1133,2026-02-17,4,Noida Sector 18,Two-wheeler,43,21.5
+1134,2026-02-17,5,IGI Airport,Car,71,71.0
+1135,2026-02-17,6,Okhla,Two-wheeler,86,43.0
+1136,2026-02-17,7,Nehru Place,Two-wheeler,55,27.5
+1137,2026-02-17,8,IGI Airport,Two-wheeler,83,41.5
+1138,2026-02-17,9,Pitampura,Two-wheeler,51,25.5
+1139,2026-02-17,10,Kalkaji,Two-wheeler,110,55.0
+1140,2026-02-17,11,AIIMS,Car,27,27.0
+1141,2026-02-17,12,Model Town,Car,104,104.0
+1142,2026-02-17,13,Connaught Place,Two-wheeler,48,24.0
+1143,2026-02-17,14,Kalkaji,Car,71,71.0
+1144,2026-02-17,15,Kalkaji,Two-wheeler,41,20.5
+1145,2026-02-17,16,Model Town,Two-wheeler,75,37.5
+1146,2026-02-17,17,AIIMS,Two-wheeler,11,5.5
+1147,2026-02-17,18,Vasant Kunj,Car,73,73.0
+1148,2026-02-17,19,Karol Bagh,Two-wheeler,71,35.5
+1149,2026-02-17,20,Karol Bagh,Two-wheeler,20,10.0
+1150,2026-02-17,21,Greater Kailash,Car,142,142.0
+1151,2026-02-17,22,AIIMS,Car,48,48.0
+1152,2026-02-17,23,Janakpuri,Two-wheeler,83,41.5
+1153,2026-02-18,0,Hauz Khas,Two-wheeler,11,5.5
+1154,2026-02-18,1,Connaught Place,Two-wheeler,69,34.5
+1155,2026-02-18,2,Janakpuri,Two-wheeler,33,16.5
+1156,2026-02-18,3,Nehru Place,Two-wheeler,26,13.0
+1157,2026-02-18,4,Kalkaji,Two-wheeler,94,47.0
+1158,2026-02-18,5,Okhla,Car,36,36.0
+1159,2026-02-18,6,Greater Kailash,Two-wheeler,100,50.0
+1160,2026-02-18,7,Karol Bagh,Two-wheeler,48,24.0
+1161,2026-02-18,8,Saket,Car,106,106.0
+1162,2026-02-18,9,Model Town,Car,84,84.0
+1163,2026-02-18,10,Greater Kailash,Two-wheeler,84,42.0
+1164,2026-02-18,11,Hauz Khas,Two-wheeler,21,10.5
+1165,2026-02-18,12,Greater Kailash,Two-wheeler,78,39.0
+1166,2026-02-18,13,Hauz Khas,Two-wheeler,74,37.0
+1167,2026-02-18,14,Preet Vihar,Two-wheeler,77,38.5
+1168,2026-02-18,15,Rohini,Car,160,160.0
+1169,2026-02-18,16,IGI Airport,Two-wheeler,110,55.0
+1170,2026-02-18,17,Noida Sector 18,Two-wheeler,120,60.0
+1171,2026-02-18,18,Dwarka,Car,137,137.0
+1172,2026-02-18,19,Civil Lines,Two-wheeler,63,31.5
+1173,2026-02-18,20,Mayur Vihar,Two-wheeler,39,19.5
+1174,2026-02-18,21,IGI Airport,Car,113,113.0
+1175,2026-02-18,22,Dwarka,Two-wheeler,75,37.5
+1176,2026-02-18,23,Chandni Chowk,Two-wheeler,50,25.0
+1177,2026-02-19,0,Okhla,Two-wheeler,13,6.5
+1178,2026-02-19,1,Janakpuri,Car,79,79.0
+1179,2026-02-19,2,AIIMS,Car,68,68.0
+1180,2026-02-19,3,Karol Bagh,Two-wheeler,51,25.5
+1181,2026-02-19,4,Mayur Vihar,Two-wheeler,41,20.5
+1182,2026-02-19,5,Lajpat Nagar,Two-wheeler,37,18.5
+1183,2026-02-19,6,Kalkaji,Two-wheeler,23,11.5
+1184,2026-02-19,7,Vasant Kunj,Car,75,75.0
+1185,2026-02-19,8,Rajouri Garden,Two-wheeler,32,16.0
+1186,2026-02-19,9,Model Town,Car,69,69.0
+1187,2026-02-19,10,Mayur Vihar,Two-wheeler,122,61.0
+1188,2026-02-19,11,Saket,Two-wheeler,64,32.0
+1189,2026-02-19,12,Janakpuri,Car,74,74.0
+1190,2026-02-19,13,Civil Lines,Car,74,74.0
+1191,2026-02-19,14,Okhla,Car,115,115.0
+1192,2026-02-19,15,Hauz Khas,Two-wheeler,11,5.5
+1193,2026-02-19,16,Connaught Place,Car,63,63.0
+1194,2026-02-19,17,Karol Bagh,Two-wheeler,78,39.0
+1195,2026-02-19,18,Noida Sector 18,Two-wheeler,41,20.5
+1196,2026-02-19,19,Pitampura,Car,92,92.0
+1197,2026-02-19,20,Punjabi Bagh,Two-wheeler,84,42.0
+1198,2026-02-19,21,Chandni Chowk,Two-wheeler,83,41.5
+1199,2026-02-19,22,Okhla,Two-wheeler,10,5.0
+1200,2026-02-19,23,Okhla,Two-wheeler,85,42.5
+1201,2026-02-20,0,Rajouri Garden,Two-wheeler,33,16.5
+1202,2026-02-20,1,Model Town,Car,84,84.0
+1203,2026-02-20,2,Nehru Place,Two-wheeler,8,4.0
+1204,2026-02-20,3,Punjabi Bagh,Two-wheeler,13,6.5
+1205,2026-02-20,4,Janakpuri,Two-wheeler,90,45.0
+1206,2026-02-20,5,Janakpuri,Two-wheeler,33,16.5
+1207,2026-02-20,6,Janakpuri,Two-wheeler,26,13.0
+1208,2026-02-20,7,Mayur Vihar,Two-wheeler,66,33.0
+1209,2026-02-20,8,Model Town,Two-wheeler,64,32.0
+1210,2026-02-20,9,Punjabi Bagh,Two-wheeler,58,29.0
+1211,2026-02-20,10,Greater Kailash,Two-wheeler,20,10.0
+1212,2026-02-20,11,Karol Bagh,Car,50,50.0
+1213,2026-02-20,12,Model Town,Two-wheeler,99,49.5
+1214,2026-02-20,13,Dwarka,Two-wheeler,26,13.0
+1215,2026-02-20,14,Rohini,Car,139,139.0
+1216,2026-02-20,15,Rajouri Garden,Car,51,51.0
+1217,2026-02-20,16,Punjabi Bagh,Two-wheeler,40,20.0
+1218,2026-02-20,17,IGI Airport,Two-wheeler,75,37.5
+1219,2026-02-20,18,Hauz Khas,Car,79,79.0
+1220,2026-02-20,19,Lajpat Nagar,Two-wheeler,51,25.5
+1221,2026-02-20,20,Model Town,Two-wheeler,35,17.5
+1222,2026-02-20,21,AIIMS,Car,27,27.0
+1223,2026-02-20,22,Punjabi Bagh,Two-wheeler,30,15.0
+1224,2026-02-20,23,Rohini,Two-wheeler,102,51.0
+1225,2026-02-21,0,Lajpat Nagar,Car,63,63.0
+1226,2026-02-21,1,Greater Kailash,Car,66,66.0
+1227,2026-02-21,2,Rajouri Garden,Two-wheeler,62,31.0
+1228,2026-02-21,3,Rajouri Garden,Car,84,84.0
+1229,2026-02-21,4,Vasant Kunj,Two-wheeler,84,42.0
+1230,2026-02-21,5,Kalkaji,Two-wheeler,88,44.0
+1231,2026-02-21,6,Connaught Place,Two-wheeler,37,18.5
+1232,2026-02-21,7,Nehru Place,Car,65,65.0
+1233,2026-02-21,8,Civil Lines,Car,53,53.0
+1234,2026-02-21,9,Vasant Kunj,Two-wheeler,24,12.0
+1235,2026-02-21,10,Rohini,Two-wheeler,160,80.0
+1236,2026-02-21,11,IGI Airport,Two-wheeler,85,42.5
+1237,2026-02-21,12,Saket,Two-wheeler,24,12.0
+1238,2026-02-21,13,Karol Bagh,Two-wheeler,50,25.0
+1239,2026-02-21,14,Janakpuri,Two-wheeler,37,18.5
+1240,2026-02-21,15,Rohini,Two-wheeler,101,50.5
+1241,2026-02-21,16,Rohini,Two-wheeler,58,29.0
+1242,2026-02-21,17,Mayur Vihar,Car,139,139.0
+1243,2026-02-21,18,Nehru Place,Two-wheeler,50,25.0
+1244,2026-02-21,19,Nehru Place,Car,74,74.0
+1245,2026-02-21,20,Saket,Car,106,106.0
+1246,2026-02-21,21,Kalkaji,Two-wheeler,56,28.0
+1247,2026-02-21,22,Pitampura,Car,110,110.0
+1248,2026-02-21,23,Lajpat Nagar,Car,133,133.0
+1249,2026-02-22,0,Dwarka,Car,137,137.0
+1250,2026-02-22,1,IGI Airport,Two-wheeler,64,32.0
+1251,2026-02-22,2,Chandni Chowk,Two-wheeler,31,15.5
+1252,2026-02-22,3,Rohini,Car,121,121.0
+1253,2026-02-22,4,Model Town,Car,73,73.0
+1254,2026-02-22,5,Janakpuri,Two-wheeler,102,51.0
+1255,2026-02-22,6,Vasant Kunj,Two-wheeler,47,23.5
+1256,2026-02-22,7,Greater Kailash,Two-wheeler,95,47.5
+1257,2026-02-22,8,Noida Sector 18,Two-wheeler,57,28.5
+1258,2026-02-22,9,Hauz Khas,Two-wheeler,26,13.0
+1259,2026-02-22,10,Karol Bagh,Two-wheeler,41,20.5
+1260,2026-02-22,11,Preet Vihar,Car,77,77.0
+1261,2026-02-22,12,Hauz Khas,Two-wheeler,58,29.0
+1262,2026-02-22,13,Rohini,Two-wheeler,88,44.0
+1263,2026-02-22,14,AIIMS,Two-wheeler,70,35.0
+1264,2026-02-22,15,Karol Bagh,Two-wheeler,23,11.5
+1265,2026-02-22,16,Mayur Vihar,Car,86,86.0
+1266,2026-02-22,17,Punjabi Bagh,Two-wheeler,86,43.0
+1267,2026-02-22,18,Model Town,Car,83,83.0
+1268,2026-02-22,19,IGI Airport,Car,85,85.0
+1269,2026-02-22,20,Shahdara,Car,82,82.0
+1270,2026-02-22,21,Kalkaji,Two-wheeler,62,31.0
+1271,2026-02-22,22,Rajouri Garden,Two-wheeler,70,35.0
+1272,2026-02-22,23,Noida Sector 18,Two-wheeler,111,55.5
+1273,2026-02-23,0,Kalkaji,Car,82,82.0
+1274,2026-02-23,1,Pitampura,Two-wheeler,75,37.5
+1275,2026-02-23,2,Preet Vihar,Two-wheeler,43,21.5
+1276,2026-02-23,3,Preet Vihar,Two-wheeler,62,31.0
+1277,2026-02-23,4,Saket,Two-wheeler,29,14.5
+1278,2026-02-23,5,Civil Lines,Two-wheeler,74,37.0
+1279,2026-02-23,6,AIIMS,Two-wheeler,48,24.0
+1280,2026-02-23,7,Civil Lines,Car,74,74.0
+1281,2026-02-23,8,Punjabi Bagh,Car,75,75.0
+1282,2026-02-23,9,Vasant Kunj,Car,27,27.0
+1283,2026-02-23,10,Nehru Place,Two-wheeler,13,6.5
+1284,2026-02-23,11,Shahdara,Car,102,102.0
+1285,2026-02-23,12,Nehru Place,Car,71,71.0
+1286,2026-02-23,13,Kalkaji,Two-wheeler,48,24.0
+1287,2026-02-23,14,Lajpat Nagar,Two-wheeler,14,7.0
+1288,2026-02-23,15,Shahdara,Car,78,78.0
+1289,2026-02-23,16,Lajpat Nagar,Car,84,84.0
+1290,2026-02-23,17,Shahdara,Two-wheeler,92,46.0
+1291,2026-02-23,18,IGI Airport,Two-wheeler,54,27.0
+1292,2026-02-23,19,Dwarka,Car,115,115.0
+1293,2026-02-23,20,Janakpuri,Two-wheeler,68,34.0
+1294,2026-02-23,21,Noida Sector 18,Car,120,120.0
+1295,2026-02-23,22,Noida Sector 18,Car,120,120.0
+1296,2026-02-23,23,AIIMS,Two-wheeler,24,12.0
+1297,2026-02-24,0,Vasant Kunj,Car,84,84.0
+1298,2026-02-24,1,Mayur Vihar,Car,37,37.0
+1299,2026-02-24,2,Nehru Place,Two-wheeler,97,48.5
+1300,2026-02-24,3,Dwarka,Two-wheeler,75,37.5
+1301,2026-02-24,4,Karol Bagh,Car,78,78.0
+1302,2026-02-24,5,Okhla,Two-wheeler,36,18.0
+1303,2026-02-24,6,Lajpat Nagar,Two-wheeler,13,6.5
+1304,2026-02-24,7,Pitampura,Two-wheeler,78,39.0
+1305,2026-02-24,8,Civil Lines,Car,87,87.0
+1306,2026-02-24,9,Model Town,Two-wheeler,83,41.5
+1307,2026-02-24,10,Vasant Kunj,Car,66,66.0
+1308,2026-02-24,11,Karol Bagh,Car,78,78.0
+1309,2026-02-24,12,Model Town,Two-wheeler,40,20.0
+1310,2026-02-24,13,Connaught Place,Two-wheeler,39,19.5
+1311,2026-02-24,14,Okhla,Two-wheeler,62,31.0
+1312,2026-02-24,15,Preet Vihar,Two-wheeler,58,29.0
+1313,2026-02-24,16,Rohini,Car,58,58.0
+1314,2026-02-24,17,Connaught Place,Two-wheeler,36,18.0
+1315,2026-02-24,18,Connaught Place,Two-wheeler,39,19.5
+1316,2026-02-24,19,IGI Airport,Two-wheeler,37,18.5
+1317,2026-02-24,20,Pitampura,Two-wheeler,32,16.0
+1318,2026-02-24,21,Vasant Kunj,Car,69,69.0
+1319,2026-02-24,22,Preet Vihar,Two-wheeler,83,41.5
+1320,2026-02-24,23,Shahdara,Two-wheeler,75,37.5
+1321,2026-02-25,0,Dwarka,Two-wheeler,75,37.5
+1322,2026-02-25,1,Shahdara,Car,121,121.0
+1323,2026-02-25,2,Noida Sector 18,Car,108,108.0
+1324,2026-02-25,3,Rajouri Garden,Car,53,53.0
+1325,2026-02-25,4,Rajouri Garden,Two-wheeler,32,16.0
+1326,2026-02-25,5,Lajpat Nagar,Car,62,62.0
+1327,2026-02-25,6,Rajouri Garden,Car,86,86.0
+1328,2026-02-25,7,Model Town,Two-wheeler,25,12.5
+1329,2026-02-25,8,IGI Airport,Two-wheeler,68,34.0
+1330,2026-02-25,9,Hauz Khas,Car,79,79.0
+1331,2026-02-25,10,Kalkaji,Two-wheeler,82,41.0
+1332,2026-02-25,11,Lajpat Nagar,Two-wheeler,37,18.5
+1333,2026-02-25,12,Preet Vihar,Two-wheeler,95,47.5
+1334,2026-02-25,13,Nehru Place,Two-wheeler,13,6.5
+1335,2026-02-25,14,Dwarka,Car,100,100.0
+1336,2026-02-25,15,Greater Kailash,Two-wheeler,58,29.0
+1337,2026-02-25,16,Rajouri Garden,Two-wheeler,73,36.5
+1338,2026-02-25,17,Saket,Car,80,80.0
+1339,2026-02-25,18,Greater Kailash,Two-wheeler,66,33.0
+1340,2026-02-25,19,Shahdara,Car,78,78.0
+1341,2026-02-25,20,AIIMS,Two-wheeler,70,35.0
+1342,2026-02-25,21,Saket,Two-wheeler,71,35.5
+1343,2026-02-25,22,AIIMS,Two-wheeler,24,12.0
+1344,2026-02-25,23,Model Town,Car,104,104.0
+1345,2026-02-26,0,Connaught Place,Car,36,36.0
+1346,2026-02-26,1,Punjabi Bagh,Two-wheeler,94,47.0
+1347,2026-02-26,2,Saket,Two-wheeler,64,32.0
+1348,2026-02-26,3,Preet Vihar,Car,64,64.0
+1349,2026-02-26,4,Pitampura,Car,100,100.0
+1350,2026-02-26,5,Civil Lines,Two-wheeler,91,45.5
+1351,2026-02-26,6,Shahdara,Car,77,77.0
+1352,2026-02-26,7,Saket,Car,79,79.0
+1353,2026-02-26,8,Nehru Place,Two-wheeler,75,37.5
+1354,2026-02-26,9,Model Town,Car,51,51.0
+1355,2026-02-26,10,Rajouri Garden,Car,84,84.0
+1356,2026-02-26,11,Janakpuri,Two-wheeler,66,33.0
+1357,2026-02-26,12,Rohini,Car,139,139.0
+1358,2026-02-26,13,Shahdara,Car,33,33.0
+1359,2026-02-26,14,Chandni Chowk,Two-wheeler,56,28.0
+1360,2026-02-26,15,Vasant Kunj,Car,56,56.0
+1361,2026-02-26,16,Rajouri Garden,Two-wheeler,22,11.0
+1362,2026-02-26,17,Vasant Kunj,Car,68,68.0
+1363,2026-02-26,18,Lajpat Nagar,Two-wheeler,48,24.0
+1364,2026-02-26,19,AIIMS,Car,85,85.0
+1365,2026-02-26,20,Shahdara,Two-wheeler,31,15.5
+1366,2026-02-26,21,Chandni Chowk,Two-wheeler,50,25.0
+1367,2026-02-26,22,Connaught Place,Car,46,46.0
+1368,2026-02-26,23,Pitampura,Two-wheeler,90,45.0
+1369,2026-02-27,0,Rajouri Garden,Two-wheeler,48,24.0
+1370,2026-02-27,1,IGI Airport,Two-wheeler,66,33.0
+1371,2026-02-27,2,Okhla,Two-wheeler,36,18.0
+1372,2026-02-27,3,Dwarka,Car,100,100.0
+1373,2026-02-27,4,Mayur Vihar,Two-wheeler,48,24.0
+1374,2026-02-27,5,Kalkaji,Two-wheeler,75,37.5
+1375,2026-02-27,6,Saket,Car,79,79.0
+1376,2026-02-27,7,Rohini,Two-wheeler,126,63.0
+1377,2026-02-27,8,Vasant Kunj,Car,68,68.0
+1378,2026-02-27,9,Mayur Vihar,Two-wheeler,41,20.5
+1379,2026-02-27,10,Shahdara,Two-wheeler,31,15.5
+1380,2026-02-27,11,Greater Kailash,Two-wheeler,41,20.5
+1381,2026-02-27,12,Preet Vihar,Two-wheeler,123,61.5
+1382,2026-02-27,13,Kalkaji,Car,56,56.0
+1383,2026-02-27,14,Karol Bagh,Car,53,53.0
+1384,2026-02-27,15,Rohini,Two-wheeler,165,82.5
+1385,2026-02-27,16,Punjabi Bagh,Two-wheeler,50,25.0
+1386,2026-02-27,17,Lajpat Nagar,Two-wheeler,51,25.5
+1387,2026-02-27,18,Connaught Place,Car,86,86.0
+1388,2026-02-27,19,Punjabi Bagh,Two-wheeler,94,47.0
+1389,2026-02-27,20,Greater Kailash,Two-wheeler,10,5.0
+1390,2026-02-27,21,Connaught Place,Two-wheeler,39,19.5
+1391,2026-02-27,22,Hauz Khas,Two-wheeler,57,28.5
+1392,2026-02-27,23,Janakpuri,Car,51,51.0
+1393,2026-02-28,0,IGI Airport,Car,69,69.0
+1394,2026-02-28,1,Greater Kailash,Two-wheeler,13,6.5
+1395,2026-02-28,2,Rajouri Garden,Two-wheeler,82,41.0
+1396,2026-02-28,3,Punjabi Bagh,Two-wheeler,84,42.0
+1397,2026-02-28,4,AIIMS,Two-wheeler,11,5.5
+1398,2026-02-28,5,Preet Vihar,Car,48,48.0
+1399,2026-02-28,6,Lajpat Nagar,Two-wheeler,13,6.5
+1400,2026-02-28,7,Pitampura,Two-wheeler,56,28.0
+1401,2026-02-28,8,Saket,Two-wheeler,106,53.0
+1402,2026-02-28,9,Nehru Place,Two-wheeler,49,24.5
+1403,2026-02-28,10,Janakpuri,Two-wheeler,26,13.0
+1404,2026-02-28,11,Pitampura,Car,120,120.0
+1405,2026-02-28,12,Mayur Vihar,Car,139,139.0
+1406,2026-02-28,13,Nehru Place,Two-wheeler,26,13.0
+1407,2026-02-28,14,Lajpat Nagar,Car,90,90.0
+1408,2026-02-28,15,Civil Lines,Two-wheeler,87,43.5
+1409,2026-02-28,16,Noida Sector 18,Car,87,87.0
+1410,2026-02-28,17,Dwarka,Two-wheeler,123,61.5
+1411,2026-02-28,18,Chandni Chowk,Car,96,96.0
+1412,2026-02-28,19,Saket,Car,32,32.0
+1413,2026-02-28,20,Shahdara,Two-wheeler,31,15.5
+1414,2026-02-28,21,Mayur Vihar,Two-wheeler,49,24.5
+1415,2026-02-28,22,Kalkaji,Car,110,110.0
+1416,2026-02-28,23,Connaught Place,Car,58,58.0
+1417,2026-03-01,0,Mayur Vihar,Car,37,37.0
+1418,2026-03-01,1,Greater Kailash,Two-wheeler,47,23.5
+1419,2026-03-01,2,Rohini,Two-wheeler,85,42.5
+1420,2026-03-01,3,Chandni Chowk,Two-wheeler,40,20.0
+1421,2026-03-01,4,Model Town,Car,69,69.0
+1422,2026-03-01,5,AIIMS,Two-wheeler,13,6.5
+1423,2026-03-01,6,Connaught Place,Two-wheeler,63,31.5
+1424,2026-03-01,7,Nehru Place,Car,58,58.0
+1425,2026-03-01,8,Greater Kailash,Two-wheeler,95,47.5
+1426,2026-03-01,9,Vasant Kunj,Two-wheeler,48,24.0
+1427,2026-03-01,10,IGI Airport,Car,55,55.0
+1428,2026-03-01,11,Shahdara,Two-wheeler,31,15.5
+1429,2026-03-01,12,Connaught Place,Two-wheeler,48,24.0
+1430,2026-03-01,13,Kalkaji,Two-wheeler,26,13.0
+1431,2026-03-01,14,Saket,Two-wheeler,24,12.0
+1432,2026-03-01,15,Preet Vihar,Two-wheeler,15,7.5
+1433,2026-03-01,16,Pitampura,Car,106,106.0
+1434,2026-03-01,17,Janakpuri,Car,100,100.0
+1435,2026-03-01,18,Rajouri Garden,Two-wheeler,62,31.0
+1436,2026-03-01,19,Pitampura,Two-wheeler,20,10.0
+1437,2026-03-01,20,Dwarka,Two-wheeler,75,37.5
+1438,2026-03-01,21,Connaught Place,Two-wheeler,63,31.5
+1439,2026-03-01,22,Okhla,Two-wheeler,118,59.0
+1440,2026-03-01,23,Karol Bagh,Two-wheeler,17,8.5
+1441,2026-03-02,0,Connaught Place,Two-wheeler,17,8.5
+1442,2026-03-02,1,Nehru Place,Two-wheeler,27,13.5
+1443,2026-03-02,2,Chandni Chowk,Two-wheeler,45,22.5
+1444,2026-03-02,3,Vasant Kunj,Two-wheeler,37,18.5
+1445,2026-03-02,4,Hauz Khas,Car,59,59.0
+1446,2026-03-02,5,Preet Vihar,Car,100,100.0
+1447,2026-03-02,6,AIIMS,Car,36,36.0
+1448,2026-03-02,7,Karol Bagh,Car,50,50.0
+1449,2026-03-02,8,Janakpuri,Two-wheeler,33,16.5
+1450,2026-03-02,9,Preet Vihar,Car,64,64.0
+1451,2026-03-02,10,Vasant Kunj,Two-wheeler,34,17.0
+1452,2026-03-02,11,Model Town,Car,35,35.0
+1453,2026-03-02,12,Noida Sector 18,Car,165,165.0
+1454,2026-03-02,13,Preet Vihar,Two-wheeler,55,27.5
+1455,2026-03-02,14,Civil Lines,Two-wheeler,79,39.5
+1456,2026-03-02,15,Okhla,Two-wheeler,35,17.5
+1457,2026-03-02,16,Rohini,Two-wheeler,45,22.5
+1458,2026-03-02,17,Saket,Two-wheeler,23,11.5
+1459,2026-03-02,18,Karol Bagh,Two-wheeler,23,11.5
+1460,2026-03-02,19,Shahdara,Two-wheeler,70,35.0
+1461,2026-03-02,20,Punjabi Bagh,Two-wheeler,59,29.5
+1462,2026-03-02,21,AIIMS,Two-wheeler,23,11.5
+1463,2026-03-02,22,Chandni Chowk,Two-wheeler,17,8.5
+1464,2026-03-02,23,Punjabi Bagh,Two-wheeler,30,15.0
+1465,2026-03-03,0,Pitampura,Two-wheeler,103,51.5
+1466,2026-03-03,1,Karol Bagh,Two-wheeler,30,15.0
+1467,2026-03-03,2,Hauz Khas,Car,131,131.0
+1468,2026-03-03,3,Preet Vihar,Two-wheeler,100,50.0
+1469,2026-03-03,4,Connaught Place,Two-wheeler,49,24.5
+1470,2026-03-03,5,Kalkaji,Car,65,65.0
+1471,2026-03-03,6,Nehru Place,Two-wheeler,41,20.5
+1472,2026-03-03,7,Okhla,Car,62,62.0
+1473,2026-03-03,8,Connaught Place,Car,36,36.0
+1474,2026-03-03,9,Chandni Chowk,Two-wheeler,96,48.0
+1475,2026-03-03,10,Mayur Vihar,Two-wheeler,29,14.5
+1476,2026-03-03,11,Rajouri Garden,Car,108,108.0
+1477,2026-03-03,12,Rohini,Two-wheeler,45,22.5
+1478,2026-03-03,13,Janakpuri,Two-wheeler,26,13.0
+1479,2026-03-03,14,Civil Lines,Two-wheeler,92,46.0
+1480,2026-03-03,15,Preet Vihar,Car,55,55.0
+1481,2026-03-03,16,Lajpat Nagar,Two-wheeler,27,13.5
+1482,2026-03-03,17,Preet Vihar,Car,80,80.0
+1483,2026-03-03,18,Greater Kailash,Two-wheeler,47,23.5
+1484,2026-03-03,19,Pitampura,Two-wheeler,104,52.0
+1485,2026-03-03,20,Hauz Khas,Car,74,74.0
+1486,2026-03-03,21,Janakpuri,Car,72,72.0
+1487,2026-03-03,22,Hauz Khas,Two-wheeler,49,24.5
+1488,2026-03-03,23,Saket,Two-wheeler,24,12.0
+1489,2026-03-04,0,AIIMS,Car,48,48.0
+1490,2026-03-04,1,Nehru Place,Two-wheeler,26,13.0
+1491,2026-03-04,2,Karol Bagh,Car,78,78.0
+1492,2026-03-04,3,Rajouri Garden,Two-wheeler,22,11.0
+1493,2026-03-04,4,AIIMS,Two-wheeler,57,28.5
+1494,2026-03-04,5,Dwarka,Two-wheeler,75,37.5
+1495,2026-03-04,6,Noida Sector 18,Two-wheeler,47,23.5
+1496,2026-03-04,7,Civil Lines,Two-wheeler,100,50.0
+1497,2026-03-04,8,Lajpat Nagar,Two-wheeler,48,24.0
+1498,2026-03-04,9,Punjabi Bagh,Two-wheeler,46,23.0
+1499,2026-03-04,10,Nehru Place,Two-wheeler,90,45.0
+1500,2026-03-04,11,Hauz Khas,Two-wheeler,21,10.5
+1501,2026-03-04,12,Civil Lines,Two-wheeler,79,39.5
+1502,2026-03-04,13,IGI Airport,Car,71,71.0
+1503,2026-03-04,14,Okhla,Car,109,109.0
+1504,2026-03-04,15,Model Town,Two-wheeler,69,34.5
+1505,2026-03-04,16,Punjabi Bagh,Two-wheeler,30,15.0
+1506,2026-03-04,17,IGI Airport,Two-wheeler,99,49.5
+1507,2026-03-04,18,Greater Kailash,Car,96,96.0
+1508,2026-03-04,19,AIIMS,Car,48,48.0
+1509,2026-03-04,20,Civil Lines,Two-wheeler,25,12.5
+1510,2026-03-04,21,Karol Bagh,Two-wheeler,71,35.5
+1511,2026-03-04,22,Nehru Place,Two-wheeler,23,11.5
+1512,2026-03-04,23,Preet Vihar,Two-wheeler,39,19.5
+1513,2026-03-05,0,IGI Airport,Two-wheeler,49,24.5
+1514,2026-03-05,1,Okhla,Car,62,62.0
+1515,2026-03-05,2,Preet Vihar,Two-wheeler,15,7.5
+1516,2026-03-05,3,Vasant Kunj,Two-wheeler,66,33.0
+1517,2026-03-05,4,Shahdara,Two-wheeler,63,31.5
+1518,2026-03-05,5,Greater Kailash,Two-wheeler,48,24.0
+1519,2026-03-05,6,Shahdara,Car,77,77.0
+1520,2026-03-05,7,Kalkaji,Car,41,41.0
+1521,2026-03-05,8,Model Town,Two-wheeler,25,12.5
+1522,2026-03-05,9,Preet Vihar,Two-wheeler,105,52.5
+1523,2026-03-05,10,Noida Sector 18,Car,120,120.0
+1524,2026-03-05,11,Kalkaji,Two-wheeler,10,5.0
+1525,2026-03-05,12,Greater Kailash,Car,60,60.0
+1526,2026-03-05,13,Punjabi Bagh,Car,80,80.0
+1527,2026-03-05,14,Karol Bagh,Two-wheeler,35,17.5
+1528,2026-03-05,15,Hauz Khas,Car,74,74.0
+1529,2026-03-05,16,Rohini,Car,73,73.0
+1530,2026-03-05,17,Model Town,Car,69,69.0
+1531,2026-03-05,18,Connaught Place,Two-wheeler,62,31.0
+1532,2026-03-05,19,Vasant Kunj,Two-wheeler,75,37.5
+1533,2026-03-05,20,Greater Kailash,Two-wheeler,62,31.0
+1534,2026-03-05,21,Karol Bagh,Two-wheeler,78,39.0
+1535,2026-03-05,22,Shahdara,Car,81,81.0
+1536,2026-03-05,23,Connaught Place,Car,49,49.0
+1537,2026-03-06,0,Rajouri Garden,Car,86,86.0
+1538,2026-03-06,1,Janakpuri,Two-wheeler,72,36.0
+1539,2026-03-06,2,IGI Airport,Car,66,66.0
+1540,2026-03-06,3,Model Town,Car,48,48.0
+1541,2026-03-06,4,IGI Airport,Two-wheeler,33,16.5
+1542,2026-03-06,5,Okhla,Two-wheeler,35,17.5
+1543,2026-03-06,6,Shahdara,Two-wheeler,78,39.0
+1544,2026-03-06,7,Hauz Khas,Car,68,68.0
+1545,2026-03-06,8,Saket,Two-wheeler,24,12.0
+1546,2026-03-06,9,Preet Vihar,Two-wheeler,58,29.0
+1547,2026-03-06,10,Dwarka,Car,59,59.0
+1548,2026-03-06,11,Chandni Chowk,Two-wheeler,58,29.0
+1549,2026-03-06,12,Pitampura,Car,103,103.0
+1550,2026-03-06,13,Noida Sector 18,Car,63,63.0
+1551,2026-03-06,14,Hauz Khas,Car,74,74.0
+1552,2026-03-06,15,Vasant Kunj,Car,68,68.0
+1553,2026-03-06,16,Chandni Chowk,Two-wheeler,13,6.5
+1554,2026-03-06,17,Janakpuri,Car,33,33.0
+1555,2026-03-06,18,Okhla,Car,109,109.0
+1556,2026-03-06,19,Rajouri Garden,Two-wheeler,83,41.5
+1557,2026-03-06,20,AIIMS,Two-wheeler,24,12.0
+1558,2026-03-06,21,Mayur Vihar,Two-wheeler,33,16.5
+1559,2026-03-06,22,Rohini,Car,110,110.0
+1560,2026-03-06,23,Kalkaji,Two-wheeler,41,20.5
+1561,2026-03-07,0,AIIMS,Two-wheeler,11,5.5
+1562,2026-03-07,1,Greater Kailash,Car,95,95.0
+1563,2026-03-07,2,Model Town,Car,110,110.0
+1564,2026-03-07,3,Mayur Vihar,Two-wheeler,48,24.0
+1565,2026-03-07,4,Kalkaji,Car,56,56.0
+1566,2026-03-07,5,Connaught Place,Two-wheeler,39,19.5
+1567,2026-03-07,6,Mayur Vihar,Car,94,94.0
+1568,2026-03-07,7,Okhla,Car,20,20.0
+1569,2026-03-07,8,Preet Vihar,Car,83,83.0
+1570,2026-03-07,9,Vasant Kunj,Car,68,68.0
+1571,2026-03-07,10,Pitampura,Car,58,58.0
+1572,2026-03-07,11,Greater Kailash,Two-wheeler,18,9.0
+1573,2026-03-07,12,Pitampura,Car,92,92.0
+1574,2026-03-07,13,Saket,Two-wheeler,145,72.5
+1575,2026-03-07,14,Vasant Kunj,Two-wheeler,50,25.0
+1576,2026-03-07,15,Mayur Vihar,Two-wheeler,48,24.0
+1577,2026-03-07,16,Nehru Place,Car,37,37.0
+1578,2026-03-07,17,Okhla,Two-wheeler,20,10.0
+1579,2026-03-07,18,Punjabi Bagh,Two-wheeler,50,25.0
+1580,2026-03-07,19,Pitampura,Two-wheeler,75,37.5
+1581,2026-03-07,20,IGI Airport,Car,110,110.0
+1582,2026-03-07,21,Noida Sector 18,Car,111,111.0
+1583,2026-03-07,22,Noida Sector 18,Car,120,120.0
+1584,2026-03-07,23,Janakpuri,Two-wheeler,74,37.0
+1585,2026-03-08,0,Hauz Khas,Car,68,68.0
+1586,2026-03-08,1,Hauz Khas,Car,74,74.0
+1587,2026-03-08,2,Nehru Place,Car,97,97.0
+1588,2026-03-08,3,Rohini,Two-wheeler,69,34.5
+1589,2026-03-08,4,Rohini,Car,137,137.0
+1590,2026-03-08,5,Rajouri Garden,Car,70,70.0
+1591,2026-03-08,6,Okhla,Two-wheeler,115,57.5
+1592,2026-03-08,7,Noida Sector 18,Car,47,47.0
+1593,2026-03-08,8,Janakpuri,Two-wheeler,66,33.0
+1594,2026-03-08,9,Karol Bagh,Car,85,85.0
+1595,2026-03-08,10,Hauz Khas,Two-wheeler,57,28.5
+1596,2026-03-08,11,Pitampura,Car,94,94.0
+1597,2026-03-08,12,Noida Sector 18,Car,111,111.0
+1598,2026-03-08,13,Mayur Vihar,Car,101,101.0
+1599,2026-03-08,14,Hauz Khas,Two-wheeler,36,18.0
+1600,2026-03-08,15,Karol Bagh,Two-wheeler,50,25.0
+1601,2026-03-08,16,Chandni Chowk,Two-wheeler,17,8.5
+1602,2026-03-08,17,Kalkaji,Two-wheeler,62,31.0
+1603,2026-03-08,18,Nehru Place,Two-wheeler,74,37.0
+1604,2026-03-08,19,Punjabi Bagh,Car,102,102.0
+1605,2026-03-08,20,Dwarka,Car,122,122.0
+1606,2026-03-08,21,Mayur Vihar,Car,122,122.0
+1607,2026-03-08,22,Punjabi Bagh,Two-wheeler,40,20.0
+1608,2026-03-08,23,Hauz Khas,Two-wheeler,14,7.0
+1609,2026-03-09,0,IGI Airport,Car,69,69.0
+1610,2026-03-09,1,Hauz Khas,Car,79,79.0
+1611,2026-03-09,2,Shahdara,Two-wheeler,113,56.5
+1612,2026-03-09,3,Noida Sector 18,Car,60,60.0
+1613,2026-03-09,4,Model Town,Car,104,104.0
+1614,2026-03-09,5,Okhla,Two-wheeler,69,34.5
+1615,2026-03-09,6,Vasant Kunj,Two-wheeler,103,51.5
+1616,2026-03-09,7,Preet Vihar,Two-wheeler,48,24.0
+1617,2026-03-09,8,Dwarka,Car,137,137.0
+1618,2026-03-09,9,Pitampura,Two-wheeler,51,25.5
+1619,2026-03-09,10,Rohini,Car,58,58.0
+1620,2026-03-09,11,Shahdara,Two-wheeler,50,25.0
+1621,2026-03-09,12,Dwarka,Two-wheeler,95,47.5
+1622,2026-03-09,13,Chandni Chowk,Car,81,81.0
+1623,2026-03-09,14,Karol Bagh,Car,80,80.0
+1624,2026-03-09,15,Karol Bagh,Two-wheeler,35,17.5
+1625,2026-03-09,16,Kalkaji,Two-wheeler,104,52.0
+1626,2026-03-09,17,AIIMS,Two-wheeler,37,18.5
+1627,2026-03-09,18,Vasant Kunj,Two-wheeler,110,55.0
+1628,2026-03-09,19,Hauz Khas,Two-wheeler,11,5.5
+1629,2026-03-09,20,Preet Vihar,Two-wheeler,39,19.5
+1630,2026-03-09,21,Greater Kailash,Car,95,95.0
+1631,2026-03-09,22,Okhla,Car,78,78.0
+1632,2026-03-09,23,Noida Sector 18,Two-wheeler,29,14.5
+1633,2026-03-10,0,Okhla,Two-wheeler,48,24.0
+1634,2026-03-10,1,Noida Sector 18,Car,137,137.0
+1635,2026-03-10,2,Punjabi Bagh,Two-wheeler,89,44.5
+1636,2026-03-10,3,Rohini,Two-wheeler,69,34.5
+1637,2026-03-10,4,Janakpuri,Car,73,73.0
+1638,2026-03-10,5,Okhla,Two-wheeler,86,43.0
+1639,2026-03-10,6,Saket,Two-wheeler,24,12.0
+1640,2026-03-10,7,Hauz Khas,Two-wheeler,11,5.5
+1641,2026-03-10,8,Model Town,Two-wheeler,106,53.0
+1642,2026-03-10,9,Janakpuri,Two-wheeler,63,31.5
+1643,2026-03-10,10,Rajouri Garden,Two-wheeler,66,33.0
+1644,2026-03-10,11,Kalkaji,Car,104,104.0
+1645,2026-03-10,12,Punjabi Bagh,Two-wheeler,40,20.0
+1646,2026-03-10,13,Model Town,Two-wheeler,75,37.5
+1647,2026-03-10,14,Hauz Khas,Two-wheeler,74,37.0
+1648,2026-03-10,15,Preet Vihar,Car,86,86.0
+1649,2026-03-10,16,Noida Sector 18,Two-wheeler,60,30.0
+1650,2026-03-10,17,Shahdara,Car,107,107.0
+1651,2026-03-10,18,Janakpuri,Car,101,101.0
+1652,2026-03-10,19,Connaught Place,Two-wheeler,58,29.0
+1653,2026-03-10,20,Okhla,Two-wheeler,10,5.0
+1654,2026-03-10,21,Saket,Two-wheeler,23,11.5
+1655,2026-03-10,22,Pitampura,Two-wheeler,45,22.5
+1656,2026-03-10,23,AIIMS,Car,68,68.0
+1657,2026-03-11,0,Hauz Khas,Two-wheeler,46,23.0
+1658,2026-03-11,1,Saket,Two-wheeler,60,30.0
+1659,2026-03-11,2,Okhla,Two-wheeler,13,6.5
+1660,2026-03-11,3,Saket,Two-wheeler,106,53.0
+1661,2026-03-11,4,Model Town,Car,99,99.0
+1662,2026-03-11,5,Civil Lines,Two-wheeler,63,31.5
+1663,2026-03-11,6,Vasant Kunj,Two-wheeler,84,42.0
+1664,2026-03-11,7,IGI Airport,Two-wheeler,85,42.5
+1665,2026-03-11,8,Mayur Vihar,Car,75,75.0
+1666,2026-03-11,9,Shahdara,Car,127,127.0
+1667,2026-03-11,10,Vasant Kunj,Two-wheeler,103,51.5
+1668,2026-03-11,11,Model Town,Two-wheeler,104,52.0
+1669,2026-03-11,12,Okhla,Car,62,62.0
+1670,2026-03-11,13,Civil Lines,Car,74,74.0
+1671,2026-03-11,14,Shahdara,Two-wheeler,52,26.0
+1672,2026-03-11,15,Okhla,Two-wheeler,36,18.0
+1673,2026-03-11,16,Dwarka,Two-wheeler,88,44.0
+1674,2026-03-11,17,Noida Sector 18,Car,87,87.0
+1675,2026-03-11,18,Okhla,Two-wheeler,20,10.0
+1676,2026-03-11,19,Chandni Chowk,Two-wheeler,72,36.0
+1677,2026-03-11,20,Okhla,Two-wheeler,27,13.5
+1678,2026-03-11,21,Okhla,Car,109,109.0
+1679,2026-03-11,22,Kalkaji,Two-wheeler,71,35.5
+1680,2026-03-11,23,Nehru Place,Car,147,147.0
+1681,2026-03-12,0,IGI Airport,Two-wheeler,71,35.5
+1682,2026-03-12,1,Noida Sector 18,Two-wheeler,47,23.5
+1683,2026-03-12,2,Dwarka,Two-wheeler,68,34.0
+1684,2026-03-12,3,Pitampura,Car,78,78.0
+1685,2026-03-12,4,Okhla,Car,86,86.0
+1686,2026-03-12,5,Saket,Car,106,106.0
+1687,2026-03-12,6,Punjabi Bagh,Two-wheeler,102,51.0
+1688,2026-03-12,7,Vasant Kunj,Two-wheeler,41,20.5
+1689,2026-03-12,8,Rohini,Car,147,147.0
+1690,2026-03-12,9,Janakpuri,Car,102,102.0
+1691,2026-03-12,10,Connaught Place,Two-wheeler,39,19.5
+1692,2026-03-12,11,Janakpuri,Two-wheeler,72,36.0
+1693,2026-03-12,12,Vasant Kunj,Two-wheeler,41,20.5
+1694,2026-03-12,13,Shahdara,Two-wheeler,79,39.5
+1695,2026-03-12,14,Vasant Kunj,Two-wheeler,41,20.5
+1696,2026-03-12,15,AIIMS,Two-wheeler,16,8.0
+1697,2026-03-12,16,Greater Kailash,Two-wheeler,41,20.5
+1698,2026-03-12,17,Nehru Place,Two-wheeler,23,11.5
+1699,2026-03-12,18,Dwarka,Car,94,94.0
+1700,2026-03-12,19,Noida Sector 18,Car,165,165.0
+1701,2026-03-12,20,Okhla,Two-wheeler,62,31.0
+1702,2026-03-12,21,Karol Bagh,Car,55,55.0
+1703,2026-03-12,22,Connaught Place,Car,58,58.0
+1704,2026-03-12,23,Dwarka,Car,26,26.0
+1705,2026-03-13,0,Saket,Car,106,106.0
+1706,2026-03-13,1,Preet Vihar,Two-wheeler,15,7.5
+1707,2026-03-13,2,IGI Airport,Car,92,92.0
+1708,2026-03-13,3,Okhla,Two-wheeler,102,51.0
+1709,2026-03-13,4,Saket,Two-wheeler,77,38.5
+1710,2026-03-13,5,Saket,Two-wheeler,27,13.5
+1711,2026-03-13,6,Nehru Place,Two-wheeler,37,18.5
+1712,2026-03-13,7,Greater Kailash,Car,60,60.0
+1713,2026-03-13,8,Vasant Kunj,Car,107,107.0
+1714,2026-03-13,9,Model Town,Car,40,40.0
+1715,2026-03-13,10,Karol Bagh,Two-wheeler,78,39.0
+1716,2026-03-13,11,Pitampura,Two-wheeler,92,46.0
+1717,2026-03-13,12,Dwarka,Car,99,99.0
+1718,2026-03-13,13,Connaught Place,Two-wheeler,46,23.0
+1719,2026-03-13,14,Rohini,Car,131,131.0
+1720,2026-03-13,15,Hauz Khas,Car,59,59.0
+1721,2026-03-13,16,Lajpat Nagar,Two-wheeler,63,31.5
+1722,2026-03-13,17,Greater Kailash,Two-wheeler,10,5.0
+1723,2026-03-13,18,Model Town,Two-wheeler,104,52.0
+1724,2026-03-13,19,Greater Kailash,Two-wheeler,17,8.5
+1725,2026-03-13,20,IGI Airport,Car,113,113.0
+1726,2026-03-13,21,Greater Kailash,Car,66,66.0
+1727,2026-03-13,22,Janakpuri,Two-wheeler,79,39.5
+1728,2026-03-13,23,Connaught Place,Two-wheeler,17,8.5
+1729,2026-03-14,0,Punjabi Bagh,Two-wheeler,84,42.0
+1730,2026-03-14,1,IGI Airport,Car,92,92.0
+1731,2026-03-14,2,Chandni Chowk,Car,96,96.0
+1732,2026-03-14,3,Civil Lines,Two-wheeler,53,26.5
+1733,2026-03-14,4,AIIMS,Two-wheeler,81,40.5
+1734,2026-03-14,5,Vasant Kunj,Car,66,66.0
+1735,2026-03-14,6,IGI Airport,Two-wheeler,111,55.5
+1736,2026-03-14,7,Model Town,Two-wheeler,40,20.0
+1737,2026-03-14,8,Preet Vihar,Car,123,123.0
+1738,2026-03-14,9,Nehru Place,Car,97,97.0
+1739,2026-03-14,10,Rohini,Car,130,130.0
+1740,2026-03-14,11,Preet Vihar,Two-wheeler,62,31.0
+1741,2026-03-14,12,Mayur Vihar,Car,139,139.0
+1742,2026-03-14,13,Greater Kailash,Two-wheeler,41,20.5
+1743,2026-03-14,14,Vasant Kunj,Car,34,34.0
+1744,2026-03-14,15,Karol Bagh,Two-wheeler,53,26.5
+1745,2026-03-14,16,Dwarka,Car,94,94.0
+1746,2026-03-14,17,Connaught Place,Two-wheeler,63,31.5
+1747,2026-03-14,18,Hauz Khas,Two-wheeler,14,7.0
+1748,2026-03-14,19,Shahdara,Two-wheeler,50,25.0
+1749,2026-03-14,20,Lajpat Nagar,Two-wheeler,13,6.5
+1750,2026-03-14,21,Janakpuri,Two-wheeler,102,51.0
+1751,2026-03-14,22,Mayur Vihar,Two-wheeler,29,14.5
+1752,2026-03-14,23,IGI Airport,Two-wheeler,83,41.5
+1753,2026-03-15,0,Pitampura,Two-wheeler,84,42.0
+1754,2026-03-15,1,Shahdara,Two-wheeler,18,9.0
+1755,2026-03-15,2,Rohini,Car,121,121.0
+1756,2026-03-15,3,Shahdara,Two-wheeler,78,39.0
+1757,2026-03-15,4,Chandni Chowk,Two-wheeler,13,6.5
+1758,2026-03-15,5,Preet Vihar,Car,62,62.0
+1759,2026-03-15,6,Okhla,Two-wheeler,10,5.0
+1760,2026-03-15,7,Civil Lines,Two-wheeler,47,23.5
+1761,2026-03-15,8,Greater Kailash,Two-wheeler,48,24.0
+1762,2026-03-15,9,Okhla,Two-wheeler,109,54.5
+1763,2026-03-15,10,Punjabi Bagh,Car,68,68.0
+1764,2026-03-15,11,Karol Bagh,Car,75,75.0
+1765,2026-03-15,12,Okhla,Two-wheeler,48,24.0
+1766,2026-03-15,13,Pitampura,Two-wheeler,78,39.0
+1767,2026-03-15,14,Pitampura,Car,78,78.0
+1768,2026-03-15,15,Punjabi Bagh,Car,80,80.0
+1769,2026-03-15,16,Dwarka,Car,94,94.0
+1770,2026-03-15,17,Punjabi Bagh,Two-wheeler,20,10.0
+1771,2026-03-15,18,Okhla,Two-wheeler,62,31.0
+1772,2026-03-15,19,Rohini,Car,142,142.0
+1773,2026-03-15,20,Mayur Vihar,Two-wheeler,86,43.0
+1774,2026-03-15,21,Shahdara,Two-wheeler,70,35.0
+1775,2026-03-15,22,Nehru Place,Two-wheeler,97,48.5
+1776,2026-03-15,23,Greater Kailash,Two-wheeler,11,5.5
+1777,2026-03-16,0,IGI Airport,Two-wheeler,85,42.5
+1778,2026-03-16,1,Lajpat Nagar,Two-wheeler,48,24.0
+1779,2026-03-16,2,AIIMS,Two-wheeler,37,18.5
+1780,2026-03-16,3,Dwarka,Two-wheeler,33,16.5
+1781,2026-03-16,4,Hauz Khas,Car,74,74.0
+1782,2026-03-16,5,Shahdara,Two-wheeler,63,31.5
+1783,2026-03-16,6,Greater Kailash,Two-wheeler,60,30.0
+1784,2026-03-16,7,Okhla,Two-wheeler,78,39.0
+1785,2026-03-16,8,Mayur Vihar,Two-wheeler,94,47.0
+1786,2026-03-16,9,Rajouri Garden,Car,52,52.0
+1787,2026-03-16,10,Okhla,Car,69,69.0
+1788,2026-03-16,11,Greater Kailash,Two-wheeler,11,5.5
+1789,2026-03-16,12,Saket,Two-wheeler,88,44.0
+1790,2026-03-16,13,Pitampura,Two-wheeler,41,20.5
+1791,2026-03-16,14,Dwarka,Car,81,81.0
+1792,2026-03-16,15,Rohini,Two-wheeler,131,65.5
+1793,2026-03-16,16,AIIMS,Car,48,48.0
+1794,2026-03-16,17,Hauz Khas,Two-wheeler,17,8.5
+1795,2026-03-16,18,Lajpat Nagar,Two-wheeler,13,6.5
+1796,2026-03-16,19,Rohini,Two-wheeler,85,42.5
+1797,2026-03-16,20,Karol Bagh,Two-wheeler,50,25.0
+1798,2026-03-16,21,Greater Kailash,Car,142,142.0
+1799,2026-03-16,22,Mayur Vihar,Two-wheeler,75,37.5
+1800,2026-03-16,23,Shahdara,Two-wheeler,121,60.5
+1801,2026-03-17,0,Shahdara,Two-wheeler,18,9.0
+1802,2026-03-17,1,Vasant Kunj,Two-wheeler,69,34.5
+1803,2026-03-17,2,Karol Bagh,Car,48,48.0
+1804,2026-03-17,3,Hauz Khas,Two-wheeler,36,18.0
+1805,2026-03-17,4,Punjabi Bagh,Two-wheeler,84,42.0
+1806,2026-03-17,5,AIIMS,Car,83,83.0
+1807,2026-03-17,6,Connaught Place,Two-wheeler,86,43.0
+1808,2026-03-17,7,Rajouri Garden,Two-wheeler,97,48.5
+1809,2026-03-17,8,Vasant Kunj,Two-wheeler,85,42.5
+1810,2026-03-17,9,Vasant Kunj,Two-wheeler,95,47.5
+1811,2026-03-17,10,Rajouri Garden,Two-wheeler,84,42.0
+1812,2026-03-17,11,Okhla,Two-wheeler,62,31.0
+1813,2026-03-17,12,Chandni Chowk,Two-wheeler,71,35.5
+1814,2026-03-17,13,Greater Kailash,Two-wheeler,13,6.5
+1815,2026-03-17,14,Preet Vihar,Two-wheeler,18,9.0
+1816,2026-03-17,15,Hauz Khas,Two-wheeler,68,34.0
+1817,2026-03-17,16,Dwarka,Car,127,127.0
+1818,2026-03-17,17,Pitampura,Two-wheeler,30,15.0
+1819,2026-03-17,18,Rohini,Car,145,145.0
+1820,2026-03-17,19,Connaught Place,Two-wheeler,63,31.5
+1821,2026-03-17,20,Greater Kailash,Car,66,66.0
+1822,2026-03-17,21,Mayur Vihar,Two-wheeler,49,24.5
+1823,2026-03-17,22,Karol Bagh,Two-wheeler,65,32.5
+1824,2026-03-17,23,Rajouri Garden,Two-wheeler,82,41.0
+1825,2026-03-18,0,Punjabi Bagh,Two-wheeler,33,16.5
+1826,2026-03-18,1,Noida Sector 18,Two-wheeler,35,17.5
+1827,2026-03-18,2,Rajouri Garden,Car,33,33.0
+1828,2026-03-18,3,Punjabi Bagh,Two-wheeler,13,6.5
+1829,2026-03-18,4,Okhla,Car,118,118.0
+1830,2026-03-18,5,Punjabi Bagh,Two-wheeler,64,32.0
+1831,2026-03-18,6,Pitampura,Two-wheeler,32,16.0
+1832,2026-03-18,7,Rajouri Garden,Two-wheeler,48,24.0
+1833,2026-03-18,8,Saket,Two-wheeler,66,33.0
+1834,2026-03-18,9,Karol Bagh,Two-wheeler,62,31.0
+1835,2026-03-18,10,Pitampura,Car,45,45.0
+1836,2026-03-18,11,Rohini,Car,133,133.0
+1837,2026-03-18,12,Greater Kailash,Two-wheeler,74,37.0
+1838,2026-03-18,13,Mayur Vihar,Two-wheeler,55,27.5
+1839,2026-03-18,14,Saket,Car,71,71.0
+1840,2026-03-18,15,Kalkaji,Two-wheeler,11,5.5
+1841,2026-03-18,16,Connaught Place,Two-wheeler,63,31.5
+1842,2026-03-18,17,Rajouri Garden,Car,80,80.0
+1843,2026-03-18,18,Civil Lines,Two-wheeler,23,11.5
+1844,2026-03-18,19,Greater Kailash,Two-wheeler,58,29.0
+1845,2026-03-18,20,Connaught Place,Two-wheeler,13,6.5
+1846,2026-03-18,21,Shahdara,Car,63,63.0
+1847,2026-03-18,22,IGI Airport,Two-wheeler,49,24.5
+1848,2026-03-18,23,Lajpat Nagar,Two-wheeler,78,39.0
+1849,2026-03-19,0,Rohini,Car,121,121.0
+1850,2026-03-19,1,Dwarka,Two-wheeler,100,50.0
+1851,2026-03-19,2,Kalkaji,Two-wheeler,8,4.0
+1852,2026-03-19,3,Dwarka,Two-wheeler,59,29.5
+1853,2026-03-19,4,Dwarka,Two-wheeler,48,24.0
+1854,2026-03-19,5,IGI Airport,Car,99,99.0
+1855,2026-03-19,6,Model Town,Car,69,69.0
+1856,2026-03-19,7,Dwarka,Two-wheeler,78,39.0
+1857,2026-03-19,8,Civil Lines,Two-wheeler,86,43.0
+1858,2026-03-19,9,Janakpuri,Two-wheeler,66,33.0
+1859,2026-03-19,10,Chandni Chowk,Two-wheeler,81,40.5
+1860,2026-03-19,11,AIIMS,Two-wheeler,36,18.0
+1861,2026-03-19,12,Connaught Place,Two-wheeler,46,23.0
+1862,2026-03-19,13,Noida Sector 18,Two-wheeler,43,21.5
+1863,2026-03-19,14,Saket,Two-wheeler,23,11.5
+1864,2026-03-19,15,Saket,Two-wheeler,87,43.5
+1865,2026-03-19,16,IGI Airport,Two-wheeler,34,17.0
+1866,2026-03-19,17,Model Town,Car,99,99.0
+1867,2026-03-19,18,Model Town,Two-wheeler,96,48.0
+1868,2026-03-19,19,Rajouri Garden,Car,80,80.0
+1869,2026-03-19,20,Mayur Vihar,Two-wheeler,85,42.5
+1870,2026-03-19,21,Chandni Chowk,Two-wheeler,20,10.0
+1871,2026-03-19,22,Saket,Car,80,80.0
+1872,2026-03-19,23,IGI Airport,Two-wheeler,111,55.5
+1873,2026-03-20,0,Mayur Vihar,Two-wheeler,55,27.5
+1874,2026-03-20,1,Pitampura,Car,84,84.0
+1875,2026-03-20,2,IGI Airport,Car,52,52.0
+1876,2026-03-20,3,Lajpat Nagar,Two-wheeler,36,18.0
+1877,2026-03-20,4,Vasant Kunj,Two-wheeler,27,13.5
+1878,2026-03-20,5,Karol Bagh,Two-wheeler,20,10.0
+1879,2026-03-20,6,Chandni Chowk,Two-wheeler,17,8.5
+1880,2026-03-20,7,AIIMS,Two-wheeler,24,12.0
+1881,2026-03-20,8,Saket,Two-wheeler,24,12.0
+1882,2026-03-20,9,Civil Lines,Two-wheeler,46,23.0
+1883,2026-03-20,10,Saket,Car,71,71.0
+1884,2026-03-20,11,Hauz Khas,Two-wheeler,14,7.0
+1885,2026-03-20,12,Preet Vihar,Two-wheeler,62,31.0
+1886,2026-03-20,13,Greater Kailash,Two-wheeler,58,29.0
+1887,2026-03-20,14,AIIMS,Car,58,58.0
+1888,2026-03-20,15,Lajpat Nagar,Two-wheeler,14,7.0
+1889,2026-03-20,16,Noida Sector 18,Two-wheeler,60,30.0
+1890,2026-03-20,17,AIIMS,Two-wheeler,16,8.0
+1891,2026-03-20,18,Karol Bagh,Two-wheeler,69,34.5
+1892,2026-03-20,19,Model Town,Two-wheeler,25,12.5
+1893,2026-03-20,20,Rohini,Car,131,131.0
+1894,2026-03-20,21,Nehru Place,Two-wheeler,23,11.5
+1895,2026-03-20,22,Punjabi Bagh,Two-wheeler,74,37.0
+1896,2026-03-20,23,Dwarka,Two-wheeler,127,63.5
+1897,2026-03-21,0,Vasant Kunj,Car,87,87.0
+1898,2026-03-21,1,Hauz Khas,Car,81,81.0
+1899,2026-03-21,2,Janakpuri,Two-wheeler,51,25.5
+1900,2026-03-21,3,Civil Lines,Car,74,74.0
+1901,2026-03-21,4,Pitampura,Car,104,104.0
+1902,2026-03-21,5,Rohini,Two-wheeler,121,60.5
+1903,2026-03-21,6,Rohini,Two-wheeler,126,63.0
+1904,2026-03-21,7,Greater Kailash,Car,142,142.0
+1905,2026-03-21,8,Dwarka,Car,105,105.0
+1906,2026-03-21,9,Saket,Two-wheeler,87,43.5
+1907,2026-03-21,10,Okhla,Two-wheeler,36,18.0
+1908,2026-03-21,11,Rajouri Garden,Two-wheeler,32,16.0
+1909,2026-03-21,12,Greater Kailash,Two-wheeler,17,8.5
+1910,2026-03-21,13,Lajpat Nagar,Car,62,62.0
+1911,2026-03-21,14,Chandni Chowk,Two-wheeler,65,32.5
+1912,2026-03-21,15,AIIMS,Two-wheeler,36,18.0
+1913,2026-03-21,16,Greater Kailash,Two-wheeler,66,33.0
+1914,2026-03-21,17,Nehru Place,Car,75,75.0
+1915,2026-03-21,18,Greater Kailash,Two-wheeler,10,5.0
+1916,2026-03-21,19,Rajouri Garden,Two-wheeler,53,26.5
+1917,2026-03-21,20,Vasant Kunj,Two-wheeler,66,33.0
+1918,2026-03-21,21,Nehru Place,Two-wheeler,27,13.5
+1919,2026-03-21,22,Civil Lines,Two-wheeler,74,37.0
+1920,2026-03-21,23,Lajpat Nagar,Car,94,94.0
+1921,2026-03-22,0,Civil Lines,Car,92,92.0
+1922,2026-03-22,1,Connaught Place,Two-wheeler,42,21.0
+1923,2026-03-22,2,Punjabi Bagh,Two-wheeler,84,42.0
+1924,2026-03-22,3,Okhla,Two-wheeler,13,6.5
+1925,2026-03-22,4,Rajouri Garden,Car,84,84.0
+1926,2026-03-22,5,Model Town,Two-wheeler,48,24.0
+1927,2026-03-22,6,Kalkaji,Two-wheeler,88,44.0
+1928,2026-03-22,7,Rajouri Garden,Two-wheeler,83,41.5
+1929,2026-03-22,8,Shahdara,Car,102,102.0
+1930,2026-03-22,9,Preet Vihar,Two-wheeler,50,25.0
+1931,2026-03-22,10,Saket,Two-wheeler,64,32.0
+1932,2026-03-22,11,Vasant Kunj,Car,87,87.0
+1933,2026-03-22,12,Mayur Vihar,Car,100,100.0
+1934,2026-03-22,13,Dwarka,Car,123,123.0
+1935,2026-03-22,14,Pitampura,Two-wheeler,110,55.0
+1936,2026-03-22,15,Lajpat Nagar,Two-wheeler,13,6.5
+1937,2026-03-22,16,Hauz Khas,Two-wheeler,36,18.0
+1938,2026-03-22,17,Shahdara,Two-wheeler,80,40.0
+1939,2026-03-22,18,Rajouri Garden,Two-wheeler,78,39.0
+1940,2026-03-22,19,Nehru Place,Two-wheeler,10,5.0
+1941,2026-03-22,20,IGI Airport,Two-wheeler,83,41.5
+1942,2026-03-22,21,Vasant Kunj,Two-wheeler,84,42.0
+1943,2026-03-22,22,Connaught Place,Two-wheeler,39,19.5
+1944,2026-03-22,23,Model Town,Car,106,106.0
+1945,2026-03-23,0,Connaught Place,Two-wheeler,63,31.5
+1946,2026-03-23,1,Janakpuri,Two-wheeler,93,46.5
+1947,2026-03-23,2,Lajpat Nagar,Two-wheeler,29,14.5
+1948,2026-03-23,3,Kalkaji,Two-wheeler,94,47.0
+1949,2026-03-23,4,Janakpuri,Car,66,66.0
+1950,2026-03-23,5,Chandni Chowk,Two-wheeler,37,18.5
+1951,2026-03-23,6,Civil Lines,Two-wheeler,74,37.0
+1952,2026-03-23,7,Shahdara,Car,113,113.0
+1953,2026-03-23,8,Greater Kailash,Car,74,74.0
+1954,2026-03-23,9,Preet Vihar,Two-wheeler,50,25.0
+1955,2026-03-23,10,Dwarka,Car,122,122.0
+1956,2026-03-23,11,Saket,Two-wheeler,71,35.5
+1957,2026-03-23,12,Saket,Two-wheeler,88,44.0
+1958,2026-03-23,13,Pitampura,Car,51,51.0
+1959,2026-03-23,14,Kalkaji,Two-wheeler,82,41.0
+1960,2026-03-23,15,Mayur Vihar,Two-wheeler,48,24.0
+1961,2026-03-23,16,Nehru Place,Two-wheeler,27,13.5
+1962,2026-03-23,17,Rajouri Garden,Two-wheeler,32,16.0
+1963,2026-03-23,18,Punjabi Bagh,Car,59,59.0
+1964,2026-03-23,19,Model Town,Two-wheeler,84,42.0
+1965,2026-03-23,20,Kalkaji,Two-wheeler,47,23.5
+1966,2026-03-23,21,Mayur Vihar,Car,100,100.0
+1967,2026-03-23,22,Nehru Place,Car,104,104.0
+1968,2026-03-23,23,Janakpuri,Two-wheeler,33,16.5
+1969,2026-03-24,0,Noida Sector 18,Two-wheeler,64,32.0
+1970,2026-03-24,1,Kalkaji,Two-wheeler,88,44.0
+1971,2026-03-24,2,Dwarka,Car,79,79.0
+1972,2026-03-24,3,Rohini,Car,139,139.0
+1973,2026-03-24,4,Preet Vihar,Car,62,62.0
+1974,2026-03-24,5,Greater Kailash,Two-wheeler,78,39.0
+1975,2026-03-24,6,Nehru Place,Two-wheeler,13,6.5
+1976,2026-03-24,7,Kalkaji,Car,105,105.0
+1977,2026-03-24,8,Saket,Two-wheeler,29,14.5
+1978,2026-03-24,9,Punjabi Bagh,Two-wheeler,59,29.5
+1979,2026-03-24,10,Noida Sector 18,Car,165,165.0
+1980,2026-03-24,11,Hauz Khas,Two-wheeler,68,34.0
+1981,2026-03-24,12,Dwarka,Car,75,75.0
+1982,2026-03-24,13,Janakpuri,Two-wheeler,37,18.5
+1983,2026-03-24,14,Shahdara,Two-wheeler,70,35.0
+1984,2026-03-24,15,Model Town,Two-wheeler,64,32.0
+1985,2026-03-24,16,Noida Sector 18,Two-wheeler,37,18.5
+1986,2026-03-24,17,Rohini,Car,110,110.0
+1987,2026-03-24,18,Dwarka,Two-wheeler,104,52.0
+1988,2026-03-24,19,Vasant Kunj,Two-wheeler,68,34.0
+1989,2026-03-24,20,AIIMS,Two-wheeler,63,31.5
+1990,2026-03-24,21,Shahdara,Two-wheeler,31,15.5
+1991,2026-03-24,22,Chandni Chowk,Two-wheeler,72,36.0
+1992,2026-03-24,23,Chandni Chowk,Two-wheeler,50,25.0
+1993,2026-03-25,0,Preet Vihar,Two-wheeler,123,61.5
+1994,2026-03-25,1,Janakpuri,Car,93,93.0
+1995,2026-03-25,2,Chandni Chowk,Two-wheeler,50,25.0
+1996,2026-03-25,3,Dwarka,Two-wheeler,79,39.5
+1997,2026-03-25,4,Dwarka,Car,26,26.0
+1998,2026-03-25,5,Preet Vihar,Two-wheeler,64,32.0
+1999,2026-03-25,6,Rohini,Two-wheeler,101,50.5
+2000,2026-03-25,7,Saket,Two-wheeler,24,12.0
+2001,2026-03-25,8,Lajpat Nagar,Two-wheeler,29,14.5
+2002,2026-03-25,9,Chandni Chowk,Two-wheeler,83,41.5
+2003,2026-03-25,10,Nehru Place,Two-wheeler,8,4.0
+2004,2026-03-25,11,Okhla,Two-wheeler,115,57.5
+2005,2026-03-25,12,Nehru Place,Car,147,147.0
+2006,2026-03-25,13,AIIMS,Two-wheeler,23,11.5
+2007,2026-03-25,14,Dwarka,Car,127,127.0
+2008,2026-03-25,15,Saket,Two-wheeler,14,7.0
+2009,2026-03-25,16,Model Town,Two-wheeler,92,46.0
+2010,2026-03-25,17,Noida Sector 18,Two-wheeler,63,31.5
+2011,2026-03-25,18,IGI Airport,Car,55,55.0
+2012,2026-03-25,19,Vasant Kunj,Two-wheeler,34,17.0
+2013,2026-03-25,20,Okhla,Car,62,62.0
+2014,2026-03-25,21,Lajpat Nagar,Car,37,37.0
+2015,2026-03-25,22,Nehru Place,Two-wheeler,71,35.5
+2016,2026-03-25,23,Civil Lines,Two-wheeler,17,8.5
+2017,2026-03-26,0,Dwarka,Car,48,48.0
+2018,2026-03-26,1,Saket,Two-wheeler,87,43.5
+2019,2026-03-26,2,Greater Kailash,Car,96,96.0
+2020,2026-03-26,3,Hauz Khas,Two-wheeler,131,65.5
+2021,2026-03-26,4,Punjabi Bagh,Two-wheeler,50,25.0
+2022,2026-03-26,5,Civil Lines,Car,95,95.0
+2023,2026-03-26,6,Chandni Chowk,Car,58,58.0
+2024,2026-03-26,7,Saket,Two-wheeler,77,38.5
+2025,2026-03-26,8,Noida Sector 18,Two-wheeler,108,54.0
+2026,2026-03-26,9,Pitampura,Two-wheeler,85,42.5
+2027,2026-03-26,10,Preet Vihar,Two-wheeler,18,9.0
+2028,2026-03-26,11,Punjabi Bagh,Two-wheeler,77,38.5
+2029,2026-03-26,12,Nehru Place,Two-wheeler,14,7.0
+2030,2026-03-26,13,Karol Bagh,Two-wheeler,33,16.5
+2031,2026-03-26,14,AIIMS,Two-wheeler,58,29.0
+2032,2026-03-26,15,AIIMS,Two-wheeler,23,11.5
+2033,2026-03-26,16,Vasant Kunj,Two-wheeler,85,42.5
+2034,2026-03-26,17,Connaught Place,Car,46,46.0
+2035,2026-03-26,18,Nehru Place,Two-wheeler,37,18.5
+2036,2026-03-26,19,Greater Kailash,Two-wheeler,78,39.0
+2037,2026-03-26,20,Dwarka,Two-wheeler,96,48.0
+2038,2026-03-26,21,Punjabi Bagh,Two-wheeler,89,44.5
+2039,2026-03-26,22,Nehru Place,Two-wheeler,50,25.0
+2040,2026-03-26,23,Civil Lines,Two-wheeler,62,31.0
+2041,2026-03-27,0,Janakpuri,Two-wheeler,51,25.5
+2042,2026-03-27,1,Rohini,Car,165,165.0
+2043,2026-03-27,2,Nehru Place,Two-wheeler,90,45.0
+2044,2026-03-27,3,Vasant Kunj,Two-wheeler,27,13.5
+2045,2026-03-27,4,Punjabi Bagh,Car,88,88.0
+2046,2026-03-27,5,Lajpat Nagar,Two-wheeler,90,45.0
+2047,2026-03-27,6,IGI Airport,Car,99,99.0
+2048,2026-03-27,7,Model Town,Car,96,96.0
+2049,2026-03-27,8,Greater Kailash,Two-wheeler,62,31.0
+2050,2026-03-27,9,Connaught Place,Two-wheeler,46,23.0
+2051,2026-03-27,10,Chandni Chowk,Two-wheeler,65,32.5
+2052,2026-03-27,11,Kalkaji,Two-wheeler,93,46.5
+2053,2026-03-27,12,Karol Bagh,Car,78,78.0
+2054,2026-03-27,13,Pitampura,Car,85,85.0
+2055,2026-03-27,14,Preet Vihar,Two-wheeler,37,18.5
+2056,2026-03-27,15,Connaught Place,Two-wheeler,60,30.0
+2057,2026-03-27,16,Noida Sector 18,Two-wheeler,111,55.5
+2058,2026-03-27,17,Chandni Chowk,Car,58,58.0
+2059,2026-03-27,18,AIIMS,Two-wheeler,62,31.0
+2060,2026-03-27,19,Greater Kailash,Two-wheeler,13,6.5
+2061,2026-03-27,20,Chandni Chowk,Car,50,50.0
+2062,2026-03-27,21,Vasant Kunj,Car,107,107.0
+2063,2026-03-27,22,Civil Lines,Two-wheeler,27,13.5
+2064,2026-03-27,23,Rajouri Garden,Two-wheeler,86,43.0
+2065,2026-03-28,0,Karol Bagh,Two-wheeler,69,34.5
+2066,2026-03-28,1,Preet Vihar,Car,60,60.0
+2067,2026-03-28,2,Lajpat Nagar,Two-wheeler,37,18.5
+2068,2026-03-28,3,Janakpuri,Car,120,120.0
+2069,2026-03-28,4,Hauz Khas,Two-wheeler,74,37.0
+2070,2026-03-28,5,Mayur Vihar,Car,75,75.0
+2071,2026-03-28,6,Kalkaji,Two-wheeler,27,13.5
+2072,2026-03-28,7,Civil Lines,Two-wheeler,82,41.0
+2073,2026-03-28,8,Connaught Place,Two-wheeler,63,31.5
+2074,2026-03-28,9,Kalkaji,Car,65,65.0
+2075,2026-03-28,10,Dwarka,Two-wheeler,87,43.5
+2076,2026-03-28,11,Chandni Chowk,Two-wheeler,45,22.5
+2077,2026-03-28,12,Nehru Place,Two-wheeler,27,13.5
+2078,2026-03-28,13,Vasant Kunj,Two-wheeler,95,47.5
+2079,2026-03-28,14,Karol Bagh,Car,78,78.0
+2080,2026-03-28,15,Saket,Car,88,88.0
+2081,2026-03-28,16,Mayur Vihar,Car,122,122.0
+2082,2026-03-28,17,Connaught Place,Two-wheeler,69,34.5
+2083,2026-03-28,18,Janakpuri,Two-wheeler,67,33.5
+2084,2026-03-28,19,Kalkaji,Car,56,56.0
+2085,2026-03-28,20,Janakpuri,Car,100,100.0
+2086,2026-03-28,21,Janakpuri,Two-wheeler,102,51.0
+2087,2026-03-28,22,AIIMS,Two-wheeler,62,31.0
+2088,2026-03-28,23,IGI Airport,Two-wheeler,55,27.5
+2089,2026-03-29,0,Model Town,Car,52,52.0
+2090,2026-03-29,1,Punjabi Bagh,Two-wheeler,77,38.5
+2091,2026-03-29,2,Kalkaji,Two-wheeler,105,52.5
+2092,2026-03-29,3,Nehru Place,Two-wheeler,41,20.5
+2093,2026-03-29,4,AIIMS,Two-wheeler,54,27.0
+2094,2026-03-29,5,Dwarka,Car,59,59.0
+2095,2026-03-29,6,Vasant Kunj,Two-wheeler,24,12.0
+2096,2026-03-29,7,Vasant Kunj,Two-wheeler,85,42.5
+2097,2026-03-29,8,Saket,Car,24,24.0
+2098,2026-03-29,9,IGI Airport,Car,71,71.0
+2099,2026-03-29,10,Punjabi Bagh,Two-wheeler,59,29.5
+2100,2026-03-29,11,Preet Vihar,Car,62,62.0
+2101,2026-03-29,12,Vasant Kunj,Car,81,81.0
+2102,2026-03-29,13,Vasant Kunj,Two-wheeler,47,23.5
+2103,2026-03-29,14,Karol Bagh,Two-wheeler,62,31.0
+2104,2026-03-29,15,Punjabi Bagh,Two-wheeler,46,23.0
+2105,2026-03-29,16,Nehru Place,Car,147,147.0
+2106,2026-03-29,17,Chandni Chowk,Two-wheeler,13,6.5
+2107,2026-03-29,18,Pitampura,Two-wheeler,41,20.5
+2108,2026-03-29,19,Shahdara,Car,42,42.0
+2109,2026-03-29,20,Okhla,Car,86,86.0
+2110,2026-03-29,21,Rajouri Garden,Two-wheeler,22,11.0
+2111,2026-03-29,22,Connaught Place,Two-wheeler,48,24.0
+2112,2026-03-29,23,Okhla,Car,115,115.0
+2113,2026-03-30,0,Preet Vihar,Two-wheeler,100,50.0
+2114,2026-03-30,1,Hauz Khas,Two-wheeler,74,37.0
+2115,2026-03-30,2,IGI Airport,Car,75,75.0
+2116,2026-03-30,3,Chandni Chowk,Car,101,101.0
+2117,2026-03-30,4,Dwarka,Car,137,137.0
+2118,2026-03-30,5,Karol Bagh,Car,51,51.0
+2119,2026-03-30,6,Hauz Khas,Two-wheeler,36,18.0
+2120,2026-03-30,7,Chandni Chowk,Two-wheeler,48,24.0
+2121,2026-03-30,8,IGI Airport,Car,105,105.0
+2122,2026-03-30,9,Preet Vihar,Two-wheeler,43,21.5
+2123,2026-03-30,10,Okhla,Car,97,97.0
+2124,2026-03-30,11,Noida Sector 18,Car,64,64.0
+2125,2026-03-30,12,Saket,Car,87,87.0
+2126,2026-03-30,13,Nehru Place,Two-wheeler,58,29.0
+2127,2026-03-30,14,Preet Vihar,Two-wheeler,43,21.5
+2128,2026-03-30,15,Model Town,Two-wheeler,97,48.5
+2129,2026-03-30,16,Noida Sector 18,Two-wheeler,37,18.5
+2130,2026-03-30,17,Rohini,Car,101,101.0
+2131,2026-03-30,18,Rajouri Garden,Car,86,86.0
+2132,2026-03-30,19,Vasant Kunj,Car,69,69.0
+2133,2026-03-30,20,Preet Vihar,Car,58,58.0
+2134,2026-03-30,21,Okhla,Two-wheeler,85,42.5
+2135,2026-03-30,22,Model Town,Two-wheeler,51,25.5
+2136,2026-03-30,23,Rohini,Two-wheeler,126,63.0
+2137,2026-03-31,0,Kalkaji,Car,88,88.0
+2138,2026-03-31,1,Nehru Place,Two-wheeler,50,25.0
+2139,2026-03-31,2,Rajouri Garden,Two-wheeler,83,41.5
+2140,2026-03-31,3,Connaught Place,Two-wheeler,86,43.0
+2141,2026-03-31,4,Preet Vihar,Two-wheeler,68,34.0
+2142,2026-03-31,5,Karol Bagh,Two-wheeler,51,25.5
+2143,2026-03-31,6,Rajouri Garden,Two-wheeler,33,16.5
+2144,2026-03-31,7,Janakpuri,Two-wheeler,51,25.5
+2145,2026-03-31,8,Kalkaji,Two-wheeler,56,28.0
+2146,2026-03-31,9,Greater Kailash,Car,142,142.0
+2147,2026-03-31,10,Rajouri Garden,Car,88,88.0
+2148,2026-03-31,11,Nehru Place,Two-wheeler,75,37.5
+2149,2026-03-31,12,Lajpat Nagar,Car,51,51.0
+2150,2026-03-31,13,Mayur Vihar,Two-wheeler,85,42.5
+2151,2026-03-31,14,Saket,Two-wheeler,32,16.0
+2152,2026-03-31,15,Pitampura,Two-wheeler,30,15.0
+2153,2026-03-31,16,Model Town,Two-wheeler,83,41.5
+2154,2026-03-31,17,IGI Airport,Two-wheeler,33,16.5
+2155,2026-03-31,18,Nehru Place,Two-wheeler,8,4.0
+2156,2026-03-31,19,Karol Bagh,Two-wheeler,57,28.5
+2157,2026-03-31,20,Hauz Khas,Two-wheeler,26,13.0
+2158,2026-03-31,21,Rohini,Car,91,91.0
+2159,2026-03-31,22,Pitampura,Car,85,85.0
+2160,2026-03-31,23,Lajpat Nagar,Two-wheeler,48,24.0
+2161,2026-04-01,0,Mayur Vihar,Two-wheeler,48,24.0
+2162,2026-04-01,1,IGI Airport,Car,68,68.0
+2163,2026-04-01,2,Lajpat Nagar,Two-wheeler,36,18.0
+2164,2026-04-01,3,Pitampura,Two-wheeler,78,39.0
+2165,2026-04-01,4,Punjabi Bagh,Car,68,68.0
+2166,2026-04-01,5,Rohini,Two-wheeler,85,42.5
+2167,2026-04-01,6,Vasant Kunj,Two-wheeler,37,18.5
+2168,2026-04-01,7,Saket,Two-wheeler,55,27.5
+2169,2026-04-01,8,Janakpuri,Two-wheeler,53,26.5
+2170,2026-04-01,9,Saket,Two-wheeler,24,12.0
+2171,2026-04-01,10,IGI Airport,Car,66,66.0
+2172,2026-04-01,11,AIIMS,Car,67,67.0
+2173,2026-04-01,12,Dwarka,Two-wheeler,127,63.5
+2174,2026-04-01,13,AIIMS,Two-wheeler,11,5.5
+2175,2026-04-01,14,Vasant Kunj,Two-wheeler,103,51.5
+2176,2026-04-01,15,Pitampura,Two-wheeler,85,42.5
+2177,2026-04-01,16,Chandni Chowk,Two-wheeler,96,48.0
+2178,2026-04-01,17,Civil Lines,Two-wheeler,74,37.0
+2179,2026-04-01,18,Lajpat Nagar,Two-wheeler,37,18.5
+2180,2026-04-01,19,Dwarka,Two-wheeler,33,16.5
+2181,2026-04-01,20,Janakpuri,Two-wheeler,79,39.5
+2182,2026-04-01,21,Chandni Chowk,Two-wheeler,40,20.0
+2183,2026-04-01,22,Model Town,Two-wheeler,51,25.5
+2184,2026-04-01,23,Punjabi Bagh,Car,46,46.0
+2185,2026-04-02,0,Nehru Place,Two-wheeler,55,27.5
+2186,2026-04-02,1,Mayur Vihar,Two-wheeler,55,27.5
+2187,2026-04-02,2,Model Town,Two-wheeler,52,26.0
+2188,2026-04-02,3,IGI Airport,Two-wheeler,52,26.0
+2189,2026-04-02,4,Okhla,Two-wheeler,48,24.0
+2190,2026-04-02,5,Okhla,Two-wheeler,62,31.0
+2191,2026-04-02,6,Chandni Chowk,Two-wheeler,58,29.0
+2192,2026-04-02,7,Karol Bagh,Two-wheeler,23,11.5
+2193,2026-04-02,8,Connaught Place,Two-wheeler,48,24.0
+2194,2026-04-02,9,Civil Lines,Car,74,74.0
+2195,2026-04-02,10,Kalkaji,Two-wheeler,48,24.0
+2196,2026-04-02,11,Chandni Chowk,Car,45,45.0
+2197,2026-04-02,12,Preet Vihar,Car,50,50.0
+2198,2026-04-02,13,Chandni Chowk,Two-wheeler,53,26.5
+2199,2026-04-02,14,Noida Sector 18,Two-wheeler,80,40.0
+2200,2026-04-02,15,Rajouri Garden,Two-wheeler,80,40.0
+2201,2026-04-02,16,Kalkaji,Car,152,152.0
+2202,2026-04-02,17,Nehru Place,Two-wheeler,75,37.5
+2203,2026-04-02,18,Chandni Chowk,Car,69,69.0
+2204,2026-04-02,19,Punjabi Bagh,Car,80,80.0
+2205,2026-04-02,20,Vasant Kunj,Two-wheeler,27,13.5
+2206,2026-04-02,21,IGI Airport,Two-wheeler,75,37.5
+2207,2026-04-02,22,Dwarka,Car,87,87.0
+2208,2026-04-02,23,Chandni Chowk,Car,64,64.0
+2209,2026-04-03,0,IGI Airport,Two-wheeler,68,34.0
+2210,2026-04-03,1,IGI Airport,Car,85,85.0
+2211,2026-04-03,2,AIIMS,Two-wheeler,24,12.0
+2212,2026-04-03,3,Chandni Chowk,Two-wheeler,64,32.0
+2213,2026-04-03,4,Mayur Vihar,Car,66,66.0
+2214,2026-04-03,5,Lajpat Nagar,Two-wheeler,78,39.0
+2215,2026-04-03,6,Mayur Vihar,Two-wheeler,15,7.5
+2216,2026-04-03,7,Kalkaji,Two-wheeler,8,4.0
+2217,2026-04-03,8,Rohini,Car,142,142.0
+2218,2026-04-03,9,Lajpat Nagar,Two-wheeler,84,42.0
+2219,2026-04-03,10,Punjabi Bagh,Car,94,94.0
+2220,2026-04-03,11,Connaught Place,Two-wheeler,46,23.0
+2221,2026-04-03,12,Saket,Two-wheeler,23,11.5
+2222,2026-04-03,13,AIIMS,Two-wheeler,67,33.5
+2223,2026-04-03,14,Pitampura,Two-wheeler,94,47.0
+2224,2026-04-03,15,Model Town,Two-wheeler,40,20.0
+2225,2026-04-03,16,Rohini,Car,160,160.0
+2226,2026-04-03,17,Dwarka,Car,100,100.0
+2227,2026-04-03,18,Preet Vihar,Car,83,83.0
+2228,2026-04-03,19,Preet Vihar,Two-wheeler,123,61.5
+2229,2026-04-03,20,Okhla,Two-wheeler,36,18.0
+2230,2026-04-03,21,Noida Sector 18,Car,120,120.0
+2231,2026-04-03,22,AIIMS,Two-wheeler,36,18.0
+2232,2026-04-03,23,IGI Airport,Car,105,105.0
+2233,2026-04-04,0,Model Town,Two-wheeler,106,53.0
+2234,2026-04-04,1,Model Town,Two-wheeler,73,36.5
+2235,2026-04-04,2,Civil Lines,Two-wheeler,46,23.0
+2236,2026-04-04,3,Lajpat Nagar,Two-wheeler,51,25.5
+2237,2026-04-04,4,Punjabi Bagh,Two-wheeler,33,16.5
+2238,2026-04-04,5,Janakpuri,Two-wheeler,74,37.0
+2239,2026-04-04,6,Lajpat Nagar,Two-wheeler,70,35.0
+2240,2026-04-04,7,Nehru Place,Two-wheeler,8,4.0
+2241,2026-04-04,8,Janakpuri,Car,90,90.0
+2242,2026-04-04,9,Janakpuri,Car,74,74.0
+2243,2026-04-04,10,Punjabi Bagh,Two-wheeler,86,43.0
+2244,2026-04-04,11,Janakpuri,Two-wheeler,100,50.0
+2245,2026-04-04,12,Dwarka,Two-wheeler,59,29.5
+2246,2026-04-04,13,Lajpat Nagar,Two-wheeler,20,10.0
+2247,2026-04-04,14,Saket,Two-wheeler,27,13.5
+2248,2026-04-04,15,Nehru Place,Two-wheeler,27,13.5
+2249,2026-04-04,16,Pitampura,Car,110,110.0
+2250,2026-04-04,17,Saket,Two-wheeler,145,72.5
+2251,2026-04-04,18,Civil Lines,Car,92,92.0
+2252,2026-04-04,19,Chandni Chowk,Two-wheeler,20,10.0
+2253,2026-04-04,20,Karol Bagh,Two-wheeler,75,37.5
+2254,2026-04-04,21,Shahdara,Two-wheeler,31,15.5
+2255,2026-04-04,22,Dwarka,Two-wheeler,100,50.0
+2256,2026-04-04,23,Saket,Car,145,145.0
+2257,2026-04-05,0,Rajouri Garden,Two-wheeler,80,40.0
+2258,2026-04-05,1,Nehru Place,Two-wheeler,65,32.5
+2259,2026-04-05,2,Saket,Two-wheeler,66,33.0
+2260,2026-04-05,3,Rajouri Garden,Two-wheeler,13,6.5
+2261,2026-04-05,4,AIIMS,Two-wheeler,83,41.5
+2262,2026-04-05,5,Hauz Khas,Car,59,59.0
+2263,2026-04-05,6,Mayur Vihar,Two-wheeler,100,50.0
+2264,2026-04-05,7,Janakpuri,Two-wheeler,22,11.0
+2265,2026-04-05,8,Connaught Place,Two-wheeler,36,18.0
+2266,2026-04-05,9,Rohini,Two-wheeler,110,55.0
+2267,2026-04-05,10,Hauz Khas,Car,14,14.0
+2268,2026-04-05,11,Chandni Chowk,Two-wheeler,101,50.5
+2269,2026-04-05,12,Noida Sector 18,Car,63,63.0
+2270,2026-04-05,13,Janakpuri,Car,66,66.0
+2271,2026-04-05,14,Karol Bagh,Two-wheeler,35,17.5
+2272,2026-04-05,15,Rajouri Garden,Two-wheeler,82,41.0
+2273,2026-04-05,16,Saket,Two-wheeler,77,38.5
+2274,2026-04-05,17,Dwarka,Car,94,94.0
+2275,2026-04-05,18,Nehru Place,Two-wheeler,14,7.0
+2276,2026-04-05,19,Janakpuri,Car,72,72.0
+2277,2026-04-05,20,Lajpat Nagar,Two-wheeler,48,24.0
+2278,2026-04-05,21,Pitampura,Two-wheeler,78,39.0
+2279,2026-04-05,22,Rohini,Two-wheeler,165,82.5
+2280,2026-04-05,23,Janakpuri,Two-wheeler,33,16.5
+2281,2026-04-06,0,Pitampura,Two-wheeler,32,16.0
+2282,2026-04-06,1,Dwarka,Car,123,123.0
+2283,2026-04-06,2,Mayur Vihar,Two-wheeler,66,33.0
+2284,2026-04-06,3,Model Town,Two-wheeler,99,49.5
+2285,2026-04-06,4,Shahdara,Car,121,121.0
+2286,2026-04-06,5,Greater Kailash,Car,58,58.0
+2287,2026-04-06,6,Karol Bagh,Car,55,55.0
+2288,2026-04-06,7,Mayur Vihar,Car,85,85.0
+2289,2026-04-06,8,AIIMS,Two-wheeler,23,11.5
+2290,2026-04-06,9,Preet Vihar,Two-wheeler,58,29.0
+2291,2026-04-06,10,Okhla,Two-wheeler,86,43.0
+2292,2026-04-06,11,IGI Airport,Car,110,110.0
+2293,2026-04-06,12,Pitampura,Two-wheeler,92,46.0
+2294,2026-04-06,13,Vasant Kunj,Two-wheeler,41,20.5
+2295,2026-04-06,14,Connaught Place,Two-wheeler,27,13.5
+2296,2026-04-06,15,Connaught Place,Two-wheeler,86,43.0
+2297,2026-04-06,16,Nehru Place,Car,14,14.0
+2298,2026-04-06,17,Nehru Place,Car,65,65.0
+2299,2026-04-06,18,Civil Lines,Car,50,50.0
+2300,2026-04-06,19,Lajpat Nagar,Two-wheeler,75,37.5
+2301,2026-04-06,20,Janakpuri,Car,93,93.0
+2302,2026-04-06,21,Rajouri Garden,Two-wheeler,88,44.0
+2303,2026-04-06,22,Civil Lines,Car,100,100.0
+2304,2026-04-06,23,Rohini,Two-wheeler,69,34.5
+2305,2026-04-07,0,Okhla,Two-wheeler,97,48.5
+2306,2026-04-07,1,IGI Airport,Two-wheeler,55,27.5
+2307,2026-04-07,2,Mayur Vihar,Car,100,100.0
+2308,2026-04-07,3,Pitampura,Car,94,94.0
+2309,2026-04-07,4,IGI Airport,Car,71,71.0
+2310,2026-04-07,5,IGI Airport,Two-wheeler,71,35.5
+2311,2026-04-07,6,Dwarka,Two-wheeler,48,24.0
+2312,2026-04-07,7,Dwarka,Two-wheeler,87,43.5
+2313,2026-04-07,8,Janakpuri,Two-wheeler,68,34.0
+2314,2026-04-07,9,Pitampura,Car,120,120.0
+2315,2026-04-07,10,Punjabi Bagh,Car,68,68.0
+2316,2026-04-07,11,Dwarka,Two-wheeler,100,50.0
+2317,2026-04-07,12,Chandni Chowk,Two-wheeler,58,29.0
+2318,2026-04-07,13,IGI Airport,Car,110,110.0
+2319,2026-04-07,14,Mayur Vihar,Two-wheeler,85,42.5
+2320,2026-04-07,15,Okhla,Two-wheeler,56,28.0
+2321,2026-04-07,16,Okhla,Car,80,80.0
+2322,2026-04-07,17,Chandni Chowk,Two-wheeler,31,15.5
+2323,2026-04-07,18,Civil Lines,Two-wheeler,74,37.0
+2324,2026-04-07,19,Okhla,Two-wheeler,62,31.0
+2325,2026-04-07,20,Karol Bagh,Car,53,53.0
+2326,2026-04-07,21,Greater Kailash,Two-wheeler,96,48.0
+2327,2026-04-07,22,Dwarka,Two-wheeler,79,39.5
+2328,2026-04-07,23,Lajpat Nagar,Two-wheeler,90,45.0
+2329,2026-04-08,0,Mayur Vihar,Two-wheeler,29,14.5
+2330,2026-04-08,1,Kalkaji,Car,41,41.0
+2331,2026-04-08,2,Nehru Place,Two-wheeler,104,52.0
+2332,2026-04-08,3,Civil Lines,Car,74,74.0
+2333,2026-04-08,4,Civil Lines,Two-wheeler,91,45.5
+2334,2026-04-08,5,Rohini,Car,160,160.0
+2335,2026-04-08,6,Punjabi Bagh,Two-wheeler,40,20.0
+2336,2026-04-08,7,Dwarka,Car,86,86.0
+2337,2026-04-08,8,Rohini,Two-wheeler,45,22.5
+2338,2026-04-08,9,Hauz Khas,Two-wheeler,14,7.0
+2339,2026-04-08,10,Punjabi Bagh,Two-wheeler,88,44.0
+2340,2026-04-08,11,Chandni Chowk,Car,20,20.0
+2341,2026-04-08,12,Greater Kailash,Two-wheeler,66,33.0
+2342,2026-04-08,13,Rohini,Car,73,73.0
+2343,2026-04-08,14,Rajouri Garden,Two-wheeler,86,43.0
+2344,2026-04-08,15,Lajpat Nagar,Car,133,133.0
+2345,2026-04-08,16,Vasant Kunj,Two-wheeler,34,17.0
+2346,2026-04-08,17,Civil Lines,Two-wheeler,74,37.0
+2347,2026-04-08,18,Rohini,Two-wheeler,130,65.0
+2348,2026-04-08,19,Janakpuri,Car,74,74.0
+2349,2026-04-08,20,Lajpat Nagar,Two-wheeler,27,13.5
+2350,2026-04-08,21,Nehru Place,Car,13,13.0
+2351,2026-04-08,22,Vasant Kunj,Car,110,110.0
+2352,2026-04-08,23,Saket,Two-wheeler,24,12.0
+2353,2026-04-09,0,Punjabi Bagh,Two-wheeler,80,40.0
+2354,2026-04-09,1,Rohini,Car,66,66.0
+2355,2026-04-09,2,Civil Lines,Two-wheeler,47,23.5
+2356,2026-04-09,3,IGI Airport,Car,110,110.0
+2357,2026-04-09,4,Dwarka,Two-wheeler,33,16.5
+2358,2026-04-09,5,Vasant Kunj,Two-wheeler,84,42.0
+2359,2026-04-09,6,Civil Lines,Two-wheeler,86,43.0
+2360,2026-04-09,7,Mayur Vihar,Car,41,41.0
+2361,2026-04-09,8,Connaught Place,Two-wheeler,56,28.0
+2362,2026-04-09,9,Model Town,Two-wheeler,48,24.0
+2363,2026-04-09,10,Chandni Chowk,Two-wheeler,53,26.5
+2364,2026-04-09,11,Punjabi Bagh,Two-wheeler,68,34.0
+2365,2026-04-09,12,Karol Bagh,Two-wheeler,71,35.5
+2366,2026-04-09,13,Saket,Two-wheeler,60,30.0
+2367,2026-04-09,14,AIIMS,Car,49,49.0
+2368,2026-04-09,15,IGI Airport,Two-wheeler,64,32.0
+2369,2026-04-09,16,Rohini,Car,152,152.0
+2370,2026-04-09,17,Janakpuri,Car,101,101.0
+2371,2026-04-09,18,Janakpuri,Car,103,103.0
+2372,2026-04-09,19,Noida Sector 18,Two-wheeler,87,43.5
+2373,2026-04-09,20,Connaught Place,Two-wheeler,49,24.5
+2374,2026-04-09,21,Model Town,Car,104,104.0
+2375,2026-04-09,22,Dwarka,Two-wheeler,96,48.0
+2376,2026-04-09,23,Rajouri Garden,Car,66,66.0
+2377,2026-04-10,0,Mayur Vihar,Car,59,59.0
+2378,2026-04-10,1,Vasant Kunj,Two-wheeler,84,42.0
+2379,2026-04-10,2,Hauz Khas,Car,92,92.0
+2380,2026-04-10,3,Noida Sector 18,Car,111,111.0
+2381,2026-04-10,4,IGI Airport,Car,49,49.0
+2382,2026-04-10,5,Vasant Kunj,Car,84,84.0
+2383,2026-04-10,6,Hauz Khas,Two-wheeler,11,5.5
+2384,2026-04-10,7,Vasant Kunj,Two-wheeler,47,23.5
+2385,2026-04-10,8,Noida Sector 18,Two-wheeler,79,39.5
+2386,2026-04-10,9,Preet Vihar,Two-wheeler,37,18.5
+2387,2026-04-10,10,Kalkaji,Two-wheeler,104,52.0
+2388,2026-04-10,11,Civil Lines,Two-wheeler,46,23.0
+2389,2026-04-10,12,Rajouri Garden,Two-wheeler,86,43.0
+2390,2026-04-10,13,Saket,Two-wheeler,77,38.5
+2391,2026-04-10,14,IGI Airport,Car,71,71.0
+2392,2026-04-10,15,Rajouri Garden,Two-wheeler,32,16.0
+2393,2026-04-10,16,Greater Kailash,Two-wheeler,95,47.5
+2394,2026-04-10,17,Chandni Chowk,Car,69,69.0
+2395,2026-04-10,18,IGI Airport,Car,75,75.0
+2396,2026-04-10,19,Okhla,Two-wheeler,62,31.0
+2397,2026-04-10,20,Connaught Place,Two-wheeler,39,19.5
+2398,2026-04-10,21,Okhla,Two-wheeler,35,17.5
+2399,2026-04-10,22,Chandni Chowk,Two-wheeler,48,24.0
+2400,2026-04-10,23,Nehru Place,Two-wheeler,104,52.0
+2401,2026-04-11,0,Mayur Vihar,Two-wheeler,48,24.0
+2402,2026-04-11,1,Punjabi Bagh,Car,88,88.0
+2403,2026-04-11,2,Rohini,Car,91,91.0
+2404,2026-04-11,3,Rohini,Car,73,73.0
+2405,2026-04-11,4,AIIMS,Two-wheeler,68,34.0
+2406,2026-04-11,5,Dwarka,Two-wheeler,75,37.5
+2407,2026-04-11,6,Noida Sector 18,Car,63,63.0
+2408,2026-04-11,7,Model Town,Two-wheeler,52,26.0
+2409,2026-04-11,8,Janakpuri,Two-wheeler,37,18.5
+2410,2026-04-11,9,AIIMS,Two-wheeler,23,11.5
+2411,2026-04-11,10,Saket,Two-wheeler,66,33.0
+2412,2026-04-11,11,Janakpuri,Car,68,68.0
+2413,2026-04-11,12,Saket,Car,29,29.0
+2414,2026-04-11,13,Shahdara,Car,79,79.0
+2415,2026-04-11,14,Civil Lines,Car,53,53.0
+2416,2026-04-11,15,Connaught Place,Two-wheeler,36,18.0
+2417,2026-04-11,16,Kalkaji,Two-wheeler,105,52.5
+2418,2026-04-11,17,Rohini,Car,110,110.0
+2419,2026-04-11,18,Noida Sector 18,Two-wheeler,57,28.5
+2420,2026-04-11,19,Dwarka,Car,86,86.0
+2421,2026-04-11,20,Model Town,Two-wheeler,109,54.5
+2422,2026-04-11,21,IGI Airport,Car,49,49.0
+2423,2026-04-11,22,Hauz Khas,Two-wheeler,17,8.5
+2424,2026-04-11,23,Karol Bagh,Two-wheeler,85,42.5
+2425,2026-04-12,0,Dwarka,Two-wheeler,33,16.5
+2426,2026-04-12,1,Rohini,Two-wheeler,88,44.0
+2427,2026-04-12,2,Shahdara,Two-wheeler,102,51.0
+2428,2026-04-12,3,Vasant Kunj,Two-wheeler,73,36.5
+2429,2026-04-12,4,Dwarka,Car,115,115.0
+2430,2026-04-12,5,Greater Kailash,Two-wheeler,47,23.5
+2431,2026-04-12,6,IGI Airport,Two-wheeler,64,32.0
+2432,2026-04-12,7,Janakpuri,Car,100,100.0
+2433,2026-04-12,8,Greater Kailash,Two-wheeler,84,42.0
+2434,2026-04-12,9,Kalkaji,Two-wheeler,71,35.5
+2435,2026-04-12,10,Okhla,Car,102,102.0
+2436,2026-04-12,11,Preet Vihar,Two-wheeler,39,19.5
+2437,2026-04-12,12,Model Town,Two-wheeler,106,53.0
+2438,2026-04-12,13,Vasant Kunj,Two-wheeler,56,28.0
+2439,2026-04-12,14,Lajpat Nagar,Two-wheeler,48,24.0
+2440,2026-04-12,15,Rohini,Car,121,121.0
+2441,2026-04-12,16,Nehru Place,Car,71,71.0
+2442,2026-04-12,17,Greater Kailash,Two-wheeler,41,20.5
+2443,2026-04-12,18,Shahdara,Two-wheeler,42,21.0
+2444,2026-04-12,19,AIIMS,Two-wheeler,24,12.0
+2445,2026-04-12,20,Civil Lines,Two-wheeler,63,31.5
+2446,2026-04-12,21,Mayur Vihar,Car,39,39.0
+2447,2026-04-12,22,AIIMS,Two-wheeler,49,24.5
+2448,2026-04-12,23,Greater Kailash,Car,58,58.0
+2449,2026-04-13,0,Mayur Vihar,Two-wheeler,94,47.0
+2450,2026-04-13,1,Saket,Two-wheeler,27,13.5
+2451,2026-04-13,2,Punjabi Bagh,Two-wheeler,58,29.0
+2452,2026-04-13,3,Greater Kailash,Two-wheeler,17,8.5
+2453,2026-04-13,4,Okhla,Car,118,118.0
+2454,2026-04-13,5,Civil Lines,Two-wheeler,31,15.5
+2455,2026-04-13,6,Noida Sector 18,Two-wheeler,57,28.5
+2456,2026-04-13,7,Preet Vihar,Car,130,130.0
+2457,2026-04-13,8,Rohini,Car,121,121.0
+2458,2026-04-13,9,Civil Lines,Car,87,87.0
+2459,2026-04-13,10,Kalkaji,Car,152,152.0
+2460,2026-04-13,11,Mayur Vihar,Two-wheeler,86,43.0
+2461,2026-04-13,12,Chandni Chowk,Two-wheeler,45,22.5
+2462,2026-04-13,13,Shahdara,Two-wheeler,121,60.5
+2463,2026-04-13,14,Janakpuri,Two-wheeler,83,41.5
+2464,2026-04-13,15,Vasant Kunj,Two-wheeler,107,53.5
+2465,2026-04-13,16,Chandni Chowk,Car,71,71.0
+2466,2026-04-13,17,Vasant Kunj,Two-wheeler,41,20.5
+2467,2026-04-13,18,Rohini,Car,152,152.0
+2468,2026-04-13,19,IGI Airport,Two-wheeler,33,16.5
+2469,2026-04-13,20,Kalkaji,Two-wheeler,105,52.5
+2470,2026-04-13,21,Shahdara,Two-wheeler,42,21.0
+2471,2026-04-13,22,Kalkaji,Two-wheeler,94,47.0
+2472,2026-04-13,23,Greater Kailash,Car,58,58.0
+2473,2026-04-14,0,Shahdara,Car,63,63.0
+2474,2026-04-14,1,Lajpat Nagar,Car,48,48.0
+2475,2026-04-14,2,Pitampura,Car,118,118.0
+2476,2026-04-14,3,Saket,Two-wheeler,64,32.0
+2477,2026-04-14,4,Lajpat Nagar,Two-wheeler,84,42.0
+2478,2026-04-14,5,Kalkaji,Car,62,62.0
+2479,2026-04-14,6,Greater Kailash,Two-wheeler,78,39.0
+2480,2026-04-14,7,Mayur Vihar,Two-wheeler,86,43.0
+2481,2026-04-14,8,Okhla,Two-wheeler,10,5.0
+2482,2026-04-14,9,Chandni Chowk,Two-wheeler,30,15.0
+2483,2026-04-14,10,Pitampura,Car,110,110.0
+2484,2026-04-14,11,Dwarka,Car,78,78.0
+2485,2026-04-14,12,Civil Lines,Car,62,62.0
+2486,2026-04-14,13,Greater Kailash,Two-wheeler,74,37.0
+2487,2026-04-14,14,Punjabi Bagh,Car,84,84.0
+2488,2026-04-14,15,Lajpat Nagar,Two-wheeler,75,37.5
+2489,2026-04-14,16,Hauz Khas,Two-wheeler,26,13.0
+2490,2026-04-14,17,Connaught Place,Car,36,36.0
+2491,2026-04-14,18,Okhla,Two-wheeler,115,57.5
+2492,2026-04-14,19,Civil Lines,Two-wheeler,53,26.5
+2493,2026-04-14,20,Karol Bagh,Two-wheeler,23,11.5
+2494,2026-04-14,21,Punjabi Bagh,Two-wheeler,58,29.0
+2495,2026-04-14,22,Rajouri Garden,Car,13,13.0
+2496,2026-04-14,23,Preet Vihar,Two-wheeler,64,32.0
+2497,2026-04-15,0,Okhla,Car,97,97.0
+2498,2026-04-15,1,Shahdara,Two-wheeler,121,60.5
+2499,2026-04-15,2,Lajpat Nagar,Car,70,70.0
+2500,2026-04-15,3,Rohini,Car,88,88.0
+2501,2026-04-15,4,Rajouri Garden,Two-wheeler,48,24.0
+2502,2026-04-15,5,Rohini,Car,152,152.0
+2503,2026-04-15,6,Pitampura,Car,104,104.0
+2504,2026-04-15,7,Rajouri Garden,Two-wheeler,22,11.0
+2505,2026-04-15,8,Rajouri Garden,Two-wheeler,47,23.5
+2506,2026-04-15,9,Mayur Vihar,Two-wheeler,37,18.5
+2507,2026-04-15,10,Punjabi Bagh,Car,68,68.0
+2508,2026-04-15,11,Chandni Chowk,Two-wheeler,83,41.5
+2509,2026-04-15,12,Shahdara,Two-wheeler,33,16.5
+2510,2026-04-15,13,Lajpat Nagar,Two-wheeler,21,10.5
+2511,2026-04-15,14,Mayur Vihar,Two-wheeler,48,24.0
+2512,2026-04-15,15,Karol Bagh,Car,80,80.0
+2513,2026-04-15,16,Civil Lines,Car,27,27.0
+2514,2026-04-15,17,Janakpuri,Two-wheeler,53,26.5
+2515,2026-04-15,18,Mayur Vihar,Car,75,75.0
+2516,2026-04-15,19,Kalkaji,Car,75,75.0
+2517,2026-04-15,20,Greater Kailash,Two-wheeler,47,23.5
+2518,2026-04-15,21,Pitampura,Two-wheeler,75,37.5
+2519,2026-04-15,22,Hauz Khas,Car,63,63.0
+2520,2026-04-15,23,Civil Lines,Two-wheeler,47,23.5
+2521,2026-04-16,0,Kalkaji,Car,82,82.0
+2522,2026-04-16,1,Preet Vihar,Car,68,68.0
+2523,2026-04-16,2,Shahdara,Two-wheeler,80,40.0
+2524,2026-04-16,3,Rajouri Garden,Two-wheeler,73,36.5
+2525,2026-04-16,4,AIIMS,Two-wheeler,36,18.0
+2526,2026-04-16,5,IGI Airport,Two-wheeler,52,26.0
+2527,2026-04-16,6,Nehru Place,Two-wheeler,8,4.0
+2528,2026-04-16,7,Vasant Kunj,Two-wheeler,27,13.5
+2529,2026-04-16,8,Karol Bagh,Car,65,65.0
+2530,2026-04-16,9,Okhla,Two-wheeler,10,5.0
+2531,2026-04-16,10,Kalkaji,Car,20,20.0
+2532,2026-04-16,11,Karol Bagh,Two-wheeler,20,10.0
+2533,2026-04-16,12,Connaught Place,Two-wheeler,63,31.5
+2534,2026-04-16,13,Dwarka,Car,48,48.0
+2535,2026-04-16,14,Hauz Khas,Two-wheeler,26,13.0
+2536,2026-04-16,15,Rajouri Garden,Two-wheeler,52,26.0
+2537,2026-04-16,16,Punjabi Bagh,Car,94,94.0
+2538,2026-04-16,17,Civil Lines,Two-wheeler,47,23.5
+2539,2026-04-16,18,Lajpat Nagar,Car,27,27.0
+2540,2026-04-16,19,Vasant Kunj,Two-wheeler,47,23.5
+2541,2026-04-16,20,Rohini,Car,152,152.0
+2542,2026-04-16,21,Mayur Vihar,Car,75,75.0
+2543,2026-04-16,22,Greater Kailash,Car,18,18.0
+2544,2026-04-16,23,Janakpuri,Car,68,68.0
+2545,2026-04-17,0,Vasant Kunj,Car,73,73.0
+2546,2026-04-17,1,Greater Kailash,Two-wheeler,66,33.0
+2547,2026-04-17,2,Model Town,Car,51,51.0
+2548,2026-04-17,3,IGI Airport,Car,85,85.0
+2549,2026-04-17,4,Karol Bagh,Two-wheeler,53,26.5
+2550,2026-04-17,5,Connaught Place,Two-wheeler,42,21.0
+2551,2026-04-17,6,Pitampura,Two-wheeler,75,37.5
+2552,2026-04-17,7,AIIMS,Two-wheeler,49,24.5
+2553,2026-04-17,8,Chandni Chowk,Two-wheeler,101,50.5
+2554,2026-04-17,9,Rajouri Garden,Two-wheeler,84,42.0
+2555,2026-04-17,10,Punjabi Bagh,Two-wheeler,64,32.0
+2556,2026-04-17,11,Okhla,Car,160,160.0
+2557,2026-04-17,12,Vasant Kunj,Two-wheeler,75,37.5
+2558,2026-04-17,13,Karol Bagh,Car,69,69.0
+2559,2026-04-17,14,AIIMS,Two-wheeler,36,18.0
+2560,2026-04-17,15,Preet Vihar,Two-wheeler,50,25.0
+2561,2026-04-17,16,Lajpat Nagar,Two-wheeler,14,7.0
+2562,2026-04-17,17,Punjabi Bagh,Two-wheeler,86,43.0
+2563,2026-04-17,18,Dwarka,Car,79,79.0
+2564,2026-04-17,19,Chandni Chowk,Car,101,101.0
+2565,2026-04-17,20,Mayur Vihar,Two-wheeler,101,50.5
+2566,2026-04-17,21,Pitampura,Car,51,51.0
+2567,2026-04-17,22,Shahdara,Two-wheeler,33,16.5
+2568,2026-04-17,23,Pitampura,Car,106,106.0
+2569,2026-04-18,0,Hauz Khas,Car,58,58.0
+2570,2026-04-18,1,Okhla,Two-wheeler,109,54.5
+2571,2026-04-18,2,Nehru Place,Two-wheeler,65,32.5
+2572,2026-04-18,3,Rajouri Garden,Two-wheeler,66,33.0
+2573,2026-04-18,4,Greater Kailash,Two-wheeler,62,31.0
+2574,2026-04-18,5,Model Town,Two-wheeler,25,12.5
+2575,2026-04-18,6,Vasant Kunj,Car,69,69.0
+2576,2026-04-18,7,Janakpuri,Car,101,101.0
+2577,2026-04-18,8,Rohini,Two-wheeler,69,34.5
+2578,2026-04-18,9,Punjabi Bagh,Two-wheeler,59,29.5
+2579,2026-04-18,10,Shahdara,Car,75,75.0
+2580,2026-04-18,11,Punjabi Bagh,Car,58,58.0
+2581,2026-04-18,12,Hauz Khas,Car,68,68.0
+2582,2026-04-18,13,Civil Lines,Two-wheeler,39,19.5
+2583,2026-04-18,14,IGI Airport,Two-wheeler,85,42.5
+2584,2026-04-18,15,Vasant Kunj,Two-wheeler,69,34.5
+2585,2026-04-18,16,Noida Sector 18,Car,57,57.0
+2586,2026-04-18,17,Connaught Place,Two-wheeler,48,24.0
+2587,2026-04-18,18,Saket,Car,145,145.0
+2588,2026-04-18,19,Okhla,Two-wheeler,10,5.0
+2589,2026-04-18,20,Greater Kailash,Car,83,83.0
+2590,2026-04-18,21,Vasant Kunj,Two-wheeler,69,34.5
+2591,2026-04-18,22,Rajouri Garden,Two-wheeler,32,16.0
+2592,2026-04-18,23,Civil Lines,Car,74,74.0
+2593,2026-04-19,0,Connaught Place,Car,69,69.0
+2594,2026-04-19,1,Karol Bagh,Car,30,30.0
+2595,2026-04-19,2,Noida Sector 18,Two-wheeler,108,54.0
+2596,2026-04-19,3,Rajouri Garden,Two-wheeler,62,31.0
+2597,2026-04-19,4,Lajpat Nagar,Car,48,48.0
+2598,2026-04-19,5,Model Town,Two-wheeler,35,17.5
+2599,2026-04-19,6,IGI Airport,Two-wheeler,83,41.5
+2600,2026-04-19,7,Shahdara,Two-wheeler,80,40.0
+2601,2026-04-19,8,Preet Vihar,Two-wheeler,15,7.5
+2602,2026-04-19,9,Pitampura,Two-wheeler,32,16.0
+2603,2026-04-19,10,Punjabi Bagh,Two-wheeler,64,32.0
+2604,2026-04-19,11,Greater Kailash,Car,48,48.0
+2605,2026-04-19,12,Greater Kailash,Two-wheeler,41,20.5
+2606,2026-04-19,13,Vasant Kunj,Two-wheeler,75,37.5
+2607,2026-04-19,14,AIIMS,Two-wheeler,23,11.5
+2608,2026-04-19,15,Hauz Khas,Car,68,68.0
+2609,2026-04-19,16,Pitampura,Two-wheeler,47,23.5
+2610,2026-04-19,17,Karol Bagh,Car,71,71.0
+2611,2026-04-19,18,Karol Bagh,Two-wheeler,71,35.5
+2612,2026-04-19,19,Rajouri Garden,Car,78,78.0
+2613,2026-04-19,20,Greater Kailash,Two-wheeler,75,37.5
+2614,2026-04-19,21,Rohini,Two-wheeler,165,82.5
+2615,2026-04-19,22,Connaught Place,Two-wheeler,56,28.0
+2616,2026-04-19,23,Greater Kailash,Car,75,75.0
+2617,2026-04-20,0,Kalkaji,Two-wheeler,27,13.5
+2618,2026-04-20,1,Dwarka,Two-wheeler,59,29.5
+2619,2026-04-20,2,Saket,Two-wheeler,71,35.5
+2620,2026-04-20,3,Preet Vihar,Two-wheeler,48,24.0
+2621,2026-04-20,4,Vasant Kunj,Two-wheeler,34,17.0
+2622,2026-04-20,5,Punjabi Bagh,Two-wheeler,59,29.5
+2623,2026-04-20,6,Shahdara,Car,63,63.0
+2624,2026-04-20,7,Saket,Two-wheeler,14,7.0
+2625,2026-04-20,8,Janakpuri,Car,100,100.0
+2626,2026-04-20,9,Vasant Kunj,Two-wheeler,50,25.0
+2627,2026-04-20,10,Civil Lines,Car,63,63.0
+2628,2026-04-20,11,Okhla,Car,62,62.0
+2629,2026-04-20,12,Punjabi Bagh,Two-wheeler,40,20.0
+2630,2026-04-20,13,Karol Bagh,Two-wheeler,33,16.5
+2631,2026-04-20,14,Greater Kailash,Two-wheeler,20,10.0
+2632,2026-04-20,15,Preet Vihar,Car,68,68.0
+2633,2026-04-20,16,Hauz Khas,Car,27,27.0
+2634,2026-04-20,17,Karol Bagh,Car,75,75.0
+2635,2026-04-20,18,Punjabi Bagh,Two-wheeler,46,23.0
+2636,2026-04-20,19,IGI Airport,Car,68,68.0
+2637,2026-04-20,20,Punjabi Bagh,Two-wheeler,59,29.5
+2638,2026-04-20,21,Mayur Vihar,Two-wheeler,94,47.0
+2639,2026-04-20,22,Civil Lines,Two-wheeler,91,45.5
+2640,2026-04-20,23,Civil Lines,Two-wheeler,95,47.5
+2641,2026-04-21,0,Connaught Place,Two-wheeler,46,23.0
+2642,2026-04-21,1,Mayur Vihar,Two-wheeler,86,43.0
+2643,2026-04-21,2,Dwarka,Car,81,81.0
+2644,2026-04-21,3,Janakpuri,Car,100,100.0
+2645,2026-04-21,4,Lajpat Nagar,Car,78,78.0
+2646,2026-04-21,5,Vasant Kunj,Car,73,73.0
+2647,2026-04-21,6,Mayur Vihar,Two-wheeler,15,7.5
+2648,2026-04-21,7,Karol Bagh,Two-wheeler,50,25.0
+2649,2026-04-21,8,Shahdara,Two-wheeler,31,15.5
+2650,2026-04-21,9,Model Town,Two-wheeler,40,20.0
+2651,2026-04-21,10,Preet Vihar,Two-wheeler,55,27.5
+2652,2026-04-21,11,Preet Vihar,Car,95,95.0
+2653,2026-04-21,12,Connaught Place,Two-wheeler,69,34.5
+2654,2026-04-21,13,Greater Kailash,Car,75,75.0
+2655,2026-04-21,14,Hauz Khas,Car,131,131.0
+2656,2026-04-21,15,Lajpat Nagar,Two-wheeler,63,31.5
+2657,2026-04-21,16,Janakpuri,Two-wheeler,101,50.5
+2658,2026-04-21,17,Chandni Chowk,Two-wheeler,71,35.5
+2659,2026-04-21,18,Rohini,Car,160,160.0
+2660,2026-04-21,19,Rohini,Car,91,91.0
+2661,2026-04-21,20,Greater Kailash,Two-wheeler,10,5.0
+2662,2026-04-21,21,Noida Sector 18,Car,120,120.0
+2663,2026-04-21,22,Hauz Khas,Car,68,68.0
+2664,2026-04-21,23,Kalkaji,Car,56,56.0
+2665,2026-04-22,0,Karol Bagh,Two-wheeler,30,15.0
+2666,2026-04-22,1,Lajpat Nagar,Two-wheeler,21,10.5
+2667,2026-04-22,2,Shahdara,Car,79,79.0
+2668,2026-04-22,3,IGI Airport,Two-wheeler,37,18.5
+2669,2026-04-22,4,Pitampura,Two-wheeler,45,22.5
+2670,2026-04-22,5,Nehru Place,Two-wheeler,90,45.0
+2671,2026-04-22,6,Nehru Place,Two-wheeler,50,25.0
+2672,2026-04-22,7,IGI Airport,Two-wheeler,64,32.0
+2673,2026-04-22,8,Dwarka,Two-wheeler,75,37.5
+2674,2026-04-22,9,Hauz Khas,Car,92,92.0
+2675,2026-04-22,10,Saket,Two-wheeler,27,13.5
+2676,2026-04-22,11,Punjabi Bagh,Car,84,84.0
+2677,2026-04-22,12,Preet Vihar,Two-wheeler,39,19.5
+2678,2026-04-22,13,Hauz Khas,Two-wheeler,63,31.5
+2679,2026-04-22,14,Greater Kailash,Two-wheeler,10,5.0
+2680,2026-04-22,15,Nehru Place,Two-wheeler,74,37.0
+2681,2026-04-22,16,Model Town,Car,92,92.0
+2682,2026-04-22,17,Karol Bagh,Two-wheeler,78,39.0
+2683,2026-04-22,18,Hauz Khas,Two-wheeler,26,13.0
+2684,2026-04-22,19,Dwarka,Car,123,123.0
+2685,2026-04-22,20,Punjabi Bagh,Car,75,75.0
+2686,2026-04-22,21,Saket,Car,64,64.0
+2687,2026-04-22,22,Nehru Place,Car,75,75.0
+2688,2026-04-22,23,Hauz Khas,Car,92,92.0
+2689,2026-04-23,0,Preet Vihar,Car,62,62.0
+2690,2026-04-23,1,Lajpat Nagar,Two-wheeler,36,18.0
+2691,2026-04-23,2,Rajouri Garden,Two-wheeler,52,26.0
+2692,2026-04-23,3,Connaught Place,Two-wheeler,13,6.5
+2693,2026-04-23,4,Janakpuri,Two-wheeler,90,45.0
+2694,2026-04-23,5,Okhla,Car,62,62.0
+2695,2026-04-23,6,Janakpuri,Two-wheeler,33,16.5
+2696,2026-04-23,7,Chandni Chowk,Two-wheeler,72,36.0
+2697,2026-04-23,8,Kalkaji,Car,65,65.0
+2698,2026-04-23,9,Karol Bagh,Two-wheeler,71,35.5
+2699,2026-04-23,10,AIIMS,Two-wheeler,11,5.5
+2700,2026-04-23,11,Model Town,Two-wheeler,83,41.5
+2701,2026-04-23,12,Janakpuri,Car,101,101.0
+2702,2026-04-23,13,Chandni Chowk,Two-wheeler,13,6.5
+2703,2026-04-23,14,Nehru Place,Car,71,71.0
+2704,2026-04-23,15,Pitampura,Two-wheeler,58,29.0
+2705,2026-04-23,16,Noida Sector 18,Two-wheeler,43,21.5
+2706,2026-04-23,17,Civil Lines,Two-wheeler,39,19.5
+2707,2026-04-23,18,Dwarka,Two-wheeler,86,43.0
+2708,2026-04-23,19,Civil Lines,Two-wheeler,87,43.5
+2709,2026-04-23,20,Rohini,Two-wheeler,88,44.0
+2710,2026-04-23,21,IGI Airport,Car,85,85.0
+2711,2026-04-23,22,Hauz Khas,Two-wheeler,68,34.0
+2712,2026-04-23,23,Pitampura,Two-wheeler,41,20.5
+2713,2026-04-24,0,Rohini,Car,152,152.0
+2714,2026-04-24,1,Hauz Khas,Car,79,79.0
+2715,2026-04-24,2,Civil Lines,Two-wheeler,62,31.0
+2716,2026-04-24,3,Mayur Vihar,Two-wheeler,75,37.5
+2717,2026-04-24,4,Kalkaji,Two-wheeler,20,10.0
+2718,2026-04-24,5,Janakpuri,Car,101,101.0
+2719,2026-04-24,6,Civil Lines,Two-wheeler,91,45.5
+2720,2026-04-24,7,Noida Sector 18,Car,108,108.0
+2721,2026-04-24,8,Vasant Kunj,Two-wheeler,110,55.0
+2722,2026-04-24,9,Hauz Khas,Car,17,17.0
+2723,2026-04-24,10,Dwarka,Two-wheeler,26,13.0
+2724,2026-04-24,11,Greater Kailash,Two-wheeler,20,10.0
+2725,2026-04-24,12,Greater Kailash,Two-wheeler,60,30.0
+2726,2026-04-24,13,IGI Airport,Two-wheeler,34,17.0
+2727,2026-04-24,14,Chandni Chowk,Two-wheeler,48,24.0
+2728,2026-04-24,15,Saket,Two-wheeler,77,38.5
+2729,2026-04-24,16,Okhla,Car,32,32.0
+2730,2026-04-24,17,Mayur Vihar,Two-wheeler,48,24.0
+2731,2026-04-24,18,AIIMS,Car,126,126.0
+2732,2026-04-24,19,Dwarka,Two-wheeler,94,47.0
+2733,2026-04-24,20,IGI Airport,Two-wheeler,69,34.5
+2734,2026-04-24,21,Karol Bagh,Two-wheeler,71,35.5
+2735,2026-04-24,22,Greater Kailash,Car,58,58.0
+2736,2026-04-24,23,Punjabi Bagh,Two-wheeler,50,25.0
+2737,2026-04-25,0,Model Town,Two-wheeler,73,36.5
+2738,2026-04-25,1,Dwarka,Two-wheeler,94,47.0
+2739,2026-04-25,2,Nehru Place,Two-wheeler,50,25.0
+2740,2026-04-25,3,Vasant Kunj,Two-wheeler,95,47.5
+2741,2026-04-25,4,Civil Lines,Two-wheeler,47,23.5
+2742,2026-04-25,5,Noida Sector 18,Two-wheeler,29,14.5
+2743,2026-04-25,6,Greater Kailash,Two-wheeler,47,23.5
+2744,2026-04-25,7,Dwarka,Two-wheeler,81,40.5
+2745,2026-04-25,8,Karol Bagh,Two-wheeler,53,26.5
+2746,2026-04-25,9,Model Town,Car,97,97.0
+2747,2026-04-25,10,Karol Bagh,Car,85,85.0
+2748,2026-04-25,11,Pitampura,Two-wheeler,20,10.0
+2749,2026-04-25,12,Kalkaji,Two-wheeler,82,41.0
+2750,2026-04-25,13,Chandni Chowk,Two-wheeler,69,34.5
+2751,2026-04-25,14,Lajpat Nagar,Two-wheeler,63,31.5
+2752,2026-04-25,15,Noida Sector 18,Two-wheeler,35,17.5
+2753,2026-04-25,16,Dwarka,Two-wheeler,81,40.5
+2754,2026-04-25,17,Connaught Place,Two-wheeler,48,24.0
+2755,2026-04-25,18,Pitampura,Car,32,32.0
+2756,2026-04-25,19,Preet Vihar,Two-wheeler,95,47.5
+2757,2026-04-25,20,Kalkaji,Two-wheeler,65,32.5
+2758,2026-04-25,21,Rohini,Car,130,130.0
+2759,2026-04-25,22,Dwarka,Two-wheeler,105,52.5
+2760,2026-04-25,23,Vasant Kunj,Two-wheeler,87,43.5
+2761,2026-04-26,0,Kalkaji,Two-wheeler,75,37.5
+2762,2026-04-26,1,Nehru Place,Two-wheeler,84,42.0
+2763,2026-04-26,2,Model Town,Two-wheeler,40,20.0
+2764,2026-04-26,3,Kalkaji,Car,75,75.0
+2765,2026-04-26,4,Model Town,Car,84,84.0
+2766,2026-04-26,5,Connaught Place,Two-wheeler,13,6.5
+2767,2026-04-26,6,Lajpat Nagar,Two-wheeler,45,22.5
+2768,2026-04-26,7,Model Town,Car,83,83.0
+2769,2026-04-26,8,Dwarka,Two-wheeler,68,34.0
+2770,2026-04-26,9,Greater Kailash,Two-wheeler,13,6.5
+2771,2026-04-26,10,Nehru Place,Car,75,75.0
+2772,2026-04-26,11,IGI Airport,Car,55,55.0
+2773,2026-04-26,12,Mayur Vihar,Car,29,29.0
+2774,2026-04-26,13,IGI Airport,Two-wheeler,37,18.5
+2775,2026-04-26,14,IGI Airport,Two-wheeler,37,18.5
+2776,2026-04-26,15,IGI Airport,Two-wheeler,75,37.5
+2777,2026-04-26,16,Preet Vihar,Two-wheeler,15,7.5
+2778,2026-04-26,17,Rohini,Car,147,147.0
+2779,2026-04-26,18,Dwarka,Two-wheeler,87,43.5
+2780,2026-04-26,19,Pitampura,Car,106,106.0
+2781,2026-04-26,20,Chandni Chowk,Two-wheeler,83,41.5
+2782,2026-04-26,21,IGI Airport,Car,111,111.0
+2783,2026-04-26,22,Vasant Kunj,Two-wheeler,56,28.0
+2784,2026-04-26,23,Karol Bagh,Two-wheeler,23,11.5
+2785,2026-04-27,0,Preet Vihar,Two-wheeler,50,25.0
+2786,2026-04-27,1,IGI Airport,Two-wheeler,111,55.5
+2787,2026-04-27,2,Okhla,Car,118,118.0
+2788,2026-04-27,3,Pitampura,Two-wheeler,86,43.0
+2789,2026-04-27,4,Connaught Place,Two-wheeler,49,24.5
+2790,2026-04-27,5,Punjabi Bagh,Two-wheeler,75,37.5
+2791,2026-04-27,6,Okhla,Two-wheeler,35,17.5
+2792,2026-04-27,7,Vasant Kunj,Two-wheeler,85,42.5
+2793,2026-04-27,8,IGI Airport,Car,100,100.0
+2794,2026-04-27,9,Dwarka,Car,88,88.0
+2795,2026-04-27,10,Noida Sector 18,Car,104,104.0
+2796,2026-04-27,11,Greater Kailash,Two-wheeler,10,5.0
+2797,2026-04-27,12,Rohini,Car,137,137.0
+2798,2026-04-27,13,Nehru Place,Car,49,49.0
+2799,2026-04-27,14,Noida Sector 18,Two-wheeler,47,23.5
+2800,2026-04-27,15,Noida Sector 18,Two-wheeler,35,17.5
+2801,2026-04-27,16,Punjabi Bagh,Car,80,80.0
+2802,2026-04-27,17,Kalkaji,Two-wheeler,56,28.0
+2803,2026-04-27,18,Vasant Kunj,Two-wheeler,48,24.0
+2804,2026-04-27,19,Civil Lines,Two-wheeler,91,45.5
+2805,2026-04-27,20,Dwarka,Car,123,123.0
+2806,2026-04-27,21,Hauz Khas,Two-wheeler,92,46.0
+2807,2026-04-27,22,Preet Vihar,Car,80,80.0
+2808,2026-04-27,23,Civil Lines,Two-wheeler,31,15.5
+2809,2026-04-28,0,Noida Sector 18,Two-wheeler,64,32.0
+2810,2026-04-28,1,Pitampura,Two-wheeler,45,22.5
+2811,2026-04-28,2,Shahdara,Two-wheeler,78,39.0
+2812,2026-04-28,3,Karol Bagh,Two-wheeler,35,17.5
+2813,2026-04-28,4,Model Town,Two-wheeler,99,49.5
+2814,2026-04-28,5,Kalkaji,Car,47,47.0
+2815,2026-04-28,6,Pitampura,Car,120,120.0
+2816,2026-04-28,7,Civil Lines,Two-wheeler,25,12.5
+2817,2026-04-28,8,Karol Bagh,Two-wheeler,71,35.5
+2818,2026-04-28,9,Pitampura,Car,100,100.0
+2819,2026-04-28,10,Shahdara,Two-wheeler,31,15.5
+2820,2026-04-28,11,Pitampura,Car,56,56.0
+2821,2026-04-28,12,Civil Lines,Car,100,100.0
+2822,2026-04-28,13,Saket,Car,60,60.0
+2823,2026-04-28,14,Hauz Khas,Two-wheeler,17,8.5
+2824,2026-04-28,15,Karol Bagh,Car,78,78.0
+2825,2026-04-28,16,Vasant Kunj,Two-wheeler,48,24.0
+2826,2026-04-28,17,Shahdara,Car,52,52.0
+2827,2026-04-28,18,Noida Sector 18,Two-wheeler,37,18.5
+2828,2026-04-28,19,Hauz Khas,Two-wheeler,26,13.0
+2829,2026-04-28,20,IGI Airport,Car,85,85.0
+2830,2026-04-28,21,Rajouri Garden,Two-wheeler,22,11.0
+2831,2026-04-28,22,Noida Sector 18,Car,137,137.0
+2832,2026-04-28,23,Civil Lines,Two-wheeler,31,15.5
+2833,2026-04-29,0,Saket,Car,87,87.0
+2834,2026-04-29,1,Model Town,Car,92,92.0
+2835,2026-04-29,2,Chandni Chowk,Two-wheeler,58,29.0
+2836,2026-04-29,3,IGI Airport,Two-wheeler,75,37.5
+2837,2026-04-29,4,Lajpat Nagar,Two-wheeler,37,18.5
+2838,2026-04-29,5,Model Town,Two-wheeler,25,12.5
+2839,2026-04-29,6,Noida Sector 18,Two-wheeler,64,32.0
+2840,2026-04-29,7,Model Town,Two-wheeler,40,20.0
+2841,2026-04-29,8,Mayur Vihar,Two-wheeler,139,69.5
+2842,2026-04-29,9,Pitampura,Car,90,90.0
+2843,2026-04-29,10,Lajpat Nagar,Two-wheeler,45,22.5
+2844,2026-04-29,11,Saket,Two-wheeler,32,16.0
+2845,2026-04-29,12,Hauz Khas,Two-wheeler,21,10.5
+2846,2026-04-29,13,Karol Bagh,Two-wheeler,75,37.5
+2847,2026-04-29,14,Punjabi Bagh,Two-wheeler,88,44.0
+2848,2026-04-29,15,Pitampura,Two-wheeler,118,59.0
+2849,2026-04-29,16,Rohini,Car,133,133.0
+2850,2026-04-29,17,Pitampura,Car,84,84.0
+2851,2026-04-29,18,Connaught Place,Two-wheeler,27,13.5
+2852,2026-04-29,19,Okhla,Car,160,160.0
+2853,2026-04-29,20,AIIMS,Two-wheeler,16,8.0
+2854,2026-04-29,21,Hauz Khas,Car,57,57.0
+2855,2026-04-29,22,Greater Kailash,Two-wheeler,96,48.0
+2856,2026-04-29,23,Okhla,Car,85,85.0
+2857,2026-04-30,0,AIIMS,Two-wheeler,13,6.5
+2858,2026-04-30,1,Shahdara,Car,102,102.0
+2859,2026-04-30,2,Greater Kailash,Two-wheeler,41,20.5
+2860,2026-04-30,3,AIIMS,Car,70,70.0
+2861,2026-04-30,4,Kalkaji,Two-wheeler,20,10.0
+2862,2026-04-30,5,Shahdara,Car,81,81.0
+2863,2026-04-30,6,Rajouri Garden,Two-wheeler,22,11.0
+2864,2026-04-30,7,AIIMS,Two-wheeler,13,6.5
+2865,2026-04-30,8,Mayur Vihar,Two-wheeler,48,24.0
+2866,2026-04-30,9,Vasant Kunj,Two-wheeler,48,24.0
+2867,2026-04-30,10,Kalkaji,Two-wheeler,23,11.5
+2868,2026-04-30,11,Hauz Khas,Two-wheeler,46,23.0
+2869,2026-04-30,12,AIIMS,Car,36,36.0
+2870,2026-04-30,13,Vasant Kunj,Two-wheeler,66,33.0
+2871,2026-04-30,14,Vasant Kunj,Two-wheeler,37,18.5
+2872,2026-04-30,15,Nehru Place,Two-wheeler,71,35.5
+2873,2026-04-30,16,Pitampura,Two-wheeler,45,22.5
+2874,2026-04-30,17,Hauz Khas,Car,131,131.0
+2875,2026-04-30,18,Nehru Place,Car,104,104.0
+2876,2026-04-30,19,AIIMS,Two-wheeler,81,40.5
+2877,2026-04-30,20,Lajpat Nagar,Car,51,51.0
+2878,2026-04-30,21,IGI Airport,Two-wheeler,37,18.5
+2879,2026-04-30,22,Model Town,Two-wheeler,30,15.0
+2880,2026-04-30,23,Civil Lines,Car,91,91.0
+2881,2026-05-01,0,Karol Bagh,Two-wheeler,35,17.5
+2882,2026-05-01,1,Okhla,Two-wheeler,78,39.0
+2883,2026-05-01,2,Noida Sector 18,Car,60,60.0
+2884,2026-05-01,3,Rohini,Car,73,73.0
+2885,2026-05-01,4,Okhla,Two-wheeler,36,18.0
+2886,2026-05-01,5,Noida Sector 18,Car,64,64.0
+2887,2026-05-01,6,Preet Vihar,Two-wheeler,30,15.0
+2888,2026-05-01,7,Dwarka,Car,94,94.0
+2889,2026-05-01,8,Kalkaji,Car,93,93.0
+2890,2026-05-01,9,Lajpat Nagar,Two-wheeler,43,21.5
+2891,2026-05-01,10,Mayur Vihar,Two-wheeler,85,42.5
+2892,2026-05-01,11,Nehru Place,Two-wheeler,10,5.0
+2893,2026-05-01,12,Connaught Place,Two-wheeler,47,23.5
+2894,2026-05-01,13,Rajouri Garden,Car,83,83.0
+2895,2026-05-01,14,Noida Sector 18,Two-wheeler,64,32.0
+2896,2026-05-01,15,Kalkaji,Car,82,82.0
+2897,2026-05-01,16,Mayur Vihar,Two-wheeler,85,42.5
+2898,2026-05-01,17,Connaught Place,Two-wheeler,46,23.0
+2899,2026-05-01,18,Pitampura,Two-wheeler,41,20.5
+2900,2026-05-01,19,Civil Lines,Two-wheeler,23,11.5
+2901,2026-05-01,20,Shahdara,Two-wheeler,42,21.0
+2902,2026-05-01,21,Dwarka,Car,96,96.0
+2903,2026-05-01,22,Preet Vihar,Two-wheeler,30,15.0
+2904,2026-05-01,23,Connaught Place,Two-wheeler,102,51.0
+2905,2026-05-02,0,Punjabi Bagh,Two-wheeler,58,29.0
+2906,2026-05-02,1,Okhla,Car,35,35.0
+2907,2026-05-02,2,Mayur Vihar,Two-wheeler,59,29.5
+2908,2026-05-02,3,Vasant Kunj,Two-wheeler,84,42.0
+2909,2026-05-02,4,Rohini,Two-wheeler,102,51.0
+2910,2026-05-02,5,Saket,Car,66,66.0
+2911,2026-05-02,6,Noida Sector 18,Car,165,165.0
+2912,2026-05-02,7,Connaught Place,Two-wheeler,36,18.0
+2913,2026-05-02,8,Rajouri Garden,Two-wheeler,66,33.0
+2914,2026-05-02,9,Rohini,Car,101,101.0
+2915,2026-05-02,10,Shahdara,Two-wheeler,31,15.5
+2916,2026-05-02,11,Preet Vihar,Car,62,62.0
+2917,2026-05-02,12,Vasant Kunj,Two-wheeler,68,34.0
+2918,2026-05-02,13,Vasant Kunj,Two-wheeler,34,17.0
+2919,2026-05-02,14,Kalkaji,Car,26,26.0
+2920,2026-05-02,15,Karol Bagh,Two-wheeler,50,25.0
+2921,2026-05-02,16,Civil Lines,Car,74,74.0
+2922,2026-05-02,17,Kalkaji,Two-wheeler,26,13.0
+2923,2026-05-02,18,Punjabi Bagh,Two-wheeler,46,23.0
+2924,2026-05-02,19,Shahdara,Two-wheeler,113,56.5
+2925,2026-05-02,20,Dwarka,Two-wheeler,87,43.5
+2926,2026-05-02,21,Kalkaji,Two-wheeler,26,13.0
+2927,2026-05-02,22,Pitampura,Two-wheeler,45,22.5
+2928,2026-05-02,23,Pitampura,Two-wheeler,20,10.0
+2929,2026-05-03,0,AIIMS,Two-wheeler,13,6.5
+2930,2026-05-03,1,Janakpuri,Two-wheeler,22,11.0
+2931,2026-05-03,2,Mayur Vihar,Car,37,37.0
+2932,2026-05-03,3,Noida Sector 18,Car,104,104.0
+2933,2026-05-03,4,Hauz Khas,Two-wheeler,68,34.0
+2934,2026-05-03,5,Civil Lines,Two-wheeler,47,23.5
+2935,2026-05-03,6,Mayur Vihar,Two-wheeler,39,19.5
+2936,2026-05-03,7,Civil Lines,Two-wheeler,39,19.5
+2937,2026-05-03,8,Rajouri Garden,Car,88,88.0
+2938,2026-05-03,9,Punjabi Bagh,Car,86,86.0
+2939,2026-05-03,10,Saket,Car,55,55.0
+2940,2026-05-03,11,Nehru Place,Car,58,58.0
+2941,2026-05-03,12,Lajpat Nagar,Two-wheeler,48,24.0
+2942,2026-05-03,13,IGI Airport,Two-wheeler,49,24.5
+2943,2026-05-03,14,Pitampura,Two-wheeler,58,29.0
+2944,2026-05-03,15,Preet Vihar,Car,123,123.0
+2945,2026-05-03,16,Janakpuri,Two-wheeler,79,39.5
+2946,2026-05-03,17,Dwarka,Car,94,94.0
+2947,2026-05-03,18,Preet Vihar,Car,130,130.0
+2948,2026-05-03,19,Rohini,Car,142,142.0
+2949,2026-05-03,20,Pitampura,Car,84,84.0
+2950,2026-05-03,21,Dwarka,Car,104,104.0
+2951,2026-05-03,22,Rohini,Car,102,102.0
+2952,2026-05-03,23,Model Town,Two-wheeler,84,42.0
+2953,2026-05-04,0,Dwarka,Car,68,68.0
+2954,2026-05-04,1,Hauz Khas,Two-wheeler,49,24.5
+2955,2026-05-04,2,Karol Bagh,Two-wheeler,50,25.0
+2956,2026-05-04,3,Karol Bagh,Car,71,71.0
+2957,2026-05-04,4,Punjabi Bagh,Two-wheeler,64,32.0
+2958,2026-05-04,5,Dwarka,Two-wheeler,95,47.5
+2959,2026-05-04,6,Shahdara,Car,107,107.0
+2960,2026-05-04,7,Kalkaji,Two-wheeler,65,32.5
+2961,2026-05-04,8,Okhla,Car,115,115.0
+2962,2026-05-04,9,Karol Bagh,Car,51,51.0
+2963,2026-05-04,10,Lajpat Nagar,Two-wheeler,48,24.0
+2964,2026-05-04,11,Okhla,Two-wheeler,80,40.0
+2965,2026-05-04,12,IGI Airport,Car,83,83.0
+2966,2026-05-04,13,Pitampura,Two-wheeler,94,47.0
+2967,2026-05-04,14,Pitampura,Two-wheeler,56,28.0
+2968,2026-05-04,15,Rohini,Car,91,91.0
+2969,2026-05-04,16,Lajpat Nagar,Two-wheeler,51,25.5
+2970,2026-05-04,17,Okhla,Car,10,10.0
+2971,2026-05-04,18,Greater Kailash,Two-wheeler,18,9.0
+2972,2026-05-04,19,Saket,Two-wheeler,79,39.5
+2973,2026-05-04,20,Punjabi Bagh,Car,84,84.0
+2974,2026-05-04,21,Greater Kailash,Two-wheeler,75,37.5
+2975,2026-05-04,22,Preet Vihar,Car,105,105.0
+2976,2026-05-04,23,Chandni Chowk,Two-wheeler,37,18.5
+2977,2026-05-05,0,Shahdara,Two-wheeler,77,38.5
+2978,2026-05-05,1,AIIMS,Car,54,54.0
+2979,2026-05-05,2,Hauz Khas,Two-wheeler,21,10.5
+2980,2026-05-05,3,Dwarka,Car,123,123.0
+2981,2026-05-05,4,Mayur Vihar,Two-wheeler,101,50.5
+2982,2026-05-05,5,Okhla,Two-wheeler,62,31.0
+2983,2026-05-05,6,Dwarka,Two-wheeler,95,47.5
+2984,2026-05-05,7,Model Town,Two-wheeler,48,24.0
+2985,2026-05-05,8,Model Town,Two-wheeler,48,24.0
+2986,2026-05-05,9,Preet Vihar,Two-wheeler,105,52.5
+2987,2026-05-05,10,Preet Vihar,Car,100,100.0
+2988,2026-05-05,11,Okhla,Two-wheeler,56,28.0
+2989,2026-05-05,12,Hauz Khas,Two-wheeler,11,5.5
+2990,2026-05-05,13,Janakpuri,Car,120,120.0
+2991,2026-05-05,14,Civil Lines,Two-wheeler,17,8.5
+2992,2026-05-05,15,Nehru Place,Two-wheeler,13,6.5
+2993,2026-05-05,16,Preet Vihar,Two-wheeler,48,24.0
+2994,2026-05-05,17,Pitampura,Two-wheeler,51,25.5
+2995,2026-05-05,18,Connaught Place,Car,56,56.0
+2996,2026-05-05,19,AIIMS,Car,36,36.0
+2997,2026-05-05,20,AIIMS,Two-wheeler,23,11.5
+2998,2026-05-05,21,Shahdara,Car,113,113.0
+2999,2026-05-05,22,Lajpat Nagar,Car,51,51.0
+3000,2026-05-05,23,Pitampura,Two-wheeler,78,39.0
+3001,2026-05-06,0,Noida Sector 18,Car,137,137.0
+3002,2026-05-06,1,Civil Lines,Two-wheeler,100,50.0
+3003,2026-05-06,2,Rajouri Garden,Car,66,66.0
+3004,2026-05-06,3,Rohini,Two-wheeler,110,55.0
+3005,2026-05-06,4,Kalkaji,Car,82,82.0
+3006,2026-05-06,5,Punjabi Bagh,Two-wheeler,77,38.5
+3007,2026-05-06,6,Okhla,Two-wheeler,36,18.0
+3008,2026-05-06,7,Chandni Chowk,Two-wheeler,31,15.5
+3009,2026-05-06,8,Vasant Kunj,Two-wheeler,85,42.5
+3010,2026-05-06,9,Kalkaji,Two-wheeler,79,39.5
+3011,2026-05-06,10,Okhla,Two-wheeler,62,31.0
+3012,2026-05-06,11,Noida Sector 18,Two-wheeler,60,30.0
+3013,2026-05-06,12,Rajouri Garden,Two-wheeler,62,31.0
+3014,2026-05-06,13,Pitampura,Two-wheeler,32,16.0
+3015,2026-05-06,14,Rajouri Garden,Two-wheeler,62,31.0
+3016,2026-05-06,15,Model Town,Car,109,109.0
+3017,2026-05-06,16,Mayur Vihar,Car,85,85.0
+3018,2026-05-06,17,Nehru Place,Car,147,147.0
+3019,2026-05-06,18,Kalkaji,Two-wheeler,93,46.5
+3020,2026-05-06,19,IGI Airport,Two-wheeler,84,42.0
+3021,2026-05-06,20,Preet Vihar,Car,130,130.0
+3022,2026-05-06,21,Vasant Kunj,Two-wheeler,24,12.0
+3023,2026-05-06,22,Okhla,Two-wheeler,102,51.0
+3024,2026-05-06,23,Civil Lines,Car,47,47.0
+3025,2026-05-07,0,Dwarka,Two-wheeler,99,49.5
+3026,2026-05-07,1,Okhla,Two-wheeler,36,18.0
+3027,2026-05-07,2,Okhla,Two-wheeler,115,57.5
+3028,2026-05-07,3,Pitampura,Two-wheeler,41,20.5
+3029,2026-05-07,4,Chandni Chowk,Two-wheeler,20,10.0
+3030,2026-05-07,5,IGI Airport,Car,110,110.0
+3031,2026-05-07,6,Connaught Place,Car,56,56.0
+3032,2026-05-07,7,Mayur Vihar,Car,139,139.0
+3033,2026-05-07,8,Lajpat Nagar,Two-wheeler,21,10.5
+3034,2026-05-07,9,Lajpat Nagar,Car,68,68.0
+3035,2026-05-07,10,Shahdara,Two-wheeler,31,15.5
+3036,2026-05-07,11,Okhla,Car,160,160.0
+3037,2026-05-07,12,Dwarka,Two-wheeler,59,29.5
+3038,2026-05-07,13,Rajouri Garden,Two-wheeler,80,40.0
+3039,2026-05-07,14,Shahdara,Two-wheeler,50,25.0
+3040,2026-05-07,15,Punjabi Bagh,Two-wheeler,30,15.0
+3041,2026-05-07,16,Okhla,Two-wheeler,27,13.5
+3042,2026-05-07,17,AIIMS,Car,54,54.0
+3043,2026-05-07,18,Civil Lines,Two-wheeler,47,23.5
+3044,2026-05-07,19,Saket,Car,87,87.0
+3045,2026-05-07,20,Connaught Place,Two-wheeler,86,43.0
+3046,2026-05-07,21,Shahdara,Two-wheeler,50,25.0
+3047,2026-05-07,22,Punjabi Bagh,Two-wheeler,30,15.0
+3048,2026-05-07,23,Dwarka,Two-wheeler,86,43.0
+3049,2026-05-08,0,Janakpuri,Two-wheeler,72,36.0
+3050,2026-05-08,1,Okhla,Car,86,86.0
+3051,2026-05-08,2,Model Town,Car,104,104.0
+3052,2026-05-08,3,Shahdara,Car,81,81.0
+3053,2026-05-08,4,Greater Kailash,Car,66,66.0
+3054,2026-05-08,5,Mayur Vihar,Two-wheeler,37,18.5
+3055,2026-05-08,6,IGI Airport,Two-wheeler,92,46.0
+3056,2026-05-08,7,Greater Kailash,Two-wheeler,83,41.5
+3057,2026-05-08,8,Nehru Place,Car,104,104.0
+3058,2026-05-08,9,AIIMS,Car,36,36.0
+3059,2026-05-08,10,Karol Bagh,Two-wheeler,35,17.5
+3060,2026-05-08,11,Dwarka,Two-wheeler,75,37.5
+3061,2026-05-08,12,Shahdara,Two-wheeler,92,46.0
+3062,2026-05-08,13,Greater Kailash,Two-wheeler,41,20.5
+3063,2026-05-08,14,AIIMS,Car,62,62.0
+3064,2026-05-08,15,Nehru Place,Car,55,55.0
+3065,2026-05-08,16,Rohini,Car,130,130.0
+3066,2026-05-08,17,Model Town,Two-wheeler,97,48.5
+3067,2026-05-08,18,Nehru Place,Two-wheeler,84,42.0
+3068,2026-05-08,19,IGI Airport,Two-wheeler,83,41.5
+3069,2026-05-08,20,Karol Bagh,Two-wheeler,53,26.5
+3070,2026-05-08,21,Rohini,Two-wheeler,85,42.5
+3071,2026-05-08,22,Vasant Kunj,Two-wheeler,50,25.0
+3072,2026-05-08,23,Dwarka,Two-wheeler,59,29.5
+3073,2026-05-09,0,Lajpat Nagar,Two-wheeler,75,37.5
+3074,2026-05-09,1,Karol Bagh,Two-wheeler,50,25.0
+3075,2026-05-09,2,Dwarka,Car,95,95.0
+3076,2026-05-09,3,Preet Vihar,Two-wheeler,62,31.0
+3077,2026-05-09,4,Janakpuri,Car,100,100.0
+3078,2026-05-09,5,Greater Kailash,Two-wheeler,58,29.0
+3079,2026-05-09,6,Karol Bagh,Two-wheeler,41,20.5
+3080,2026-05-09,7,Civil Lines,Car,95,95.0
+3081,2026-05-09,8,Connaught Place,Two-wheeler,69,34.5
+3082,2026-05-09,9,Kalkaji,Car,82,82.0
+3083,2026-05-09,10,Noida Sector 18,Two-wheeler,37,18.5
+3084,2026-05-09,11,Preet Vihar,Car,50,50.0
+3085,2026-05-09,12,Saket,Two-wheeler,80,40.0
+3086,2026-05-09,13,Civil Lines,Car,92,92.0
+3087,2026-05-09,14,IGI Airport,Two-wheeler,55,27.5
+3088,2026-05-09,15,Civil Lines,Car,62,62.0
+3089,2026-05-09,16,Janakpuri,Two-wheeler,63,31.5
+3090,2026-05-09,17,Civil Lines,Car,74,74.0
+3091,2026-05-09,18,Pitampura,Two-wheeler,32,16.0
+3092,2026-05-09,19,Okhla,Two-wheeler,102,51.0
+3093,2026-05-09,20,Lajpat Nagar,Two-wheeler,27,13.5
+3094,2026-05-09,21,Civil Lines,Two-wheeler,23,11.5
+3095,2026-05-09,22,IGI Airport,Car,71,71.0
+3096,2026-05-09,23,Punjabi Bagh,Car,84,84.0
+3097,2026-05-10,0,Model Town,Two-wheeler,109,54.5
+3098,2026-05-10,1,Preet Vihar,Two-wheeler,80,40.0
+3099,2026-05-10,2,Saket,Two-wheeler,32,16.0
+3100,2026-05-10,3,Preet Vihar,Two-wheeler,62,31.0
+3101,2026-05-10,4,Shahdara,Car,107,107.0
+3102,2026-05-10,5,AIIMS,Two-wheeler,81,40.5
+3103,2026-05-10,6,Saket,Two-wheeler,27,13.5
+3104,2026-05-10,7,Karol Bagh,Two-wheeler,65,32.5
+3105,2026-05-10,8,Connaught Place,Two-wheeler,46,23.0
+3106,2026-05-10,9,AIIMS,Two-wheeler,81,40.5
+3107,2026-05-10,10,Nehru Place,Car,147,147.0
+3108,2026-05-10,11,Greater Kailash,Two-wheeler,17,8.5
+3109,2026-05-10,12,Punjabi Bagh,Car,94,94.0
+3110,2026-05-10,13,Preet Vihar,Two-wheeler,62,31.0
+3111,2026-05-10,14,Saket,Two-wheeler,18,9.0
+3112,2026-05-10,15,Saket,Car,106,106.0
+3113,2026-05-10,16,Karol Bagh,Two-wheeler,80,40.0
+3114,2026-05-10,17,Lajpat Nagar,Car,75,75.0
+3115,2026-05-10,18,Civil Lines,Two-wheeler,74,37.0
+3116,2026-05-10,19,Pitampura,Car,106,106.0
+3117,2026-05-10,20,Nehru Place,Car,58,58.0
+3118,2026-05-10,21,Model Town,Two-wheeler,48,24.0
+3119,2026-05-10,22,Punjabi Bagh,Two-wheeler,64,32.0
+3120,2026-05-10,23,Civil Lines,Two-wheeler,74,37.0
+3121,2026-05-11,0,Mayur Vihar,Car,39,39.0
+3122,2026-05-11,1,Preet Vihar,Car,105,105.0
+3123,2026-05-11,2,Noida Sector 18,Two-wheeler,29,14.5
+3124,2026-05-11,3,Kalkaji,Two-wheeler,88,44.0
+3125,2026-05-11,4,Nehru Place,Two-wheeler,14,7.0
+3126,2026-05-11,5,Janakpuri,Two-wheeler,66,33.0
+3127,2026-05-11,6,Saket,Car,71,71.0
+3128,2026-05-11,7,IGI Airport,Two-wheeler,64,32.0
+3129,2026-05-11,8,Connaught Place,Two-wheeler,47,23.5
+3130,2026-05-11,9,Vasant Kunj,Two-wheeler,66,33.0
+3131,2026-05-11,10,Lajpat Nagar,Two-wheeler,29,14.5
+3132,2026-05-11,11,Mayur Vihar,Two-wheeler,49,24.5
+3133,2026-05-11,12,Preet Vihar,Two-wheeler,48,24.0
+3134,2026-05-11,13,Noida Sector 18,Car,120,120.0
+3135,2026-05-11,14,Shahdara,Two-wheeler,80,40.0
+3136,2026-05-11,15,Hauz Khas,Car,92,92.0
+3137,2026-05-11,16,Hauz Khas,Two-wheeler,66,33.0
+3138,2026-05-11,17,Hauz Khas,Car,57,57.0
+3139,2026-05-11,18,AIIMS,Car,62,62.0
+3140,2026-05-11,19,Saket,Two-wheeler,18,9.0
+3141,2026-05-11,20,Dwarka,Two-wheeler,26,13.0
+3142,2026-05-11,21,IGI Airport,Car,85,85.0
+3143,2026-05-11,22,Rajouri Garden,Car,82,82.0
+3144,2026-05-11,23,Rohini,Two-wheeler,45,22.5
+3145,2026-05-12,0,Hauz Khas,Two-wheeler,49,24.5
+3146,2026-05-12,1,Pitampura,Car,120,120.0
+3147,2026-05-12,2,Pitampura,Two-wheeler,84,42.0
+3148,2026-05-12,3,IGI Airport,Two-wheeler,75,37.5
+3149,2026-05-12,4,Preet Vihar,Two-wheeler,77,38.5
+3150,2026-05-12,5,Punjabi Bagh,Two-wheeler,89,44.5
+3151,2026-05-12,6,Greater Kailash,Two-wheeler,66,33.0
+3152,2026-05-12,7,Mayur Vihar,Two-wheeler,66,33.0
+3153,2026-05-12,8,Chandni Chowk,Two-wheeler,58,29.0
+3154,2026-05-12,9,Kalkaji,Two-wheeler,48,24.0
+3155,2026-05-12,10,Vasant Kunj,Two-wheeler,110,55.0
+3156,2026-05-12,11,Civil Lines,Two-wheeler,86,43.0
+3157,2026-05-12,12,Connaught Place,Car,63,63.0
+3158,2026-05-12,13,Noida Sector 18,Two-wheeler,43,21.5
+3159,2026-05-12,14,Saket,Two-wheeler,87,43.5
+3160,2026-05-12,15,Nehru Place,Two-wheeler,49,24.5
+3161,2026-05-12,16,Noida Sector 18,Two-wheeler,80,40.0
+3162,2026-05-12,17,Saket,Car,64,64.0
+3163,2026-05-12,18,Kalkaji,Car,75,75.0
+3164,2026-05-12,19,Hauz Khas,Two-wheeler,68,34.0
+3165,2026-05-12,20,Janakpuri,Two-wheeler,26,13.0
+3166,2026-05-12,21,Saket,Car,87,87.0
+3167,2026-05-12,22,Noida Sector 18,Two-wheeler,64,32.0
+3168,2026-05-12,23,Karol Bagh,Two-wheeler,20,10.0
+3169,2026-05-13,0,Punjabi Bagh,Two-wheeler,74,37.0
+3170,2026-05-13,1,Janakpuri,Car,22,22.0
+3171,2026-05-13,2,AIIMS,Car,126,126.0
+3172,2026-05-13,3,Janakpuri,Two-wheeler,63,31.5
+3173,2026-05-13,4,Punjabi Bagh,Two-wheeler,50,25.0
+3174,2026-05-13,5,Preet Vihar,Two-wheeler,43,21.5
+3175,2026-05-13,6,Preet Vihar,Two-wheeler,43,21.5
+3176,2026-05-13,7,Connaught Place,Car,102,102.0
+3177,2026-05-13,8,Kalkaji,Two-wheeler,65,32.5
+3178,2026-05-13,9,Greater Kailash,Car,83,83.0
+3179,2026-05-13,10,Rajouri Garden,Two-wheeler,48,24.0
+3180,2026-05-13,11,Chandni Chowk,Two-wheeler,45,22.5
+3181,2026-05-13,12,Saket,Car,32,32.0
+3182,2026-05-13,13,Punjabi Bagh,Two-wheeler,58,29.0
+3183,2026-05-13,14,Greater Kailash,Two-wheeler,62,31.0
+3184,2026-05-13,15,Preet Vihar,Two-wheeler,77,38.5
+3185,2026-05-13,16,Connaught Place,Two-wheeler,37,18.5
+3186,2026-05-13,17,Dwarka,Car,75,75.0
+3187,2026-05-13,18,Noida Sector 18,Car,120,120.0
+3188,2026-05-13,19,Rajouri Garden,Two-wheeler,33,16.5
+3189,2026-05-13,20,Pitampura,Car,120,120.0
+3190,2026-05-13,21,Preet Vihar,Two-wheeler,50,25.0
+3191,2026-05-13,22,Greater Kailash,Two-wheeler,47,23.5
+3192,2026-05-13,23,Hauz Khas,Two-wheeler,49,24.5
+3193,2026-05-14,0,IGI Airport,Two-wheeler,92,46.0
+3194,2026-05-14,1,Vasant Kunj,Two-wheeler,107,53.5
+3195,2026-05-14,2,Connaught Place,Two-wheeler,46,23.0
+3196,2026-05-14,3,Kalkaji,Two-wheeler,48,24.0
+3197,2026-05-14,4,Rohini,Two-wheeler,101,50.5
+3198,2026-05-14,5,Preet Vihar,Two-wheeler,39,19.5
+3199,2026-05-14,6,Preet Vihar,Car,50,50.0
+3200,2026-05-14,7,Kalkaji,Two-wheeler,27,13.5
+3201,2026-05-14,8,Lajpat Nagar,Car,94,94.0
+3202,2026-05-14,9,Rajouri Garden,Car,108,108.0
+3203,2026-05-14,10,Hauz Khas,Two-wheeler,57,28.5
+3204,2026-05-14,11,Pitampura,Two-wheeler,56,28.0
+3205,2026-05-14,12,Rohini,Two-wheeler,110,55.0
+3206,2026-05-14,13,Rajouri Garden,Two-wheeler,51,25.5
+3207,2026-05-14,14,IGI Airport,Two-wheeler,33,16.5
+3208,2026-05-14,15,Karol Bagh,Car,51,51.0
+3209,2026-05-14,16,Lajpat Nagar,Two-wheeler,48,24.0
+3210,2026-05-14,17,Preet Vihar,Two-wheeler,64,32.0
+3211,2026-05-14,18,AIIMS,Two-wheeler,67,33.5
+3212,2026-05-14,19,Nehru Place,Two-wheeler,41,20.5
+3213,2026-05-14,20,Rohini,Car,139,139.0
+3214,2026-05-14,21,AIIMS,Car,70,70.0
+3215,2026-05-14,22,Vasant Kunj,Two-wheeler,47,23.5
+3216,2026-05-14,23,Shahdara,Two-wheeler,102,51.0
+3217,2026-05-15,0,AIIMS,Two-wheeler,58,29.0
+3218,2026-05-15,1,Rohini,Car,147,147.0
+3219,2026-05-15,2,Punjabi Bagh,Two-wheeler,94,47.0
+3220,2026-05-15,3,Nehru Place,Two-wheeler,74,37.0
+3221,2026-05-15,4,Saket,Two-wheeler,29,14.5
+3222,2026-05-15,5,Dwarka,Car,87,87.0
+3223,2026-05-15,6,Hauz Khas,Car,17,17.0
+3224,2026-05-15,7,Dwarka,Two-wheeler,123,61.5
+3225,2026-05-15,8,Dwarka,Two-wheeler,26,13.0
+3226,2026-05-15,9,Nehru Place,Two-wheeler,14,7.0
+3227,2026-05-15,10,Kalkaji,Two-wheeler,104,52.0
+3228,2026-05-15,11,Saket,Two-wheeler,77,38.5
+3229,2026-05-15,12,Rajouri Garden,Two-wheeler,22,11.0
+3230,2026-05-15,13,Lajpat Nagar,Car,75,75.0
+3231,2026-05-15,14,Hauz Khas,Two-wheeler,79,39.5
+3232,2026-05-15,15,AIIMS,Two-wheeler,85,42.5
+3233,2026-05-15,16,Pitampura,Two-wheeler,58,29.0
+3234,2026-05-15,17,Vasant Kunj,Two-wheeler,37,18.5
+3235,2026-05-15,18,Kalkaji,Two-wheeler,8,4.0
+3236,2026-05-15,19,AIIMS,Car,126,126.0
+3237,2026-05-15,20,Shahdara,Two-wheeler,31,15.5
+3238,2026-05-15,21,Lajpat Nagar,Two-wheeler,48,24.0
+3239,2026-05-15,22,Karol Bagh,Two-wheeler,51,25.5
+3240,2026-05-15,23,Janakpuri,Two-wheeler,83,41.5
+3241,2026-05-16,0,Preet Vihar,Two-wheeler,60,30.0
+3242,2026-05-16,1,Mayur Vihar,Two-wheeler,122,61.0
+3243,2026-05-16,2,Greater Kailash,Car,66,66.0
+3244,2026-05-16,3,Model Town,Car,96,96.0
+3245,2026-05-16,4,Rajouri Garden,Two-wheeler,48,24.0
+3246,2026-05-16,5,Lajpat Nagar,Two-wheeler,29,14.5
+3247,2026-05-16,6,IGI Airport,Car,105,105.0
+3248,2026-05-16,7,Preet Vihar,Two-wheeler,80,40.0
+3249,2026-05-16,8,Saket,Two-wheeler,87,43.5
+3250,2026-05-16,9,Shahdara,Two-wheeler,77,38.5
+3251,2026-05-16,10,Rajouri Garden,Car,53,53.0
+3252,2026-05-16,11,Kalkaji,Two-wheeler,23,11.5
+3253,2026-05-16,12,Shahdara,Two-wheeler,77,38.5
+3254,2026-05-16,13,Mayur Vihar,Two-wheeler,50,25.0
+3255,2026-05-16,14,Connaught Place,Two-wheeler,17,8.5
+3256,2026-05-16,15,Civil Lines,Car,86,86.0
+3257,2026-05-16,16,Greater Kailash,Two-wheeler,16,8.0
+3258,2026-05-16,17,Mayur Vihar,Two-wheeler,49,24.5
+3259,2026-05-16,18,Greater Kailash,Two-wheeler,100,50.0
+3260,2026-05-16,19,Preet Vihar,Two-wheeler,80,40.0
+3261,2026-05-16,20,Noida Sector 18,Car,120,120.0
+3262,2026-05-16,21,Janakpuri,Two-wheeler,22,11.0
+3263,2026-05-16,22,Hauz Khas,Two-wheeler,11,5.5
+3264,2026-05-16,23,Dwarka,Car,100,100.0
+3265,2026-05-17,0,Hauz Khas,Two-wheeler,92,46.0
+3266,2026-05-17,1,Greater Kailash,Car,78,78.0
+3267,2026-05-17,2,AIIMS,Two-wheeler,63,31.5
+3268,2026-05-17,3,Noida Sector 18,Two-wheeler,108,54.0
+3269,2026-05-17,4,Dwarka,Two-wheeler,104,52.0
+3270,2026-05-17,5,Rohini,Car,101,101.0
+3271,2026-05-17,6,Shahdara,Two-wheeler,80,40.0
+3272,2026-05-17,7,Janakpuri,Car,83,83.0
+3273,2026-05-17,8,Model Town,Car,109,109.0
+3274,2026-05-17,9,Saket,Two-wheeler,87,43.5
+3275,2026-05-17,10,Civil Lines,Two-wheeler,86,43.0
+3276,2026-05-17,11,Model Town,Car,73,73.0
+3277,2026-05-17,12,Pitampura,Two-wheeler,58,29.0
+3278,2026-05-17,13,Dwarka,Car,99,99.0
+3279,2026-05-17,14,Greater Kailash,Car,58,58.0
+3280,2026-05-17,15,Saket,Two-wheeler,92,46.0
+3281,2026-05-17,16,Mayur Vihar,Two-wheeler,15,7.5
+3282,2026-05-17,17,Civil Lines,Two-wheeler,95,47.5
+3283,2026-05-17,18,Punjabi Bagh,Car,102,102.0
+3284,2026-05-17,19,Shahdara,Car,31,31.0
+3285,2026-05-17,20,Janakpuri,Two-wheeler,22,11.0
+3286,2026-05-17,21,Rohini,Two-wheeler,85,42.5
+3287,2026-05-17,22,Shahdara,Two-wheeler,78,39.0
+3288,2026-05-17,23,Mayur Vihar,Two-wheeler,29,14.5
+3289,2026-05-18,0,Chandni Chowk,Two-wheeler,48,24.0
+3290,2026-05-18,1,Nehru Place,Two-wheeler,37,18.5
+3291,2026-05-18,2,Kalkaji,Two-wheeler,8,4.0
+3292,2026-05-18,3,Chandni Chowk,Two-wheeler,58,29.0
+3293,2026-05-18,4,Lajpat Nagar,Two-wheeler,43,21.5
+3294,2026-05-18,5,Chandni Chowk,Two-wheeler,53,26.5
+3295,2026-05-18,6,Dwarka,Car,137,137.0
+3296,2026-05-18,7,Punjabi Bagh,Two-wheeler,68,34.0
+3297,2026-05-18,8,Rajouri Garden,Two-wheeler,83,41.5
+3298,2026-05-18,9,Hauz Khas,Two-wheeler,46,23.0
+3299,2026-05-18,10,Mayur Vihar,Two-wheeler,48,24.0
+3300,2026-05-18,11,Model Town,Two-wheeler,69,34.5
+3301,2026-05-18,12,Rohini,Car,73,73.0
+3302,2026-05-18,13,Kalkaji,Car,41,41.0
+3303,2026-05-18,14,Punjabi Bagh,Two-wheeler,46,23.0
+3304,2026-05-18,15,Civil Lines,Car,74,74.0
+3305,2026-05-18,16,Rohini,Car,85,85.0
+3306,2026-05-18,17,Dwarka,Car,75,75.0
+3307,2026-05-18,18,Okhla,Two-wheeler,86,43.0
+3308,2026-05-18,19,Punjabi Bagh,Two-wheeler,20,10.0
+3309,2026-05-18,20,Dwarka,Two-wheeler,104,52.0
+3310,2026-05-18,21,Model Town,Two-wheeler,96,48.0
+3311,2026-05-18,22,Janakpuri,Car,67,67.0
+3312,2026-05-18,23,AIIMS,Car,54,54.0
+3313,2026-05-19,0,Okhla,Car,80,80.0
+3314,2026-05-19,1,Kalkaji,Car,82,82.0
+3315,2026-05-19,2,Punjabi Bagh,Car,110,110.0
+3316,2026-05-19,3,Nehru Place,Two-wheeler,27,13.5
+3317,2026-05-19,4,Connaught Place,Two-wheeler,17,8.5
+3318,2026-05-19,5,Nehru Place,Two-wheeler,13,6.5
+3319,2026-05-19,6,Civil Lines,Car,91,91.0
+3320,2026-05-19,7,AIIMS,Two-wheeler,24,12.0
+3321,2026-05-19,8,Vasant Kunj,Two-wheeler,95,47.5
+3322,2026-05-19,9,Okhla,Two-wheeler,102,51.0
+3323,2026-05-19,10,Punjabi Bagh,Two-wheeler,30,15.0
+3324,2026-05-19,11,Mayur Vihar,Two-wheeler,85,42.5
+3325,2026-05-19,12,Chandni Chowk,Two-wheeler,58,29.0
+3326,2026-05-19,13,Shahdara,Two-wheeler,81,40.5
+3327,2026-05-19,14,Janakpuri,Car,73,73.0
+3328,2026-05-19,15,IGI Airport,Car,52,52.0
+3329,2026-05-19,16,Hauz Khas,Two-wheeler,26,13.0
+3330,2026-05-19,17,Kalkaji,Two-wheeler,82,41.0
+3331,2026-05-19,18,Rohini,Car,142,142.0
+3332,2026-05-19,19,IGI Airport,Car,68,68.0
+3333,2026-05-19,20,Greater Kailash,Car,74,74.0
+3334,2026-05-19,21,Hauz Khas,Two-wheeler,46,23.0
+3335,2026-05-19,22,Preet Vihar,Two-wheeler,43,21.5
+3336,2026-05-19,23,Okhla,Two-wheeler,62,31.0
+3337,2026-05-20,0,Saket,Two-wheeler,32,16.0
+3338,2026-05-20,1,Noida Sector 18,Car,47,47.0
+3339,2026-05-20,2,Civil Lines,Two-wheeler,27,13.5
+3340,2026-05-20,3,Mayur Vihar,Two-wheeler,29,14.5
+3341,2026-05-20,4,Greater Kailash,Two-wheeler,17,8.5
+3342,2026-05-20,5,Vasant Kunj,Car,73,73.0
+3343,2026-05-20,6,Preet Vihar,Car,100,100.0
+3344,2026-05-20,7,Saket,Two-wheeler,80,40.0
+3345,2026-05-20,8,Punjabi Bagh,Car,20,20.0
+3346,2026-05-20,9,Greater Kailash,Car,74,74.0
+3347,2026-05-20,10,Preet Vihar,Car,100,100.0
+3348,2026-05-20,11,Okhla,Two-wheeler,56,28.0
+3349,2026-05-20,12,Model Town,Two-wheeler,99,49.5
+3350,2026-05-20,13,IGI Airport,Two-wheeler,52,26.0
+3351,2026-05-20,14,Vasant Kunj,Two-wheeler,103,51.5
+3352,2026-05-20,15,Lajpat Nagar,Two-wheeler,62,31.0
+3353,2026-05-20,16,Preet Vihar,Car,68,68.0
+3354,2026-05-20,17,Vasant Kunj,Two-wheeler,48,24.0
+3355,2026-05-20,18,Greater Kailash,Car,62,62.0
+3356,2026-05-20,19,Dwarka,Car,79,79.0
+3357,2026-05-20,20,Vasant Kunj,Two-wheeler,87,43.5
+3358,2026-05-20,21,Civil Lines,Two-wheeler,25,12.5
+3359,2026-05-20,22,Chandni Chowk,Car,69,69.0
+3360,2026-05-20,23,AIIMS,Car,83,83.0
+3361,2026-05-21,0,Greater Kailash,Two-wheeler,20,10.0
+3362,2026-05-21,1,Shahdara,Two-wheeler,80,40.0
+3363,2026-05-21,2,Rohini,Car,121,121.0
+3364,2026-05-21,3,Janakpuri,Car,103,103.0
+3365,2026-05-21,4,Hauz Khas,Two-wheeler,74,37.0
+3366,2026-05-21,5,Kalkaji,Car,75,75.0
+3367,2026-05-21,6,Pitampura,Two-wheeler,41,20.5
+3368,2026-05-21,7,Chandni Chowk,Two-wheeler,31,15.5
+3369,2026-05-21,8,Chandni Chowk,Two-wheeler,31,15.5
+3370,2026-05-21,9,Lajpat Nagar,Two-wheeler,62,31.0
+3371,2026-05-21,10,Janakpuri,Two-wheeler,73,36.5
+3372,2026-05-21,11,Connaught Place,Two-wheeler,63,31.5
+3373,2026-05-21,12,AIIMS,Car,68,68.0
+3374,2026-05-21,13,Rajouri Garden,Two-wheeler,73,36.5
+3375,2026-05-21,14,Greater Kailash,Two-wheeler,48,24.0
+3376,2026-05-21,15,Civil Lines,Two-wheeler,47,23.5
+3377,2026-05-21,16,IGI Airport,Two-wheeler,34,17.0
+3378,2026-05-21,17,Dwarka,Two-wheeler,88,44.0
+3379,2026-05-21,18,IGI Airport,Two-wheeler,92,46.0
+3380,2026-05-21,19,Greater Kailash,Car,66,66.0
+3381,2026-05-21,20,IGI Airport,Two-wheeler,110,55.0
+3382,2026-05-21,21,Kalkaji,Two-wheeler,27,13.5
+3383,2026-05-21,22,Chandni Chowk,Two-wheeler,58,29.0
+3384,2026-05-21,23,Preet Vihar,Car,105,105.0
+3385,2026-05-22,0,Hauz Khas,Car,92,92.0
+3386,2026-05-22,1,Rohini,Two-wheeler,121,60.5
+3387,2026-05-22,2,Noida Sector 18,Car,104,104.0
+3388,2026-05-22,3,Model Town,Two-wheeler,83,41.5
+3389,2026-05-22,4,Preet Vihar,Two-wheeler,64,32.0
+3390,2026-05-22,5,Okhla,Two-wheeler,102,51.0
+3391,2026-05-22,6,Civil Lines,Car,95,95.0
+3392,2026-05-22,7,IGI Airport,Two-wheeler,66,33.0
+3393,2026-05-22,8,Janakpuri,Two-wheeler,73,36.5
+3394,2026-05-22,9,Janakpuri,Car,79,79.0
+3395,2026-05-22,10,Civil Lines,Two-wheeler,39,19.5
+3396,2026-05-22,11,Preet Vihar,Two-wheeler,80,40.0
+3397,2026-05-22,12,Civil Lines,Two-wheeler,46,23.0
+3398,2026-05-22,13,Karol Bagh,Two-wheeler,41,20.5
+3399,2026-05-22,14,Noida Sector 18,Car,29,29.0
+3400,2026-05-22,15,Preet Vihar,Two-wheeler,18,9.0
+3401,2026-05-22,16,Chandni Chowk,Two-wheeler,96,48.0
+3402,2026-05-22,17,AIIMS,Two-wheeler,81,40.5
+3403,2026-05-22,18,Janakpuri,Two-wheeler,83,41.5
+3404,2026-05-22,19,Dwarka,Two-wheeler,59,29.5
+3405,2026-05-22,20,Hauz Khas,Car,81,81.0
+3406,2026-05-22,21,Greater Kailash,Two-wheeler,47,23.5
+3407,2026-05-22,22,Shahdara,Car,102,102.0
+3408,2026-05-22,23,Okhla,Two-wheeler,48,24.0
+3409,2026-05-23,0,Nehru Place,Two-wheeler,50,25.0
+3410,2026-05-23,1,Chandni Chowk,Car,69,69.0
+3411,2026-05-23,2,IGI Airport,Two-wheeler,55,27.5
+3412,2026-05-23,3,AIIMS,Car,126,126.0
+3413,2026-05-23,4,Saket,Car,64,64.0
+3414,2026-05-23,5,Hauz Khas,Two-wheeler,17,8.5
+3415,2026-05-23,6,Lajpat Nagar,Two-wheeler,21,10.5
+3416,2026-05-23,7,Connaught Place,Two-wheeler,36,18.0
+3417,2026-05-23,8,Nehru Place,Two-wheeler,14,7.0
+3418,2026-05-23,9,Noida Sector 18,Car,137,137.0
+3419,2026-05-23,10,Punjabi Bagh,Two-wheeler,58,29.0
+3420,2026-05-23,11,Civil Lines,Two-wheeler,31,15.5
+3421,2026-05-23,12,Hauz Khas,Car,81,81.0
+3422,2026-05-23,13,Lajpat Nagar,Two-wheeler,20,10.0
+3423,2026-05-23,14,Model Town,Two-wheeler,40,20.0
+3424,2026-05-23,15,Vasant Kunj,Two-wheeler,95,47.5
+3425,2026-05-23,16,Shahdara,Two-wheeler,75,37.5
+3426,2026-05-23,17,Nehru Place,Two-wheeler,37,18.5
+3427,2026-05-23,18,Janakpuri,Car,74,74.0
+3428,2026-05-23,19,Connaught Place,Two-wheeler,86,43.0
+3429,2026-05-23,20,AIIMS,Car,54,54.0
+3430,2026-05-23,21,Janakpuri,Two-wheeler,79,39.5
+3431,2026-05-23,22,Lajpat Nagar,Two-wheeler,48,24.0
+3432,2026-05-23,23,Okhla,Two-wheeler,35,17.5
+3433,2026-05-24,0,Rajouri Garden,Two-wheeler,47,23.5
+3434,2026-05-24,1,Mayur Vihar,Two-wheeler,29,14.5
+3435,2026-05-24,2,Rohini,Car,73,73.0
+3436,2026-05-24,3,Connaught Place,Two-wheeler,58,29.0
+3437,2026-05-24,4,Rajouri Garden,Two-wheeler,32,16.0
+3438,2026-05-24,5,Shahdara,Two-wheeler,71,35.5
+3439,2026-05-24,6,Shahdara,Two-wheeler,70,35.0
+3440,2026-05-24,7,Noida Sector 18,Two-wheeler,63,31.5
+3441,2026-05-24,8,Janakpuri,Two-wheeler,78,39.0
+3442,2026-05-24,9,IGI Airport,Car,55,55.0
+3443,2026-05-24,10,Okhla,Two-wheeler,78,39.0
+3444,2026-05-24,11,Janakpuri,Car,100,100.0
+3445,2026-05-24,12,AIIMS,Two-wheeler,62,31.0
+3446,2026-05-24,13,Noida Sector 18,Car,165,165.0
+3447,2026-05-24,14,Karol Bagh,Car,75,75.0
+3448,2026-05-24,15,Okhla,Car,102,102.0
+3449,2026-05-24,16,IGI Airport,Car,34,34.0
+3450,2026-05-24,17,Rajouri Garden,Two-wheeler,83,41.5
+3451,2026-05-24,18,Rohini,Car,137,137.0
+3452,2026-05-24,19,Saket,Two-wheeler,87,43.5
+3453,2026-05-24,20,Rajouri Garden,Car,62,62.0
+3454,2026-05-24,21,Lajpat Nagar,Two-wheeler,13,6.5
+3455,2026-05-24,22,Pitampura,Two-wheeler,86,43.0
+3456,2026-05-24,23,Lajpat Nagar,Two-wheeler,90,45.0
+3457,2026-05-25,0,Civil Lines,Car,82,82.0
+3458,2026-05-25,1,Hauz Khas,Two-wheeler,27,13.5
+3459,2026-05-25,2,Rohini,Car,73,73.0
+3460,2026-05-25,3,Rohini,Car,133,133.0
+3461,2026-05-25,4,Rajouri Garden,Two-wheeler,22,11.0
+3462,2026-05-25,5,Preet Vihar,Car,64,64.0
+3463,2026-05-25,6,Hauz Khas,Car,92,92.0
+3464,2026-05-25,7,Chandni Chowk,Two-wheeler,71,35.5
+3465,2026-05-25,8,Model Town,Two-wheeler,84,42.0
+3466,2026-05-25,9,Karol Bagh,Car,71,71.0
+3467,2026-05-25,10,Connaught Place,Car,27,27.0
+3468,2026-05-25,11,Rohini,Car,142,142.0
+3469,2026-05-25,12,Rohini,Car,101,101.0
+3470,2026-05-25,13,Connaught Place,Two-wheeler,42,21.0
+3471,2026-05-25,14,IGI Airport,Two-wheeler,34,17.0
+3472,2026-05-25,15,Chandni Chowk,Car,96,96.0
+3473,2026-05-25,16,Karol Bagh,Two-wheeler,33,16.5
+3474,2026-05-25,17,Lajpat Nagar,Two-wheeler,29,14.5
+3475,2026-05-25,18,Chandni Chowk,Two-wheeler,96,48.0
+3476,2026-05-25,19,Model Town,Car,104,104.0
+3477,2026-05-25,20,Punjabi Bagh,Two-wheeler,89,44.5
+3478,2026-05-25,21,Mayur Vihar,Car,101,101.0
+3479,2026-05-25,22,Greater Kailash,Car,74,74.0
+3480,2026-05-25,23,Karol Bagh,Two-wheeler,17,8.5
+3481,2026-05-26,0,Model Town,Two-wheeler,52,26.0
+3482,2026-05-26,1,Rohini,Car,126,126.0
+3483,2026-05-26,2,Janakpuri,Two-wheeler,74,37.0
+3484,2026-05-26,3,IGI Airport,Two-wheeler,71,35.5
+3485,2026-05-26,4,Karol Bagh,Car,48,48.0
+3486,2026-05-26,5,Punjabi Bagh,Two-wheeler,50,25.0
+3487,2026-05-26,6,Civil Lines,Two-wheeler,74,37.0
+3488,2026-05-26,7,Model Town,Two-wheeler,73,36.5
+3489,2026-05-26,8,Model Town,Car,83,83.0
+3490,2026-05-26,9,AIIMS,Two-wheeler,85,42.5
+3491,2026-05-26,10,IGI Airport,Car,75,75.0
+3492,2026-05-26,11,Greater Kailash,Two-wheeler,58,29.0
+3493,2026-05-26,12,Lajpat Nagar,Two-wheeler,48,24.0
+3494,2026-05-26,13,Saket,Car,92,92.0
+3495,2026-05-26,14,Lajpat Nagar,Two-wheeler,13,6.5
+3496,2026-05-26,15,Noida Sector 18,Car,120,120.0
+3497,2026-05-26,16,IGI Airport,Two-wheeler,84,42.0
+3498,2026-05-26,17,Karol Bagh,Two-wheeler,35,17.5
+3499,2026-05-26,18,AIIMS,Two-wheeler,49,24.5
+3500,2026-05-26,19,AIIMS,Two-wheeler,27,13.5
+3501,2026-05-26,20,Punjabi Bagh,Two-wheeler,84,42.0
+3502,2026-05-26,21,Nehru Place,Two-wheeler,74,37.0
+3503,2026-05-26,22,Okhla,Car,118,118.0
+3504,2026-05-26,23,Mayur Vihar,Two-wheeler,48,24.0
+3505,2026-05-27,0,Rajouri Garden,Two-wheeler,32,16.0
+3506,2026-05-27,1,Okhla,Car,102,102.0
+3507,2026-05-27,2,Preet Vihar,Two-wheeler,43,21.5
+3508,2026-05-27,3,Greater Kailash,Car,100,100.0
+3509,2026-05-27,4,Punjabi Bagh,Two-wheeler,75,37.5
+3510,2026-05-27,5,Civil Lines,Two-wheeler,39,19.5
+3511,2026-05-27,6,Greater Kailash,Car,48,48.0
+3512,2026-05-27,7,Saket,Car,64,64.0
+3513,2026-05-27,8,Okhla,Car,97,97.0
+3514,2026-05-27,9,IGI Airport,Car,113,113.0
+3515,2026-05-27,10,Punjabi Bagh,Two-wheeler,13,6.5
+3516,2026-05-27,11,Vasant Kunj,Two-wheeler,48,24.0
+3517,2026-05-27,12,Mayur Vihar,Car,55,55.0
+3518,2026-05-27,13,Okhla,Car,109,109.0
+3519,2026-05-27,14,Greater Kailash,Two-wheeler,84,42.0
+3520,2026-05-27,15,Kalkaji,Car,105,105.0
+3521,2026-05-27,16,Saket,Car,106,106.0
+3522,2026-05-27,17,Kalkaji,Two-wheeler,47,23.5
+3523,2026-05-27,18,Nehru Place,Two-wheeler,27,13.5
+3524,2026-05-27,19,IGI Airport,Two-wheeler,54,27.0
+3525,2026-05-27,20,Nehru Place,Two-wheeler,50,25.0
+3526,2026-05-27,21,Saket,Car,71,71.0
+3527,2026-05-27,22,Dwarka,Two-wheeler,26,13.0
+3528,2026-05-27,23,Preet Vihar,Car,130,130.0
+3529,2026-05-28,0,Model Town,Car,109,109.0
+3530,2026-05-28,1,Preet Vihar,Car,77,77.0
+3531,2026-05-28,2,Dwarka,Car,100,100.0
+3532,2026-05-28,3,Kalkaji,Two-wheeler,48,24.0
+3533,2026-05-28,4,Lajpat Nagar,Two-wheeler,51,25.5
+3534,2026-05-28,5,IGI Airport,Two-wheeler,33,16.5
+3535,2026-05-28,6,Janakpuri,Two-wheeler,78,39.0
+3536,2026-05-28,7,Preet Vihar,Car,83,83.0
+3537,2026-05-28,8,Janakpuri,Car,102,102.0
+3538,2026-05-28,9,Punjabi Bagh,Car,74,74.0
+3539,2026-05-28,10,Rajouri Garden,Two-wheeler,47,23.5
+3540,2026-05-28,11,Vasant Kunj,Two-wheeler,66,33.0
+3541,2026-05-28,12,Civil Lines,Car,86,86.0
+3542,2026-05-28,13,Greater Kailash,Two-wheeler,11,5.5
+3543,2026-05-28,14,Mayur Vihar,Two-wheeler,50,25.0
+3544,2026-05-28,15,AIIMS,Two-wheeler,57,28.5
+3545,2026-05-28,16,Rajouri Garden,Car,53,53.0
+3546,2026-05-28,17,Karol Bagh,Two-wheeler,71,35.5
+3547,2026-05-28,18,Shahdara,Car,71,71.0
+3548,2026-05-28,19,Saket,Two-wheeler,80,40.0
+3549,2026-05-28,20,Mayur Vihar,Car,100,100.0
+3550,2026-05-28,21,Saket,Car,87,87.0
+3551,2026-05-28,22,Rohini,Two-wheeler,45,22.5
+3552,2026-05-28,23,Dwarka,Two-wheeler,137,68.5
+3553,2026-05-29,0,Hauz Khas,Two-wheeler,68,34.0
+3554,2026-05-29,1,Civil Lines,Two-wheeler,74,37.0
+3555,2026-05-29,2,Mayur Vihar,Two-wheeler,48,24.0
+3556,2026-05-29,3,Chandni Chowk,Car,81,81.0
+3557,2026-05-29,4,Nehru Place,Two-wheeler,8,4.0
+3558,2026-05-29,5,Noida Sector 18,Car,111,111.0
+3559,2026-05-29,6,Dwarka,Two-wheeler,68,34.0
+3560,2026-05-29,7,AIIMS,Two-wheeler,49,24.5
+3561,2026-05-29,8,Noida Sector 18,Two-wheeler,29,14.5
+3562,2026-05-29,9,Noida Sector 18,Car,120,120.0
+3563,2026-05-29,10,Greater Kailash,Two-wheeler,17,8.5
+3564,2026-05-29,11,Punjabi Bagh,Car,64,64.0
+3565,2026-05-29,12,Model Town,Car,96,96.0
+3566,2026-05-29,13,Rajouri Garden,Car,97,97.0
+3567,2026-05-29,14,Punjabi Bagh,Two-wheeler,75,37.5
+3568,2026-05-29,15,Civil Lines,Two-wheeler,95,47.5
+3569,2026-05-29,16,Pitampura,Two-wheeler,120,60.0
+3570,2026-05-29,17,Saket,Two-wheeler,64,32.0
+3571,2026-05-29,18,Preet Vihar,Two-wheeler,43,21.5
+3572,2026-05-29,19,Model Town,Two-wheeler,83,41.5
+3573,2026-05-29,20,Pitampura,Car,86,86.0
+3574,2026-05-29,21,Mayur Vihar,Two-wheeler,48,24.0
+3575,2026-05-29,22,Dwarka,Car,59,59.0
+3576,2026-05-29,23,Vasant Kunj,Car,66,66.0
+3577,2026-05-30,0,Civil Lines,Two-wheeler,31,15.5
+3578,2026-05-30,1,Rajouri Garden,Car,73,73.0
+3579,2026-05-30,2,Noida Sector 18,Two-wheeler,43,21.5
+3580,2026-05-30,3,Vasant Kunj,Two-wheeler,41,20.5
+3581,2026-05-30,4,Karol Bagh,Car,75,75.0
+3582,2026-05-30,5,Punjabi Bagh,Two-wheeler,13,6.5
+3583,2026-05-30,6,Hauz Khas,Car,131,131.0
+3584,2026-05-30,7,Punjabi Bagh,Two-wheeler,84,42.0
+3585,2026-05-30,8,Preet Vihar,Two-wheeler,58,29.0
+3586,2026-05-30,9,Karol Bagh,Car,69,69.0
+3587,2026-05-30,10,Janakpuri,Two-wheeler,90,45.0
+3588,2026-05-30,11,Saket,Two-wheeler,32,16.0
+3589,2026-05-30,12,Hauz Khas,Two-wheeler,58,29.0
+3590,2026-05-30,13,Noida Sector 18,Car,64,64.0
+3591,2026-05-30,14,Preet Vihar,Two-wheeler,30,15.0
+3592,2026-05-30,15,Mayur Vihar,Two-wheeler,48,24.0
+3593,2026-05-30,16,Mayur Vihar,Two-wheeler,48,24.0
+3594,2026-05-30,17,Connaught Place,Car,58,58.0
+3595,2026-05-30,18,Civil Lines,Car,82,82.0
+3596,2026-05-30,19,Chandni Chowk,Two-wheeler,45,22.5
+3597,2026-05-30,20,Okhla,Car,85,85.0
+3598,2026-05-30,21,Rajouri Garden,Two-wheeler,48,24.0
+3599,2026-05-30,22,Connaught Place,Car,62,62.0
+3600,2026-05-30,23,Civil Lines,Two-wheeler,46,23.0
+3601,2026-05-31,0,IGI Airport,Two-wheeler,83,41.5
+3602,2026-05-31,1,Kalkaji,Car,88,88.0
+3603,2026-05-31,2,Connaught Place,Car,102,102.0
+3604,2026-05-31,3,Lajpat Nagar,Two-wheeler,48,24.0
+3605,2026-05-31,4,Hauz Khas,Two-wheeler,21,10.5
+3606,2026-05-31,5,Model Town,Car,109,109.0
+3607,2026-05-31,6,IGI Airport,Two-wheeler,37,18.5
+3608,2026-05-31,7,Lajpat Nagar,Car,90,90.0
+3609,2026-05-31,8,Kalkaji,Two-wheeler,41,20.5
+3610,2026-05-31,9,Mayur Vihar,Two-wheeler,29,14.5
+3611,2026-05-31,10,Rohini,Two-wheeler,69,34.5
+3612,2026-05-31,11,Dwarka,Car,122,122.0
+3613,2026-05-31,12,Nehru Place,Two-wheeler,84,42.0
+3614,2026-05-31,13,Rajouri Garden,Car,97,97.0
+3615,2026-05-31,14,Janakpuri,Car,79,79.0
+3616,2026-05-31,15,Janakpuri,Two-wheeler,26,13.0
+3617,2026-05-31,16,Greater Kailash,Car,142,142.0
+3618,2026-05-31,17,IGI Airport,Two-wheeler,84,42.0
+3619,2026-05-31,18,Chandni Chowk,Car,45,45.0
+3620,2026-05-31,19,Greater Kailash,Car,100,100.0
+3621,2026-05-31,20,Punjabi Bagh,Car,84,84.0
+3622,2026-05-31,21,AIIMS,Two-wheeler,48,24.0
+3623,2026-05-31,22,Chandni Chowk,Two-wheeler,81,40.5
+3624,2026-05-31,23,AIIMS,Two-wheeler,83,41.5
+3625,2026-06-01,0,Chandni Chowk,Two-wheeler,53,26.5
+3626,2026-06-01,1,Preet Vihar,Two-wheeler,55,27.5
+3627,2026-06-01,2,Okhla,Car,97,97.0
+3628,2026-06-01,3,Preet Vihar,Two-wheeler,80,40.0
+3629,2026-06-01,4,AIIMS,Two-wheeler,36,18.0
+3630,2026-06-01,5,Saket,Car,92,92.0
+3631,2026-06-01,6,Hauz Khas,Two-wheeler,27,13.5
+3632,2026-06-01,7,Pitampura,Two-wheeler,110,55.0
+3633,2026-06-01,8,AIIMS,Two-wheeler,81,40.5
+3634,2026-06-01,9,Rajouri Garden,Two-wheeler,48,24.0
+3635,2026-06-01,10,Nehru Place,Two-wheeler,104,52.0
+3636,2026-06-01,11,Karol Bagh,Two-wheeler,55,27.5
+3637,2026-06-01,12,Rajouri Garden,Two-wheeler,22,11.0
+3638,2026-06-01,13,Model Town,Two-wheeler,109,54.5
+3639,2026-06-01,14,IGI Airport,Car,100,100.0
+3640,2026-06-01,15,Mayur Vihar,Two-wheeler,48,24.0
+3641,2026-06-01,16,AIIMS,Car,54,54.0
+3642,2026-06-01,17,Rajouri Garden,Car,62,62.0
+3643,2026-06-01,18,Connaught Place,Two-wheeler,17,8.5
+3644,2026-06-01,19,Preet Vihar,Two-wheeler,58,29.0
+3645,2026-06-01,20,Chandni Chowk,Two-wheeler,83,41.5
+3646,2026-06-01,21,Model Town,Two-wheeler,64,32.0
+3647,2026-06-01,22,Okhla,Car,86,86.0
+3648,2026-06-01,23,AIIMS,Two-wheeler,57,28.5
+3649,2026-06-02,0,AIIMS,Two-wheeler,126,63.0
+3650,2026-06-02,1,Nehru Place,Two-wheeler,8,4.0
+3651,2026-06-02,2,IGI Airport,Two-wheeler,64,32.0
+3652,2026-06-02,3,Model Town,Two-wheeler,83,41.5
+3653,2026-06-02,4,Lajpat Nagar,Two-wheeler,36,18.0
+3654,2026-06-02,5,Greater Kailash,Car,95,95.0
+3655,2026-06-02,6,Lajpat Nagar,Two-wheeler,13,6.5
+3656,2026-06-02,7,Shahdara,Two-wheeler,102,51.0
+3657,2026-06-02,8,Lajpat Nagar,Car,75,75.0
+3658,2026-06-02,9,Pitampura,Car,94,94.0
+3659,2026-06-02,10,Punjabi Bagh,Car,77,77.0
+3660,2026-06-02,11,Chandni Chowk,Two-wheeler,48,24.0
+3661,2026-06-02,12,Shahdara,Two-wheeler,92,46.0
+3662,2026-06-02,13,Civil Lines,Car,86,86.0
+3663,2026-06-02,14,Noida Sector 18,Car,79,79.0
+3664,2026-06-02,15,Greater Kailash,Two-wheeler,18,9.0
+3665,2026-06-02,16,Greater Kailash,Car,142,142.0
+3666,2026-06-02,17,Karol Bagh,Two-wheeler,41,20.5
+3667,2026-06-02,18,Noida Sector 18,Two-wheeler,29,14.5
+3668,2026-06-02,19,Okhla,Two-wheeler,78,39.0
+3669,2026-06-02,20,Pitampura,Car,56,56.0
+3670,2026-06-02,21,Karol Bagh,Car,71,71.0
+3671,2026-06-02,22,Pitampura,Two-wheeler,58,29.0
+3672,2026-06-02,23,Lajpat Nagar,Car,70,70.0
+3673,2026-06-03,0,Rohini,Car,137,137.0
+3674,2026-06-03,1,Chandni Chowk,Car,72,72.0
+3675,2026-06-03,2,Karol Bagh,Two-wheeler,35,17.5
+3676,2026-06-03,3,Punjabi Bagh,Two-wheeler,86,43.0
+3677,2026-06-03,4,Hauz Khas,Two-wheeler,11,5.5
+3678,2026-06-03,5,Kalkaji,Two-wheeler,8,4.0
+3679,2026-06-03,6,Karol Bagh,Two-wheeler,50,25.0
+3680,2026-06-03,7,Mayur Vihar,Car,101,101.0
+3681,2026-06-03,8,Noida Sector 18,Two-wheeler,137,68.5
+3682,2026-06-03,9,AIIMS,Two-wheeler,23,11.5
+3683,2026-06-03,10,Connaught Place,Two-wheeler,48,24.0
+3684,2026-06-03,11,Karol Bagh,Two-wheeler,78,39.0
+3685,2026-06-03,12,IGI Airport,Car,99,99.0
+3686,2026-06-03,13,Janakpuri,Two-wheeler,120,60.0
+3687,2026-06-03,14,Civil Lines,Two-wheeler,79,39.5
+3688,2026-06-03,15,Saket,Two-wheeler,87,43.5
+3689,2026-06-03,16,Rajouri Garden,Two-wheeler,22,11.0
+3690,2026-06-03,17,Lajpat Nagar,Two-wheeler,37,18.5
+3691,2026-06-03,18,Preet Vihar,Two-wheeler,83,41.5
+3692,2026-06-03,19,Kalkaji,Two-wheeler,11,5.5
+3693,2026-06-03,20,Nehru Place,Two-wheeler,89,44.5
+3694,2026-06-03,21,Janakpuri,Two-wheeler,37,18.5
+3695,2026-06-03,22,Rajouri Garden,Two-wheeler,78,39.0
+3696,2026-06-03,23,Noida Sector 18,Two-wheeler,29,14.5
+3697,2026-06-04,0,IGI Airport,Two-wheeler,111,55.5
+3698,2026-06-04,1,Shahdara,Two-wheeler,60,30.0
+3699,2026-06-04,2,Mayur Vihar,Two-wheeler,48,24.0
+3700,2026-06-04,3,Civil Lines,Two-wheeler,74,37.0
+3701,2026-06-04,4,Vasant Kunj,Two-wheeler,75,37.5
+3702,2026-06-04,5,IGI Airport,Car,113,113.0
+3703,2026-06-04,6,Dwarka,Car,105,105.0
+3704,2026-06-04,7,IGI Airport,Two-wheeler,68,34.0
+3705,2026-06-04,8,Noida Sector 18,Two-wheeler,64,32.0
+3706,2026-06-04,9,Connaught Place,Two-wheeler,42,21.0
+3707,2026-06-04,10,Saket,Two-wheeler,145,72.5
+3708,2026-06-04,11,Rohini,Two-wheeler,133,66.5
+3709,2026-06-04,12,Hauz Khas,Two-wheeler,26,13.0
+3710,2026-06-04,13,Saket,Two-wheeler,24,12.0
+3711,2026-06-04,14,Punjabi Bagh,Two-wheeler,40,20.0
+3712,2026-06-04,15,Pitampura,Car,118,118.0
+3713,2026-06-04,16,Pitampura,Car,45,45.0
+3714,2026-06-04,17,Rohini,Two-wheeler,91,45.5
+3715,2026-06-04,18,Connaught Place,Two-wheeler,36,18.0
+3716,2026-06-04,19,Pitampura,Two-wheeler,110,55.0
+3717,2026-06-04,20,Karol Bagh,Two-wheeler,69,34.5
+3718,2026-06-04,21,Model Town,Car,104,104.0
+3719,2026-06-04,22,Model Town,Two-wheeler,35,17.5
+3720,2026-06-04,23,Janakpuri,Car,67,67.0
+3721,2026-06-05,0,Nehru Place,Two-wheeler,27,13.5
+3722,2026-06-05,1,IGI Airport,Car,113,113.0
+3723,2026-06-05,2,IGI Airport,Two-wheeler,85,42.5
+3724,2026-06-05,3,Janakpuri,Car,83,83.0
+3725,2026-06-05,4,Hauz Khas,Two-wheeler,27,13.5
+3726,2026-06-05,5,Vasant Kunj,Two-wheeler,68,34.0
+3727,2026-06-05,6,Dwarka,Two-wheeler,68,34.0
+3728,2026-06-05,7,Lajpat Nagar,Car,14,14.0
+3729,2026-06-05,8,Hauz Khas,Two-wheeler,49,24.5
+3730,2026-06-05,9,Connaught Place,Car,42,42.0
+3731,2026-06-05,10,Noida Sector 18,Two-wheeler,87,43.5
+3732,2026-06-05,11,IGI Airport,Two-wheeler,66,33.0
+3733,2026-06-05,12,AIIMS,Two-wheeler,13,6.5
+3734,2026-06-05,13,Nehru Place,Car,84,84.0
+3735,2026-06-05,14,Karol Bagh,Car,78,78.0
+3736,2026-06-05,15,Saket,Two-wheeler,88,44.0
+3737,2026-06-05,16,Chandni Chowk,Two-wheeler,65,32.5
+3738,2026-06-05,17,Pitampura,Two-wheeler,47,23.5
+3739,2026-06-05,18,Noida Sector 18,Two-wheeler,79,39.5
+3740,2026-06-05,19,Dwarka,Two-wheeler,88,44.0
+3741,2026-06-05,20,Greater Kailash,Car,84,84.0
+3742,2026-06-05,21,Janakpuri,Car,93,93.0
+3743,2026-06-05,22,Noida Sector 18,Two-wheeler,35,17.5
+3744,2026-06-05,23,Pitampura,Two-wheeler,85,42.5
+3745,2026-06-06,0,Model Town,Car,110,110.0
+3746,2026-06-06,1,Dwarka,Car,127,127.0
+3747,2026-06-06,2,IGI Airport,Two-wheeler,84,42.0
+3748,2026-06-06,3,Hauz Khas,Two-wheeler,27,13.5
+3749,2026-06-06,4,Rohini,Car,88,88.0
+3750,2026-06-06,5,AIIMS,Two-wheeler,57,28.5
+3751,2026-06-06,6,Chandni Chowk,Two-wheeler,58,29.0
+3752,2026-06-06,7,Nehru Place,Two-wheeler,10,5.0
+3753,2026-06-06,8,Vasant Kunj,Two-wheeler,103,51.5
+3754,2026-06-06,9,Model Town,Two-wheeler,96,48.0
+3755,2026-06-06,10,Rajouri Garden,Car,108,108.0
+3756,2026-06-06,11,Chandni Chowk,Two-wheeler,58,29.0
+3757,2026-06-06,12,Model Town,Two-wheeler,35,17.5
+3758,2026-06-06,13,Noida Sector 18,Car,165,165.0
+3759,2026-06-06,14,Preet Vihar,Two-wheeler,48,24.0
+3760,2026-06-06,15,Karol Bagh,Car,62,62.0
+3761,2026-06-06,16,Hauz Khas,Two-wheeler,58,29.0
+3762,2026-06-06,17,Civil Lines,Car,74,74.0
+3763,2026-06-06,18,Okhla,Two-wheeler,97,48.5
+3764,2026-06-06,19,AIIMS,Two-wheeler,70,35.0
+3765,2026-06-06,20,Preet Vihar,Two-wheeler,80,40.0
+3766,2026-06-06,21,Okhla,Car,103,103.0
+3767,2026-06-06,22,Chandni Chowk,Car,96,96.0
+3768,2026-06-06,23,Chandni Chowk,Two-wheeler,31,15.5
+3769,2026-06-07,0,AIIMS,Two-wheeler,23,11.5
+3770,2026-06-07,1,Mayur Vihar,Car,48,48.0
+3771,2026-06-07,2,Chandni Chowk,Two-wheeler,45,22.5
+3772,2026-06-07,3,Punjabi Bagh,Two-wheeler,77,38.5
+3773,2026-06-07,4,Chandni Chowk,Two-wheeler,64,32.0
+3774,2026-06-07,5,Rajouri Garden,Car,88,88.0
+3775,2026-06-07,6,Preet Vihar,Car,64,64.0
+3776,2026-06-07,7,Punjabi Bagh,Two-wheeler,13,6.5
+3777,2026-06-07,8,Punjabi Bagh,Two-wheeler,110,55.0
+3778,2026-06-07,9,Pitampura,Car,100,100.0
+3779,2026-06-07,10,Nehru Place,Car,37,37.0
+3780,2026-06-07,11,Janakpuri,Two-wheeler,26,13.0
+3781,2026-06-07,12,Saket,Two-wheeler,24,12.0
+3782,2026-06-07,13,Nehru Place,Two-wheeler,49,24.5
+3783,2026-06-07,14,Chandni Chowk,Car,56,56.0
+3784,2026-06-07,15,Connaught Place,Two-wheeler,46,23.0
+3785,2026-06-07,16,Karol Bagh,Two-wheeler,78,39.0
+3786,2026-06-07,17,Nehru Place,Car,90,90.0
+3787,2026-06-07,18,IGI Airport,Car,105,105.0
+3788,2026-06-07,19,Kalkaji,Two-wheeler,27,13.5
+3789,2026-06-07,20,Connaught Place,Two-wheeler,13,6.5
+3790,2026-06-07,21,Shahdara,Two-wheeler,33,16.5
+3791,2026-06-07,22,Dwarka,Car,100,100.0
+3792,2026-06-07,23,Model Town,Car,110,110.0
+3793,2026-06-08,0,Lajpat Nagar,Two-wheeler,36,18.0
+3794,2026-06-08,1,Noida Sector 18,Two-wheeler,120,60.0
+3795,2026-06-08,2,Okhla,Two-wheeler,13,6.5
+3796,2026-06-08,3,Nehru Place,Two-wheeler,13,6.5
+3797,2026-06-08,4,Chandni Chowk,Car,69,69.0
+3798,2026-06-08,5,Connaught Place,Two-wheeler,71,35.5
+3799,2026-06-08,6,Chandni Chowk,Car,58,58.0
+3800,2026-06-08,7,Hauz Khas,Car,58,58.0
+3801,2026-06-08,8,Punjabi Bagh,Car,77,77.0
+3802,2026-06-08,9,Nehru Place,Two-wheeler,10,5.0
+3803,2026-06-08,10,Hauz Khas,Two-wheeler,57,28.5
+3804,2026-06-08,11,Pitampura,Two-wheeler,75,37.5
+3805,2026-06-08,12,Punjabi Bagh,Two-wheeler,84,42.0
+3806,2026-06-08,13,Noida Sector 18,Two-wheeler,37,18.5
+3807,2026-06-08,14,Connaught Place,Car,71,71.0
+3808,2026-06-08,15,Lajpat Nagar,Car,21,21.0
+3809,2026-06-08,16,Punjabi Bagh,Two-wheeler,50,25.0
+3810,2026-06-08,17,Shahdara,Two-wheeler,31,15.5
+3811,2026-06-08,18,Janakpuri,Two-wheeler,67,33.5
+3812,2026-06-08,19,Karol Bagh,Two-wheeler,48,24.0
+3813,2026-06-08,20,Greater Kailash,Two-wheeler,62,31.0
+3814,2026-06-08,21,Greater Kailash,Two-wheeler,41,20.5
+3815,2026-06-08,22,Okhla,Two-wheeler,62,31.0
+3816,2026-06-08,23,Janakpuri,Car,63,63.0
+3817,2026-06-09,0,Model Town,Car,110,110.0
+3818,2026-06-09,1,Kalkaji,Two-wheeler,82,41.0
+3819,2026-06-09,2,AIIMS,Car,54,54.0
+3820,2026-06-09,3,Noida Sector 18,Two-wheeler,60,30.0
+3821,2026-06-09,4,Kalkaji,Car,93,93.0
+3822,2026-06-09,5,Janakpuri,Car,53,53.0
+3823,2026-06-09,6,Okhla,Car,56,56.0
+3824,2026-06-09,7,Karol Bagh,Car,35,35.0
+3825,2026-06-09,8,Janakpuri,Two-wheeler,67,33.5
+3826,2026-06-09,9,Civil Lines,Two-wheeler,86,43.0
+3827,2026-06-09,10,Chandni Chowk,Two-wheeler,17,8.5
+3828,2026-06-09,11,Shahdara,Two-wheeler,70,35.0
+3829,2026-06-09,12,Mayur Vihar,Two-wheeler,50,25.0
+3830,2026-06-09,13,AIIMS,Two-wheeler,37,18.5
+3831,2026-06-09,14,Saket,Two-wheeler,18,9.0
+3832,2026-06-09,15,Rajouri Garden,Car,88,88.0
+3833,2026-06-09,16,Mayur Vihar,Two-wheeler,122,61.0
+3834,2026-06-09,17,Nehru Place,Car,58,58.0
+3835,2026-06-09,18,Rajouri Garden,Car,51,51.0
+3836,2026-06-09,19,Nehru Place,Two-wheeler,147,73.5
+3837,2026-06-09,20,Kalkaji,Two-wheeler,47,23.5
+3838,2026-06-09,21,Janakpuri,Two-wheeler,100,50.0
+3839,2026-06-09,22,Saket,Two-wheeler,14,7.0
+3840,2026-06-09,23,IGI Airport,Two-wheeler,55,27.5
+3841,2026-06-10,0,Shahdara,Two-wheeler,78,39.0
+3842,2026-06-10,1,Greater Kailash,Two-wheeler,41,20.5
+3843,2026-06-10,2,Vasant Kunj,Two-wheeler,84,42.0
+3844,2026-06-10,3,Preet Vihar,Car,105,105.0
+3845,2026-06-10,4,Nehru Place,Car,74,74.0
+3846,2026-06-10,5,Saket,Two-wheeler,14,7.0
+3847,2026-06-10,6,Lajpat Nagar,Two-wheeler,13,6.5
+3848,2026-06-10,7,Shahdara,Two-wheeler,71,35.5
+3849,2026-06-10,8,IGI Airport,Car,83,83.0
+3850,2026-06-10,9,Kalkaji,Two-wheeler,62,31.0
+3851,2026-06-10,10,Rajouri Garden,Two-wheeler,70,35.0
+3852,2026-06-10,11,Model Town,Two-wheeler,83,41.5
+3853,2026-06-10,12,Chandni Chowk,Car,101,101.0
+3854,2026-06-10,13,Kalkaji,Two-wheeler,104,52.0
+3855,2026-06-10,14,Lajpat Nagar,Two-wheeler,68,34.0
+3856,2026-06-10,15,Connaught Place,Two-wheeler,48,24.0
+3857,2026-06-10,16,Greater Kailash,Two-wheeler,58,29.0
+3858,2026-06-10,17,Saket,Two-wheeler,106,53.0
+3859,2026-06-10,18,Noida Sector 18,Two-wheeler,47,23.5
+3860,2026-06-10,19,AIIMS,Two-wheeler,23,11.5
+3861,2026-06-10,20,Pitampura,Two-wheeler,94,47.0
+3862,2026-06-10,21,Okhla,Car,115,115.0
+3863,2026-06-10,22,Hauz Khas,Two-wheeler,26,13.0
+3864,2026-06-10,23,Lajpat Nagar,Car,43,43.0
+3865,2026-06-11,0,Mayur Vihar,Two-wheeler,15,7.5
+3866,2026-06-11,1,Model Town,Two-wheeler,52,26.0
+3867,2026-06-11,2,Kalkaji,Two-wheeler,152,76.0
+3868,2026-06-11,3,Pitampura,Two-wheeler,92,46.0
+3869,2026-06-11,4,Civil Lines,Car,27,27.0
+3870,2026-06-11,5,Pitampura,Two-wheeler,104,52.0
+3871,2026-06-11,6,Shahdara,Car,127,127.0
+3872,2026-06-11,7,Greater Kailash,Two-wheeler,47,23.5
+3873,2026-06-11,8,Okhla,Two-wheeler,80,40.0
+3874,2026-06-11,9,Shahdara,Car,70,70.0
+3875,2026-06-11,10,Lajpat Nagar,Car,78,78.0
+3876,2026-06-11,11,Rohini,Car,121,121.0
+3877,2026-06-11,12,Pitampura,Car,85,85.0
+3878,2026-06-11,13,Karol Bagh,Two-wheeler,30,15.0
+3879,2026-06-11,14,AIIMS,Two-wheeler,48,24.0
+3880,2026-06-11,15,Civil Lines,Two-wheeler,17,8.5
+3881,2026-06-11,16,Janakpuri,Two-wheeler,73,36.5
+3882,2026-06-11,17,AIIMS,Two-wheeler,27,13.5
+3883,2026-06-11,18,Rajouri Garden,Two-wheeler,80,40.0
+3884,2026-06-11,19,Mayur Vihar,Two-wheeler,48,24.0
+3885,2026-06-11,20,Dwarka,Two-wheeler,33,16.5
+3886,2026-06-11,21,Kalkaji,Two-wheeler,41,20.5
+3887,2026-06-11,22,Pitampura,Car,56,56.0
+3888,2026-06-11,23,Okhla,Two-wheeler,62,31.0
+3889,2026-06-12,0,AIIMS,Two-wheeler,11,5.5
+3890,2026-06-12,1,Vasant Kunj,Two-wheeler,34,17.0
+3891,2026-06-12,2,Connaught Place,Two-wheeler,47,23.5
+3892,2026-06-12,3,Kalkaji,Car,152,152.0
+3893,2026-06-12,4,Punjabi Bagh,Car,102,102.0
+3894,2026-06-12,5,Preet Vihar,Two-wheeler,48,24.0
+3895,2026-06-12,6,Model Town,Two-wheeler,99,49.5
+3896,2026-06-12,7,Mayur Vihar,Two-wheeler,48,24.0
+3897,2026-06-12,8,Preet Vihar,Two-wheeler,37,18.5
+3898,2026-06-12,9,Noida Sector 18,Car,137,137.0
+3899,2026-06-12,10,Hauz Khas,Two-wheeler,68,34.0
+3900,2026-06-12,11,Nehru Place,Car,90,90.0
+3901,2026-06-12,12,Okhla,Two-wheeler,115,57.5
+3902,2026-06-12,13,Civil Lines,Car,74,74.0
+3903,2026-06-12,14,Greater Kailash,Two-wheeler,78,39.0
+3904,2026-06-12,15,Vasant Kunj,Two-wheeler,50,25.0
+3905,2026-06-12,16,Pitampura,Car,106,106.0
+3906,2026-06-12,17,Vasant Kunj,Two-wheeler,50,25.0
+3907,2026-06-12,18,Greater Kailash,Two-wheeler,58,29.0
+3908,2026-06-12,19,Shahdara,Car,107,107.0
+3909,2026-06-12,20,Punjabi Bagh,Two-wheeler,84,42.0
+3910,2026-06-12,21,Greater Kailash,Car,83,83.0
+3911,2026-06-12,22,Model Town,Two-wheeler,69,34.5
+3912,2026-06-12,23,Civil Lines,Two-wheeler,23,11.5
+3913,2026-06-13,0,Dwarka,Two-wheeler,88,44.0
+3914,2026-06-13,1,Vasant Kunj,Two-wheeler,73,36.5
+3915,2026-06-13,2,Lajpat Nagar,Two-wheeler,37,18.5
+3916,2026-06-13,3,AIIMS,Two-wheeler,54,27.0
+3917,2026-06-13,4,Saket,Two-wheeler,14,7.0
+3918,2026-06-13,5,AIIMS,Two-wheeler,37,18.5
+3919,2026-06-13,6,Preet Vihar,Car,58,58.0
+3920,2026-06-13,7,Saket,Car,80,80.0
+3921,2026-06-13,8,Civil Lines,Two-wheeler,17,8.5
+3922,2026-06-13,9,Shahdara,Two-wheeler,31,15.5
+3923,2026-06-13,10,Janakpuri,Two-wheeler,73,36.5
+3924,2026-06-13,11,Rohini,Two-wheeler,121,60.5
+3925,2026-06-13,12,Connaught Place,Car,62,62.0
+3926,2026-06-13,13,Saket,Two-wheeler,24,12.0
+3927,2026-06-13,14,Pitampura,Car,56,56.0
+3928,2026-06-13,15,Vasant Kunj,Two-wheeler,81,40.5
+3929,2026-06-13,16,Janakpuri,Two-wheeler,37,18.5
+3930,2026-06-13,17,Vasant Kunj,Car,110,110.0
+3931,2026-06-13,18,Nehru Place,Car,97,97.0
+3932,2026-06-13,19,Nehru Place,Two-wheeler,50,25.0
+3933,2026-06-13,20,Noida Sector 18,Two-wheeler,63,31.5
+3934,2026-06-13,21,Kalkaji,Two-wheeler,11,5.5
+3935,2026-06-13,22,Janakpuri,Car,63,63.0
+3936,2026-06-13,23,Saket,Car,66,66.0
+3937,2026-06-14,0,Mayur Vihar,Car,122,122.0
+3938,2026-06-14,1,Connaught Place,Car,63,63.0
+3939,2026-06-14,2,Kalkaji,Two-wheeler,8,4.0
+3940,2026-06-14,3,Punjabi Bagh,Two-wheeler,86,43.0
+3941,2026-06-14,4,Okhla,Car,85,85.0
+3942,2026-06-14,5,Pitampura,Car,86,86.0
+3943,2026-06-14,6,Saket,Car,106,106.0
+3944,2026-06-14,7,Punjabi Bagh,Two-wheeler,74,37.0
+3945,2026-06-14,8,AIIMS,Two-wheeler,36,18.0
+3946,2026-06-14,9,Karol Bagh,Car,50,50.0
+3947,2026-06-14,10,Preet Vihar,Car,60,60.0
+3948,2026-06-14,11,Saket,Two-wheeler,106,53.0
+3949,2026-06-14,12,Pitampura,Car,84,84.0
+3950,2026-06-14,13,Janakpuri,Two-wheeler,73,36.5
+3951,2026-06-14,14,Kalkaji,Two-wheeler,71,35.5
+3952,2026-06-14,15,Connaught Place,Two-wheeler,46,23.0
+3953,2026-06-14,16,Nehru Place,Two-wheeler,71,35.5
+3954,2026-06-14,17,Model Town,Car,99,99.0
+3955,2026-06-14,18,Noida Sector 18,Two-wheeler,110,55.0
+3956,2026-06-14,19,Shahdara,Car,50,50.0
+3957,2026-06-14,20,Janakpuri,Car,53,53.0
+3958,2026-06-14,21,Rohini,Car,165,165.0
+3959,2026-06-14,22,Rohini,Car,145,145.0
+3960,2026-06-14,23,Greater Kailash,Two-wheeler,74,37.0
+3961,2026-06-15,0,Pitampura,Car,120,120.0
+3962,2026-06-15,1,Noida Sector 18,Car,110,110.0
+3963,2026-06-15,2,Chandni Chowk,Two-wheeler,65,32.5
+3964,2026-06-15,3,Punjabi Bagh,Two-wheeler,58,29.0
+3965,2026-06-15,4,Model Town,Car,104,104.0
+3966,2026-06-15,5,Rohini,Two-wheeler,73,36.5
+3967,2026-06-15,6,Nehru Place,Car,13,13.0
+3968,2026-06-15,7,Chandni Chowk,Two-wheeler,17,8.5
+3969,2026-06-15,8,Greater Kailash,Two-wheeler,18,9.0
+3970,2026-06-15,9,Lajpat Nagar,Two-wheeler,13,6.5
+3971,2026-06-15,10,Janakpuri,Two-wheeler,73,36.5
+3972,2026-06-15,11,Nehru Place,Car,75,75.0
+3973,2026-06-15,12,Noida Sector 18,Two-wheeler,87,43.5
+3974,2026-06-15,13,Vasant Kunj,Two-wheeler,37,18.5
+3975,2026-06-15,14,Pitampura,Car,85,85.0
+3976,2026-06-15,15,Rajouri Garden,Two-wheeler,51,25.5
+3977,2026-06-15,16,Mayur Vihar,Two-wheeler,85,42.5
+3978,2026-06-15,17,Saket,Two-wheeler,71,35.5
+3979,2026-06-15,18,Chandni Chowk,Two-wheeler,31,15.5
+3980,2026-06-15,19,Preet Vihar,Car,95,95.0
+3981,2026-06-15,20,Greater Kailash,Car,58,58.0
+3982,2026-06-15,21,Civil Lines,Two-wheeler,27,13.5
+3983,2026-06-15,22,Janakpuri,Two-wheeler,73,36.5
+3984,2026-06-15,23,Civil Lines,Two-wheeler,79,39.5
+3985,2026-06-16,0,Noida Sector 18,Car,43,43.0
+3986,2026-06-16,1,Pitampura,Two-wheeler,30,15.0
+3987,2026-06-16,2,Vasant Kunj,Car,73,73.0
+3988,2026-06-16,3,Chandni Chowk,Two-wheeler,53,26.5
+3989,2026-06-16,4,Janakpuri,Two-wheeler,79,39.5
+3990,2026-06-16,5,Saket,Car,88,88.0
+3991,2026-06-16,6,Model Town,Car,51,51.0
+3992,2026-06-16,7,Janakpuri,Car,93,93.0
+3993,2026-06-16,8,Mayur Vihar,Car,101,101.0
+3994,2026-06-16,9,Dwarka,Two-wheeler,33,16.5
+3995,2026-06-16,10,Vasant Kunj,Car,103,103.0
+3996,2026-06-16,11,Rajouri Garden,Two-wheeler,48,24.0
+3997,2026-06-16,12,Rohini,Two-wheeler,88,44.0
+3998,2026-06-16,13,Preet Vihar,Two-wheeler,48,24.0
+3999,2026-06-16,14,Karol Bagh,Two-wheeler,57,28.5
+4000,2026-06-16,15,IGI Airport,Two-wheeler,92,46.0

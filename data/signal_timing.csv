@@ -1,0 +1,21 @@
+phase_id,approach,movement,green_time,yellow_time,cycle_length,red_time
+1,AIIMS,Straight,29,5,120,86
+2,Chandni Chowk,Straight,49,5,120,66
+3,Civil Lines,Straight,25,5,120,90
+4,Connaught Place,Straight,53,5,120,62
+5,Dwarka,Straight,28,5,120,87
+6,Greater Kailash,Straight,37,5,120,78
+7,Hauz Khas,Straight,53,5,120,62
+8,IGI Airport,Straight,36,5,120,79
+9,Janakpuri,Straight,39,5,120,76
+10,Kalkaji,Straight,55,5,120,60
+11,Karol Bagh,Straight,31,5,120,84
+12,Lajpat Nagar,Straight,44,5,120,71
+13,Mayur Vihar,Straight,43,5,120,72
+14,Model Town,Straight,29,5,120,86
+15,Nehru Place,Straight,38,5,120,77
+16,Noida Sector 18,Straight,34,5,120,81
+17,Okhla,Straight,48,5,120,67
+18,Pitampura,Straight,28,5,120,87
+19,Preet Vihar,Straight,46,5,120,69
+20,Punjabi Bagh,Straight,46,5,120,69
