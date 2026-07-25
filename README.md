@@ -39,5 +39,4 @@ DelhiTrafficDashboard/
 ## Power BI Dashboard
 ![Power BI Dashboard Mockup](assets/powerbi_dashboard_mockup.jpg)
 
----
-**Built by:** Ankit Singh (23/CS/063)
+
